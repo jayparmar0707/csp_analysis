@@ -1,249 +1,328 @@
-# 📘 Static CSP/Nonce Analysis Pipeline
+# **📄 Static CSP / Nonce Analysis Pipeline — README**
 
-### **CAP5150-FSP · Fall 2025 Web Security Measurement Project**
+This project performs **large-scale static analysis** of Content-Security-Policy (CSP) usage, nonce adoption, strictness flags, and header security posture across web domains (e.g., GitHub-1000, Tranco-1M subsets).
 
-This document explains how to run the **static CSP nonce measurement pipeline** on the GitHub-1000 dataset (or any dataset placed in `./input/`).
-The static pipeline performs:
+The pipeline includes:
 
-* URL normalization
-* HTTPS/HTTP fallback
-* CSP header extraction
-* Meta-CSP extraction
-* Report-Only CSP extraction
-* Security header collection
-* Script-directive parsing (nonce, strict-dynamic, unsafe-inline, etc.)
-* Output CSV generation
-* Summary statistics
+* **CSP crawling** with header + meta extraction
+* **Security-header analysis** (HSTS, XCTO, Referrer-Policy, Permissions-Policy)
+* **Nonce candidate identification**
+* **Spot-checking** nonces in HTML against header nonces
+* **Cohort-based security comparison**
+* **Makefile-driven reproducibility**
+
+Everything is contained in one reproducible Makefile-driven workflow.
 
 ---
 
-# 📦 1. Project Structure
-
-Your repo should look like:
+# **📁 Project Structure**
 
 ```
 Project/
+│   Makefile
+│   README.md
+│   static_readme.md
+│   requirements.txt
+│
+├── analysis/
+│     analyze_csp_filter_data.py
+│     match_vs_mismatch_headers.py
+│
+├── analysis_out/
+│     *.png, *.csv  ← generated plots & CSVs
 │
 ├── input/
 │     github1000.csv
-│     (any other dataset with a `url` column)
+│     tranco1m.csv
 │
-├── pipeline/
-│     filter_debug.py          ← main crawler entrypoint
-│     filter_csp_urls.py       ← core crawling logic
-│     get_urls.py              ← loads input URLs
+├── nonce/
+│     nonce_candidates.py
+│     nonce_spotcheck.py
 │
 ├── output/
-│     urls_with_csp.csv        ← generated after crawling
+│     urls_with_csp.csv  ← crawl output
 │
 ├── out_nonce/
-│     nonce_spotcheck.csv      ← optional nonce verification
+│     nonce_spotcheck.csv
 │
-└── analysis/
-      match_vs_mismatch_headers.py
-      analyze_csp_filter_data.py
-      ...
+├── pipeline/
+│     filter_csp_urls.py
+│     get_urls.py
+│
+└── sandbox/
+      app.py
+      sandbox_validation.py
 ```
 
 ---
 
-# ⚙️ 2. Environment Setup
+# **🔧 Installation**
 
-### **Python version**
+You may install dependencies globally/user-wide:
 
-Use **Python 3.10+** (recommended).
-
-### **Install dependencies**
-
-```
-pip install -r requirements.txt
+```bash
+make install
 ```
 
-Or manually install the essentials:
+or create an isolated virtual environment:
+
+```bash
+make install-env
+```
+
+The `requirements.txt` includes only the packages needed for:
+
+* CSP crawling
+* HTML parsing
+* Statistical analysis
+* Plotting
+* Nonce checking
+
+---
+
+# **🚀 Running the Full Static Pipeline**
+
+To run *everything* end-to-end:
+
+```bash
+make
+```
+
+or explicitly:
+
+```bash
+make static-pipeline
+```
+
+This executes:
+
+1. **Crawl** → `output/urls_with_csp.csv`
+2. **Stats/debug**
+3. **Security-header analysis** (plots in `analysis_out/`)
+4. **Nonce candidates**
+5. **Nonce spotcheck**
+6. **Nonce-match cohort analysis**
+
+Pipeline output appears in:
+
+* `output/urls_with_csp.csv`
+* `analysis_out/*.png`
+* `analysis_out/csp_security_flags_rowwise.csv`
+* `out_nonce/nonce_spotcheck.csv`
+
+---
+
+# **🕸️ CSP Crawling**
+
+Use:
+
+```bash
+make crawl
+```
+
+This uses:
+
+```python
+pipeline/filter_csp_urls.py
+```
+
+internally performing:
+
+* URL normalization
+* HTTPS→HTTP fallback
+* SSL fallback
+* CSP header extraction
+* `<meta http-equiv="Content-Security-Policy">` parsing
+* Strictness feature detection (`unsafe-inline`, `blob:`, `strict-dynamic`, `nonce-`, etc.)
+
+The crawl writes:
 
 ```
-pip install requests tqdm publicsuffix2 beautifulsoup4 lxml pandas certifi urllib3
+output/urls_with_csp.csv
 ```
 
-(Optional but recommended for spot-checking)
+and includes:
+
+* CSP headers
+* meta CSP
+* report-only CSP
+* HTTP security headers
+* nonce detection
+* error buckets
+* redirect info
+
+---
+
+# **📊 Stats Only (Debug / QC)**
+
+To re-evaluate stats without crawling:
+
+```bash
+make stats
+```
+
+Shows:
+
+* error buckets
+* CSP adoption rate
+* 200/403/404 breakdown
+* nonce adoption rates
+* domain-level error aggregation
+
+---
+
+# **🔐 Security Header + Strictness Analysis**
+
+Generate security posture plots:
+
+```bash
+make analysis-security
+```
+
+Outputs:
 
 ```
-pip install playwright
+analysis_out/security_header_adoption.png
+analysis_out/csp_vs_hsts_cohorts.png
+analysis_out/strictness_correlations.png
+analysis_out/csp_security_flags_rowwise.csv
+```
+
+This helps quantify:
+
+* HSTS adoption vs nonce usage
+* XCTO adoption
+* Permission-Policy usage
+* Correlation between strictness indicators and protected sites
+
+---
+
+# **🔎 Nonce Candidate Extraction**
+
+```bash
+make nonce-candidates
+```
+
+Identifies domains with:
+
+* `nonce-...`
+* `'strict-dynamic'`
+* script-src structures likely to use nonces
+
+Saves summaries to:
+
+```
+out_nonce/
 ```
 
 ---
 
-# 📥 3. Prepare Input Dataset
+# **🧪 Nonce Spotcheck (HTML vs Header Comparison)**
 
-Place your dataset inside the `./input/` directory.
-
-Your CSV **must contain a `url` column**:
-
-```
-input/
-   github1000.csv
+```bash
+make nonce-spotcheck
 ```
 
-Example first rows:
+This step:
 
-```
-url
-https://google.com
-https://facebook.com
-...
-```
+* Re-fetches each candidate domain
+* Extracts `<script nonce="...">` values
+* Compares with header nonce
+* Flags:
 
----
+  * exact matches
+  * mismatches
+  * missing script-nonces on pages that declare header nonces
 
-# 🚀 4. Run the Static CSP Crawler
-
-The static pipeline is executed through:
-
-```
-python ./pipeline/filter_debug.py
-```
-
-This file wraps:
-
-* Loading the URL list
-* Running the crawler
-* Writing the result CSV
-* Running summary statistics
-
-### **What it prints**
-
-You will see:
-
-```
-[main] Starting crawl + stats on github1000 visit 1
-Probing: 100%|██████████████████████████████| 999/999
-[filter] Finished. Saved → ./output/urls_with_csp.csv
-```
-
----
-
-# 📤 5. Output: Static CSP Dataset
-
-After the crawl finishes, your output looks like:
-
-```
-output/
-   urls_with_csp.csv
-```
-
-Each row contains approximately 30 fields, including:
-
-* `dataset`, `visit_id`, `fetched_at`
-* `input_url`, `final_url`, `status_code`, `etld1`
-* `csp_header_value`, `meta_csp`, `csp_report_only_value`
-* `has_nonce`
-* `sf_nonce`, `sf_strict_dynamic`, `sf_unsafe_inline`, ...
-* `strict_transport_security`, `referrer_policy`, …
-* `error`
-
-Example row:
-
-```
-dataset, visit_id, final_url, csp_header_value, meta_csp, has_nonce, ...
-github1000, 1, https://google.com, script-src 'nonce-XYZ' ...
-```
-
----
-
-# 📊 6. Generate Statistics & Debug Outputs
-
-`filter_debug.py` automatically runs the stats pipeline after crawling.
-
-You can also run it manually:
-
-```
-python ./pipeline/filter_debug.py
-```
-
-or:
-
-```
-python ./pipeline/get_stats_only.py   # if you add a stats-only wrapper
-```
-
-The stats output includes:
-
-* Error distribution
-* Status code distribution
-* SSL/HTTP fallback usage
-* CSP presence by HTTP status
-* Nonce coverage
-* Top error hosts
-
-Example excerpt:
-
-```
-CSP on HTTP 200s: 54.58%
-Nonce present on HTTP 200s: 17.94%
-Rows with error: 30 (3.00%)
-```
-
----
-
-# 🔎 7. Optional: Run a Nonce Spot-Check
-
-To verify whether header nonces match actual `<script nonce="...">` tags:
-```
-python ./measurement/nonce_spotcheck.py --csv ./output/urls_with_csp_visit_<number>.csv --out out_nonce/
-```
-
-Output written to:
+Produces:
 
 ```
 out_nonce/nonce_spotcheck.csv
 ```
 
-Contains:
+---
 
-* Detected header nonce
-* Number of nonce-bearing `<script>` tags
-* Whether header nonce matched HTML nonce
-* Example script nonce
+# **📈 Nonce-Match Cohort Analysis**
+
+```bash
+make nonce-match
+```
+
+Produces plots relating nonce correctness to security features:
+
+```
+analysis_out/nonce_match_by_hsts.png
+analysis_out/nonce_match_by_xcto.png
+analysis_out/nonce_match_forest.png
+```
+
+Also reports:
+
+```
+Match rate = X / Y  (95% CI)
+```
 
 ---
 
-# 📌 8. Notes & Best Practices
+# **🧪 Sandbox (Optional)**
 
-### **Respectful crawling**
+The sandbox is a minimal Flask CSP testbed.
 
-This pipeline already includes:
+### Run the CSP sandbox:
 
-* Per-host semaphores (HOST_LIMIT=4)
-* Backoff retries
-* Timeouts
-* User-agent spoofing
+```bash
+make sandbox-run
+```
 
-Adjust `HOST_LIMIT` and `concurrency` to be polite.
+Runs:
 
-### **Large datasets**
+```
+http://127.0.0.1:5000
+```
 
-For Tranco-1M or similar:
+### Validate it:
 
-* Always run on **samples first**
-* Increase concurrency only for stable sites
-* Store outputs per visit (`visit1`, `visit2`, etc.)
+```bash
+make sandbox-validation
+```
+
+Runs requests through `sandbox_validation.py`.
 
 ---
 
-# 🎯 9. Summary
+# **🧼 Cleanup**
 
-You now have a complete working pipeline for:
+Remove generated outputs:
 
-* Static CSP extraction
-* Nonce pattern detection
-* Security header extraction
-* Debug/error classification
-* Summary metrics
-* Optional nonce matching
+```bash
+make clean
+```
 
-This dataset is the foundation for:
+This deletes:
 
-✔ static analysis (done)
-✔ **temporal CSP/nonce analysis (next step)**
-✔ JS-aware crawling (future work)
-✔ cross-dataset comparison (GitHub-1000 → Tranco-1M)
+* `output/`
+* `analysis_out/`
+* `out_nonce/`
+
+---
+
+# **🎉 Summary**
+
+Using:
+
+```bash
+make
+```
+
+You get a fully automated static pipeline performing:
+
+✔ CSP crawl
+✔ Header / meta CSP extraction
+✔ Strictness & security analysis
+✔ Nonce detection
+✔ Spotcheck validation
+✔ Cohort-based match analysis
+✔ Reproducible deliverables for the final report
+
+This `README` now fully matches your **current Makefile + folder layout**, and is ready to push to GitHub or include in your report.
+
