@@ -1,0 +1,4 @@
+url,status_code,csp_header,header_nonces,dom_nonces,any_header_dom_match
+http://127.0.0.1:5000/unique,200,script-src 'nonce-KCnEyUolHEaYOVbuOkAEog',KCnEyUolHEaYOVbuOkAEog,KCnEyUolHEaYOVbuOkAEog,1
+http://127.0.0.1:5000/reused,200,script-src 'nonce-50obQ1a9LOCNocpAN1QfcA',50obQ1a9LOCNocpAN1QfcA,50obQ1a9LOCNocpAN1QfcA,1
+http://127.0.0.1:5000/inject,200,script-src 'nonce-50obQ1a9LOCNocpAN1QfcA',50obQ1a9LOCNocpAN1QfcA,50obQ1a9LOCNocpAN1QfcA,1
