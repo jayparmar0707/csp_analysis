@@ -307,16 +307,22 @@ def probe_url(url, dataset, dataset_csv, visit_id, timeout=15):
 def filter_csp_urls(
     input_dir="./input",
     output_path="./output/urls_with_csp.csv",
-    concurrency=10,
+    concurrency=32,
     dataset_name="github1000",
     dataset_csv="github1000.csv",
+    in_rows=0,
+    out_rows=5000,
+    chunks=0,
     visit_id=1
 ):
     debug("[filter] Loading URLs...")
     urls = get_urls(input_dir, only_file=dataset_csv)
-
+    
     debug(f"[filter] Loaded {len(urls)} URLs from {dataset_csv}")
     os.makedirs(os.path.dirname(output_path), exist_ok=True)
+
+    if chunks > 0 and in_rows > 0:
+        raise Exception("Cannot use both chunks and in_rows")
 
     with open(output_path, "w", newline="", encoding="utf-8") as fout:
         writer = csv.DictWriter(fout, FIELDNAMES, extrasaction="ignore")
@@ -482,8 +488,11 @@ if __name__ == "__main__":
     parser.add_argument("--input", type=str, default="input/github1000.csv", help="Path to input CSV file")
     parser.add_argument("--output", type=str, default="output/urls_with_csp.csv", help="Path to output CSV file")
     parser.add_argument("--stats-only", action="store_true", help="Only run stats, no crawl")
-    parser.add_argument("--concurrency", type=int, default=10, help="Number of concurrent requests")
+    parser.add_argument("--concurrency", type=int, default=128, help="Number of concurrent requests")
     parser.add_argument("--visit-id", type=int, default=1, help="Visit ID")
+    parser.add_argument("--in-rows", type=int, default=0, help="Number of rows to sample from input dataset")
+    parser.add_argument("--out-rows", type=int, default=5000, help="Number of rows to sample from output dataset")
+    parser.add_argument("--chunks", type=int, default=0, help="Number of chunks to split the dataset into")
     args = parser.parse_args()
 
     if args.stats_only:
@@ -497,5 +506,8 @@ if __name__ == "__main__":
             concurrency=args.concurrency,
             dataset_name=os.path.basename(args.input).split(".")[0],
             dataset_csv=os.path.basename(args.input),
+            in_rows=args.in_rows,
+            out_rows=args.out_rows,
+            chunks=args.chunks,
             visit_id=args.visit_id,
         )

@@ -14,6 +14,8 @@ CONCURRENCY    := 10
 FILE_TYPE      := png
 NONCE_SPOT_N   := None
 NONCE_SPOT_WORKERS := 16
+IN_ROWS := 5000
+OUT_ROWS := 10000
 
 .PHONY: all help install-env install \
 		sandbox-run sandbox-validation \
@@ -91,6 +93,7 @@ $(CRAWL_CSV):
 		--output $(CRAWL_CSV) \
 		--visit-id $(VISIT_ID) \
 		--concurrency $(CONCURRENCY) \
+		--rows ${ROWS}
 
 # Re-run stats-only (does NOT re-crawl; just reads the CSV).
 # If you want a stats-only entry point later, you can wrap get_stats() separately.
