@@ -1,0 +1,10 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://revolv.com/,200,,0,,,
+https://www.acronis.com/en/products/files/,200,668d0d53b5aa426f5e891a386c50b8f6,13,True,668d0d53b5aa426f5e891a386c50b8f6,
+https://romancelandia.club/,200,GyUIbe+vA1jPFGNeI28u3A==,0,False,,
+https://www.expopass.com/,200,expopass,64,False,expopass_nonce24,
+https://www.milak.at/,200,6NN2e0ihG0QdXkWalBHVa9dU2nbl,6,False,6NN2e0ihG0QdXkWalBHVa9dU2nbl_KsB21iTFLix0GbiTKnAiN6pXw,
+https://www.apterous.org/,200,nwZWvjwrb758vYcvUsKzr2W09AzDLJrCd7RbKorwZmo=,1,True,nwZWvjwrb758vYcvUsKzr2W09AzDLJrCd7RbKorwZmo=,
+https://www.cossacklabs.com/,200,,13,,fe665d768e3c543fd181197154d23481,
+https://nt-rt.ru/,200,SBPTj5XAhkRWGqpwwr6lDTARuLpqWWLg,5,True,SBPTj5XAhkRWGqpwwr6lDTARuLpqWWLg,
+https://www.reservio.cz,200,ODI4Y2I5YzgtNzQ2Mi00MTdjLTlkNTQtZTczNDY4ZmY3YTMz,30,True,ODI4Y2I5YzgtNzQ2Mi00MTdjLTlkNTQtZTczNDY4ZmY3YTMz,

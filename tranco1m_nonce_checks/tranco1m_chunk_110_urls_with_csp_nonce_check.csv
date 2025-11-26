@@ -1,0 +1,11 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.facebook.com/gijoe,400,pxbv9WxY,1,True,pxbv9WxY,
+https://www.nexdu.com/,200,525467697,4,True,525467697,
+https://oceanoweb.net/,200,22d15cee-74b3-4fff-b082-8fd3bc5a5d1a,10,True,22d15cee-74b3-4fff-b082-8fd3bc5a5d1a,
+https://www.career-inspiration.com/logout,200,MNsDFfs2yY4/NOqMNsk1Y8BK,0,False,,
+https://hinta.fi/,200,03d2f594314e518799503b5a1c457bf04f3840647242fb82dfbb4557862ddf73,4,True,03d2f594314e518799503b5a1c457bf04f3840647242fb82dfbb4557862ddf73,
+https://scicomm.xyz/,200,PF+Ybjy1mykvrReJYJdTOA==,0,False,,
+https://bark.lgbt,200,Dsc6fDThMsYXpkafcuIFHw==,0,False,,
+https://www.yourfone.de/,200,cf64e7e6056fd54f103b3e24e9e31b77,7,True,66fcfe64eebfbc76435c03a5cb228826,
+https://www.iza.nl/,200,raLpuuVT+4bfyUZonqg2s/IqvuQ=,18,True,raLpuuVT+4bfyUZonqg2s/IqvuQ=,
+https://nbaind.org/,200,6a94d33290b420c14574946114cd31ff,22,False,MeuyhARwU6L409xfxiEGhweCJMhKuL,

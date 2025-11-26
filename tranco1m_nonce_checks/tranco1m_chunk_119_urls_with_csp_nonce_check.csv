@@ -1,0 +1,13 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://eusexua.fkatwi.gs,200,2d0f6423900c78597f48048f7696d1c6,6,True,2d0f6423900c78597f48048f7696d1c6,
+https://www.braveheartwebdesign.co.uk/,200,vWpcmfGa1lwV6UeV8Yb4kw,13,True,vWpcmfGa1lwV6UeV8Yb4kw,
+https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fgroups%2F847290956085266,400,I5dIPr1p,1,True,I5dIPr1p,
+https://www.foodora.cz/restaurants/new?lng=14.430143&lat=50.080009&vertical=restaurants,403,,0,,,
+https://support.betterimpact.com/en/articles/10040251-error-message,200,t6C5hfTUw+YlSHugT5wd+OQ5t2cGGGa+A3RefhKC8PI=,16,True,t6C5hfTUw+YlSHugT5wd+OQ5t2cGGGa+A3RefhKC8PI=,
+https://www.uithoorn.nl:443,200,Yzc4YTcwZjgtMzBhMS00NmNhLWFlYjQtZWUxYTk3YmNiZjY4,12,True,Yzc4YTcwZjgtMzBhMS00NmNhLWFlYjQtZWUxYTk3YmNiZjY4,
+https://tooting.ch/,200,bFKAnK5ZJc0Nfxn8eNiVZw==,0,False,,
+https://panteia.nl/,200,63C0010C-96E7-4882-97FF-A19B286A17A3,2,False,C7C0FE5E-C3E7-4623-AFA8-3A79F19FEE45,
+https://www.executivelounges.com/,200,/nI60aTLEaIHzZ5BNnYT4w0clXtVaUSmHdc+aT9VrG4=,2,False,nonce-CPy43LGwojCIBf93rAi3sm5GZwXevJklEYVNxpobsa8=,
+https://harborglobal.com/,200,,6,,Q5Xo9CAH0bwTaU50WXD9Vg==,
+https://bookwormstory.social/,200,d05f866dac8040465a50a59993f65f18,2,True,d05f866dac8040465a50a59993f65f18,
+https://qbeeurope.com/,200,Kl+OvokOK5jdD5Ob7Ipg0/dTSxQmx9oE2FlIQxYH5aU=,6,True,Kl+OvokOK5jdD5Ob7Ipg0/dTSxQmx9oE2FlIQxYH5aU=,

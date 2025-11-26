@@ -1,0 +1,11 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://sites.google.com/view/next-day-birthday-gifts/home,200,DKVxmE8XsRUI6ilPzmporg,13,True,DKVxmE8XsRUI6ilPzmporg,
+https://www.raysearchlabs.com/,200,8fPhR0TmGITgj0I6N2wcP7NUqAhWaw+jzk0/vpxKlOU=,7,True,8fPhR0TmGITgj0I6N2wcP7NUqAhWaw+jzk0/vpxKlOU=,
+https://85cafe.com/,,,,,,"HTTPSConnectionPool(host='85cafe.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, ""[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for '85cafe.com'. (_ssl.c:1016)"")))"
+https://www.litaliano-pizzeria.be,200,hQrS1n2Wd05vPDNMKsT9pg,13,True,hQrS1n2Wd05vPDNMKsT9pg,
+https://www.lastdodo.nl/nl,200,,3,,F3+mdEGHiNpVfY+UCWdS6g==,
+https://recognizeapp.com/,200,YH2yxwTNX/j0Pk8zdJb4hw==,14,True,YH2yxwTNX/j0Pk8zdJb4hw==,
+https://www.watchfinder.com:443/,200,nJW+/Xw/6+SxWtLh6B8PVP3BGRsELfArJ+a/znV9WVQ=,43,True,nJW+/Xw/6+SxWtLh6B8PVP3BGRsELfArJ+a/znV9WVQ=,
+https://www.gtpl.net/,200,,9,,3feeaa1f821096be15a53aa33c76f43c,
+https://www.waalre.nl/,200,5baa4786c02cf54e9672d7a7b309d441,6,True,5baa4786c02cf54e9672d7a7b309d441,
+https://dot.vu/,200,a+jRdbb/vDxEG+kEO67f1Q==,39,True,a+jRdbb/vDxEG+kEO67f1Q==,

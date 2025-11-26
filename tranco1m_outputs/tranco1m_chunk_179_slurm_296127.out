@@ -1,0 +1,71 @@
+Starting CSP filter pipeline for tranco1m_chunk_179.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_179.csv
+[filter] Removed existing output file: ./tranco1m_csps/tranco1m_chunk_179_urls_with_csp.csv
+[filter] Valid domains to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://hortdiva.com
+[DEBUG] [probe] URL=https://intersecexpo.com
+[DEBUG] [probe] URL=https://magnecor.com
+[DEBUG] [probe] URL=https://stepconference.com
+[DEBUG] [probe] URL=https://tarot-reading-online.com
+[DEBUG] [probe] URL=https://wisewayrecruitment.com
+[DEBUG] [probe] URL=https://gemwin.coupons
+[DEBUG] [probe] URL=https://alleg.edu
+[DEBUG] [probe] URL=https://smart-cities.eu
+[DEBUG] [probe] URL=https://soco.fr
+[DEBUG] [probe] URL=https://jalaliveeuro.icu
+[DEBUG] [probe] URL=https://wano.info
+[DEBUG] [probe] URL=https://k88.ink
+[DEBUG] [probe] URL=https://cnrs.edu.lb
+[DEBUG] [probe] URL=https://qqmamibet.live
+[DEBUG] [probe] URL=https://tim88.mobi
+[DEBUG] [probe] URL=https://un-dia-en-mexico.mx
+[DEBUG] [probe] URL=https://free-psychic-reading.org
+[DEBUG] [probe] URL=https://iuis.org
+[DEBUG] [probe] URL=https://fly88.select
+[DEBUG] [probe] URL=https://jocm.us
+[DEBUG] [probe] URL=https://watchanime.vc
+[DEBUG] [probe] URL=https://ola7game.com.br
+[DEBUG] [probe] URL=https://abenge.org.br
+[DEBUG] [probe] URL=https://8fish.cn
+[DEBUG] [probe] URL=https://diac.com
+[DEBUG] [probe] URL=https://gradientflow.com
+[DEBUG] [probe] URL=https://kollekcio.com
+[DEBUG] [probe] URL=https://nikcub.com
+[DEBUG] [probe] URL=https://nomenly.com
+[DEBUG] [probe] URL=https://photostudio308.com
+[DEBUG] [probe] URL=https://shokorohandmade.com
+[DEBUG] [probe] URL=https://simplisoftware.com
+[DEBUG] [probe] URL=https://techsolutionsbiz.com
+[DEBUG] [probe] URL=https://lh-honda.de
+[DEBUG] [probe] URL=https://evilmartians.io
+[DEBUG] [probe] URL=https://xn--80aaa5anh3am3g.xn--p1ai
+[DEBUG] [probe] URL=https://fb88.com.bz
+[DEBUG] [probe] URL=https://bankom.cc
+[DEBUG] [probe] URL=https://codiceinformativo.com
+[DEBUG] [probe] URL=https://freefromfoodexpo.com
+[DEBUG] [probe] URL=https://ivibetcasino-poland.com
+[DEBUG] [probe] URL=https://lighthousebcn.com
+[DEBUG] [probe] URL=https://morondo.com
+[DEBUG] [probe] URL=https://pc841.com
+[DEBUG] [probe] URL=https://skyhighsmokeshop.com
+[DEBUG] [probe] URL=https://mastouille.fr
+[DEBUG] [probe] URL=https://dnsrecords.io
+[DEBUG] [probe] URL=https://auc.nl
+[DEBUG] [probe] URL=https://okhuysen.nl
+[DEBUG] [probe] URL=https://jp-minerals.org
+[DEBUG] [probe] URL=https://sigmajs.org
+[DEBUG] [probe] URL=https://wemove.org
+[DEBUG] [probe] URL=https://janfruit.pl
+[DEBUG] [probe] URL=https://pld.org.pl
+[DEBUG] [probe] URL=https://famiticket.com.tw
+[DEBUG] [probe] URL=https://advancedrecruitmentagency.co.uk
+[DEBUG] [probe] URL=https://vanhai.vn
+[DEBUG] [probe] URL=https://1xbet-download-ind.com
+[DEBUG] [probe] URL=https://golangtc.com
+[DEBUG] [probe] URL=https://literaryphotographer.com
+[DEBUG] [probe] URL=https://oilseedandgrain.com
+[DEBUG] [probe] URL=https://psychicreadingprice.com
+[DEBUG] [probe] URL=https://shroomforum.com

@@ -1,0 +1,13 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://staples.pt/,200,cgBA8woY6J8KxmK6tR5HwA,19,True,cgBA8woY6J8KxmK6tR5HwA,
+https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ftobleroneuk%2F&is_from_rle,200,jLOo49Ip,40,True,jLOo49Ip,
+https://developers.facebook.com/products/messenger,400,0oYy9FCA,1,True,0oYy9FCA,
+https://sites.google.com/view/1kg-sweets/home,200,QUvp3qG3r-aSXySzjAxGog,13,True,QUvp3qG3r-aSXySzjAxGog,
+https://www.google.com/chrome/,200,jIkZqgzIjbFROglONEJ2ng,18,True,jIkZqgzIjbFROglONEJ2ng,
+https://w3challs.com/,200,WhF6PDMHUhuiIg==,5,True,WhF6PDMHUhuiIg==,
+https://thea.com/fr_WW/,200,y9gSNGeomZyBffQY4OLpWw==,2,True,y9gSNGeomZyBffQY4OLpWw==,
+https://www.nakovammaistenliitto.fi/fi,200,MTMzNzc1YTctMWYxZi00YTFiLWEwYTctZTdlMGM0MWVkN2U5,14,True,MTMzNzc1YTctMWYxZi00YTFiLWEwYTctZTdlMGM0MWVkN2U5,
+https://tweesecake.social/,200,cTPiT9oY+6Po3WjTdfFz1w==,0,False,,
+https://www.waggel.co.uk/,200,b24797d0-c6f1-4fe7-9f39-56fbf46af84c,6,True,b24797d0-c6f1-4fe7-9f39-56fbf46af84c,
+https://rivals.space/,200,5iSvxeRxdCGwD0pE6nE4BQ==,0,False,,
+https://americanbiotechsupply.com/,200,8AUQyKy7ZHpOG6NvVQmOWQ==,45,True,8AUQyKy7ZHpOG6NvVQmOWQ==,

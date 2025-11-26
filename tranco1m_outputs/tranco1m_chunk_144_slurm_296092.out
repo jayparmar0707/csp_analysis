@@ -1,0 +1,78 @@
+Starting CSP filter pipeline for tranco1m_chunk_144.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_144.csv
+[filter] Removed existing output file: ./tranco1m_csps/tranco1m_chunk_144_urls_with_csp.csv
+[filter] Valid domains to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://gazeteyenikutahya.com
+[DEBUG] [probe] URL=https://gemsbonanza-demo.com
+[DEBUG] [probe] URL=https://hirebio.com
+[DEBUG] [probe] URL=https://homebase610.com
+[DEBUG] [probe] URL=https://khalidofficial.com
+[DEBUG] [probe] URL=https://lizaonair.com
+[DEBUG] [probe] URL=https://mathisbrothers.com
+[DEBUG] [probe] URL=https://matrixservicecompany.com
+[DEBUG] [probe] URL=https://novalinkers.com
+[DEBUG] [probe] URL=https://pspinc.com
+[DEBUG] [probe] URL=https://regimhotelierbucuresti.com
+[DEBUG] [probe] URL=https://resohangout.com
+[DEBUG] [probe] URL=https://triamcor.com
+[DEBUG] [probe] URL=https://visitgranbury.com
+[DEBUG] [probe] URL=https://zerads.com
+[DEBUG] [probe] URL=https://vanbruda.de
+[DEBUG] [probe] URL=https://briansclub.fit
+[DEBUG] [probe] URL=https://rlive.co.il
+[DEBUG] [probe] URL=https://cashe.co.in
+[DEBUG] [probe] URL=https://lamjol.info
+[DEBUG] [probe] URL=https://repairrom.ir
+[DEBUG] [probe] URL=https://clashmod.net
+[DEBUG] [probe] URL=https://cratosslot.net
+[DEBUG] [probe] URL=https://americanrefractivesurgerycouncil.org
+[DEBUG] [probe] URL=https://bayfor.org
+[DEBUG] [probe] URL=https://christianaidministries.org
+[DEBUG] [probe] URL=https://qh88.repair
+[DEBUG] [probe] URL=https://gmpnews.ru
+[DEBUG] [probe] URL=https://i-fakt.ru
+[DEBUG] [probe] URL=https://karniz-s-privodom.ru
+[DEBUG] [probe] URL=https://loiro.ru
+[DEBUG] [probe] URL=https://americasbestpics.com
+[DEBUG] [probe] URL=https://arizonasvision.com
+[DEBUG] [probe] URL=https://chroniclesofgaras.com
+[DEBUG] [probe] URL=https://coladaweb.com
+[DEBUG] [probe] URL=https://csc-computers.com
+[DEBUG] [probe] URL=https://day32.com
+[DEBUG] [probe] URL=https://digilantsolutions.com
+[DEBUG] [probe] URL=https://dumptheguardian.com
+[DEBUG] [probe] URL=https://edinburghart.com
+[DEBUG] [probe] URL=https://forumtuttur12.com
+[DEBUG] [probe] URL=https://josephsteinberg.com
+[DEBUG] [probe] URL=https://keyshorts.com
+[DEBUG] [probe] URL=https://michrenfest.com
+[DEBUG] [probe] URL=https://mikesroadtrip.com
+[DEBUG] [probe] URL=https://modtodays.com
+[DEBUG] [probe] URL=https://shopcapcity.com
+[DEBUG] [probe] URL=https://spacelabshealthcare.com
+[DEBUG] [probe] URL=https://spinnova.com
+[DEBUG] [probe] URL=https://themountainkitchen.com
+[DEBUG] [probe] URL=https://turboftp.com
+[DEBUG] [probe] URL=https://turnhofer.com
+[DEBUG] [probe] URL=https://voip-news.com
+[DEBUG] [probe] URL=https://workshare.com
+[DEBUG] [probe] URL=https://kisgandhinagar.ac.in
+[DEBUG] [probe] URL=https://makler.md
+[DEBUG] [probe] URL=https://velida.net
+[DEBUG] [probe] URL=https://bvo.nl
+[DEBUG] [probe] URL=https://total.nl
+[DEBUG] [probe] URL=https://healthfreedomdefense.org
+[DEBUG] [probe] URL=https://mainebar.org
+[DEBUG] [probe] URL=https://maquilasolidarity.org
+[DEBUG] [probe] URL=https://nrc-recycle.org
+[DEBUG] [probe] URL=https://kfc.com.ph
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://resohangout.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://lizaonair.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://mikesroadtrip.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://repairrom.ir
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://csc-computers.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://edinburghart.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://cashe.co.in

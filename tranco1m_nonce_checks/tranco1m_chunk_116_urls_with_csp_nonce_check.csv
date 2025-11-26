@@ -1,0 +1,9 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.gov.uk/government/organisations/department-for-international-trade,200,H9/hlkalay7J0uLtey9dqQ==,2,True,H9/hlkalay7J0uLtey9dqQ==,
+https://business.google.com/us/essentials/,200,mRxiZbamR6ICW2EUNdCWRQ,12,True,mRxiZbamR6ICW2EUNdCWRQ,
+https://dns.google/,200,I5OYvgkcKOFNTx1jvfROsA,1,True,I5OYvgkcKOFNTx1jvfROsA,
+https://wolt.com/ro/rou,200,,0,,,
+https://www.watersafe.org.uk/,200,UbclN+ajdVFREpgW3tqr8w==,0,False,,
+https://papendrecht.nl/,200,YjcwNDYzODMtMjQ3Yi00NDg2LTg4Y2MtZDcyZDYyMjA2NWQy,11,True,YjcwNDYzODMtMjQ3Yi00NDg2LTg4Y2MtZDcyZDYyMjA2NWQy,
+https://www.chromalox.com/,200,,4,,ODNkM2U0MjktYmJiNC00ZDVjLThlNjItMWM2ZTEwY2U5MzM1,
+https://www.bernheze.org/,200,031e94ec5daa0c8e96944aa6b3619960,5,True,031e94ec5daa0c8e96944aa6b3619960,

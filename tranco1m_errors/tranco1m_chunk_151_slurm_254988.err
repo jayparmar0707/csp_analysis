@@ -1,0 +1,4 @@
+  File "/lustre/fs1/home/ja339952/CAP5150-CSP-Project/./pipeline/filter_csp_urls.py", line 347
+    urls = [x if is_valid_domain(x) for x in urls_to_crawl]
+            ^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression

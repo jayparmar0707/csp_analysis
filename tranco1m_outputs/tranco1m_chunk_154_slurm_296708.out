@@ -1,0 +1,81 @@
+Starting CSP filter pipeline for tranco1m_chunk_154.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_154.csv
+[filter] Removed existing output file: ./tranco1m_csps/tranco1m_chunk_154_urls_with_csp.csv
+[filter] Valid domains to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://ilovewallpaper.com
+[DEBUG] [probe] URL=https://kurtuhlir.com
+[DEBUG] [probe] URL=https://mapnagroup.com
+[DEBUG] [probe] URL=https://marcuskingofficial.com
+[DEBUG] [probe] URL=https://nogba.com
+[DEBUG] [probe] URL=https://offthefence.com
+[DEBUG] [probe] URL=https://pepperhead.com
+[DEBUG] [probe] URL=https://sandtech.com
+[DEBUG] [probe] URL=https://sellyourmac.com
+[DEBUG] [probe] URL=https://shakeygraves.com
+[DEBUG] [probe] URL=https://texe.com
+[DEBUG] [probe] URL=https://violentgentlemen.com
+[DEBUG] [probe] URL=https://westpointhome.com
+[DEBUG] [probe] URL=https://rage-on.de
+[DEBUG] [probe] URL=https://wusb.fm
+[DEBUG] [probe] URL=https://pickup.fr
+[DEBUG] [probe] URL=https://energiaoltre.it
+[DEBUG] [probe] URL=https://arclanguage.org
+[DEBUG] [probe] URL=https://clri.org
+[DEBUG] [probe] URL=https://homeopathy.org
+[DEBUG] [probe] URL=https://icsu-wds.org
+[DEBUG] [probe] URL=https://theallycoalition.org
+[DEBUG] [probe] URL=https://dominator.pl
+[DEBUG] [probe] URL=https://edenred.ro
+[DEBUG] [probe] URL=https://ideal24.ru
+[DEBUG] [probe] URL=https://mt-news.ru
+[DEBUG] [probe] URL=https://spreadbetting-uk.co.uk
+[DEBUG] [probe] URL=https://diflucan.works
+[DEBUG] [probe] URL=https://dunia.com.bd
+[DEBUG] [probe] URL=https://oke88.co
+[DEBUG] [probe] URL=https://11dream11.com
+[DEBUG] [probe] URL=https://caminhoslanguages.com
+[DEBUG] [probe] URL=https://constructioninformer.com
+[DEBUG] [probe] URL=https://eklylalnajah.com
+[DEBUG] [probe] URL=https://frameip.com
+[DEBUG] [probe] URL=https://gbtec.com
+[DEBUG] [probe] URL=https://handembroidery.com
+[DEBUG] [probe] URL=https://international-arbitration-attorney.com
+[DEBUG] [probe] URL=https://kslx.com
+[DEBUG] [probe] URL=https://manleylabs.com
+[DEBUG] [probe] URL=https://pornosekta.com
+[DEBUG] [probe] URL=https://seasonicusa.com
+[DEBUG] [probe] URL=https://stoneletters.com
+[DEBUG] [probe] URL=https://trinitonian.com
+[DEBUG] [probe] URL=https://viagratabx.com
+[DEBUG] [probe] URL=https://virtualbet24.com
+[DEBUG] [probe] URL=https://bvmd.de
+[DEBUG] [probe] URL=https://baopublishing.it
+[DEBUG] [probe] URL=https://gisher.me
+[DEBUG] [probe] URL=https://amazighworld.net
+[DEBUG] [probe] URL=https://kutahyaescort.net
+[DEBUG] [probe] URL=https://picvalley.net
+[DEBUG] [probe] URL=https://deboerinn.nl
+[DEBUG] [probe] URL=https://bergenfest.no
+[DEBUG] [probe] URL=https://loansexpress.org
+[DEBUG] [probe] URL=https://wikicorp.org
+[DEBUG] [probe] URL=https://geology-kaluga.ru
+[DEBUG] [probe] URL=https://neftegazlogistic.ru
+[DEBUG] [probe] URL=https://tehnoomsk.ru
+[DEBUG] [probe] URL=https://ull.ac.uk
+[DEBUG] [probe] URL=https://liverpool-unipress.co.uk
+[DEBUG] [probe] URL=https://britglass.org.uk
+[DEBUG] [probe] URL=https://czrc.com.cn
+[DEBUG] [probe] URL=https://bulldoggear.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://icsu-wds.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://marcuskingofficial.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://oke88.co
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://constructioninformer.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://clri.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://kurtuhlir.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://dunia.com.bd
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://picvalley.net
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://gisher.me
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://nogba.com

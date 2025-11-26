@@ -1,0 +1,8 @@
+Nonce spot-check:   0%|          | 0/15 [00:00<?, ?it/s]Nonce spot-check:   7%|▋         | 1/15 [00:00<00:04,  3.03it/s]Nonce spot-check:  13%|█▎        | 2/15 [00:00<00:02,  4.49it/s]Nonce spot-check:  27%|██▋       | 4/15 [00:00<00:01,  7.56it/s]Nonce spot-check:  47%|████▋     | 7/15 [00:00<00:00, 10.85it/s]Nonce spot-check:  60%|██████    | 9/15 [00:01<00:00,  8.94it/s]Nonce spot-check:  87%|████████▋ | 13/15 [00:01<00:00, 13.14it/s]Nonce spot-check: 100%|██████████| 15/15 [00:01<00:00,  7.15it/s]Nonce spot-check: 100%|██████████| 15/15 [00:01<00:00,  7.83it/s]
+Traceback (most recent call last):
+  File "/lustre/fs1/home/ja339952/CAP5150-CSP-Project/./nonce/nonce_spotcheck.py", line 145, in <module>
+    main()
+  File "/lustre/fs1/home/ja339952/CAP5150-CSP-Project/./nonce/nonce_spotcheck.py", line 138, in main
+    print("Wrote:", out_csv)
+                    ^^^^^^^
+NameError: name 'out_csv' is not defined

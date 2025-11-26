@@ -1,0 +1,9 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+http://yixing-teapot.org/,200,nQolkqYABd1tzJD20FoonA,16,True,nQolkqYABd1tzJD20FoonA,
+https://linuxrocks.online/,200,SZFTKuItp/4R/BAK6GCUSA==,0,False,,
+https://www.google.com/?gws_rd=ssl,200,,13,,3BzrkU7rPbW-16B9ZrGupQ,
+https://www.camcard.com/,200,cFUz9qCuVRKIvNShpkAy8g==,9,True,cFUz9qCuVRKIvNShpkAy8g==,
+https://diaspora-fr.org/,200,FWsrgzDcV/8Fz/ilLgHoLrdhEmycPYRYIwlIxHujxho=,3,True,FWsrgzDcV/8Fz/ilLgHoLrdhEmycPYRYIwlIxHujxho=,
+https://layer8.space/,200,6N9SMXSehZv98Kxm7aeaAA==,0,False,,
+https://revengepornhelpline.org.uk/,200,Cy9M5RSO9ITjCogA,0,False,,
+https://www.eentegeneenzaamheid.nl/,200,NDljOTk3N2MtYmQwZS00NmQwLWIwYjAtOWZiMjQyNjk3Nzdm,56,True,NDljOTk3N2MtYmQwZS00NmQwLWIwYjAtOWZiMjQyNjk3Nzdm,

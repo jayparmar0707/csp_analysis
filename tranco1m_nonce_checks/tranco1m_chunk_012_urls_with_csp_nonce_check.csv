@@ -1,0 +1,15 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://downstate.edu/,,,,,,"HTTPSConnectionPool(host='downstate.edu', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, ""[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'downstate.edu'. (_ssl.c:1016)"")))"
+https://www.fredhutch.org/en.html,200,,5,,252f484a-93ef-4f4b-a9af-f18e1691b914,
+https://www.intercom.com/admins/sign_in,404,Yzg1MjczOWYtZWYwNC00OTkyLTg1ZTUtODdhMmIxYmNjNzJl,60,True,Yzg1MjczOWYtZWYwNC00OTkyLTg1ZTUtODdhMmIxYmNjNzJl,
+https://lenzing.com/,,,,,,"HTTPSConnectionPool(host='lenzing.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1016)')))"
+https://www.fugro.com/,200,zLfE9mlfAjfdnNdGw9QHuA==,34,True,zLfE9mlfAjfdnNdGw9QHuA==,
+https://families.google/,200,SX17ITXYjDgR9qpGMxUB8A,9,True,SX17ITXYjDgR9qpGMxUB8A,
+https://piaille.fr/,200,cwkhTGG5RTYHBjz9pkpJog==,0,False,,
+https://www.paddle.com,200,4Xeoi3u1gCBNlH25sABXT0cVGyyRZES3,87,True,4Xeoi3u1gCBNlH25sABXT0cVGyyRZES3,
+https://www.home.sandvik/,200,8s7hkoUmQWhNYaSLF2TboGdav685f0cIl45M043Bm0s=,17,True,8s7hkoUmQWhNYaSLF2TboGdav685f0cIl45M043Bm0s=,
+https://www.jefferies.com/,200,ETYI5mSPGd6f6Y5ZqEI58w==,32,True,ETYI5mSPGd6f6Y5ZqEI58w==,
+https://www.gov.uk/government/organisations/ministry-of-defence,200,CdGLUuCzbs78slHS6nQMEg==,2,True,CdGLUuCzbs78slHS6nQMEg==,
+https://services.global.ntt/en-us/,200,NzcyMTgxNDBub25jZS1yYW5kb20=,12,True,NzcyMTgxNDBub25jZS1yYW5kb20=,
+https://www.werk.nl/werkzoekenden/,200,JmkhqzbK8QuGHYky4atxBitNSx104UgdvCRgBVVwX8k=,2,True,JmkhqzbK8QuGHYky4atxBitNSx104UgdvCRgBVVwX8k=,
+https://www.petersofkensington.com.au/,200,zrk7i439QVjKkLDp672fp9fG6A7ucgTFj4e/owIzdzY=,16,True,zrk7i439QVjKkLDp672fp9fG6A7ucgTFj4e/owIzdzY=,

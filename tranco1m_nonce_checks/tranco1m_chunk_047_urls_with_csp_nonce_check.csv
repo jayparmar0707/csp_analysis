@@ -1,0 +1,8 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://bg.gravatar.com/,200,d1e3cfd78b36,6,True,d1e3cfd78b36,
+https://nationalmuseumofmexicanart.org/,200,,2,,f0zKlaFzSzyawucSxWJEWAuqCRZY0bcV,
+https://runabc.co.uk/,200,,6,,nb10wsl8kxhfu5qivy2gto49ecd6rmp3,
+https://www.lnr.fr/,200,GYWbdL2q1DwUYj0s3IhA7ZCxnV0G4IbmWXUrogFS,6,True,GYWbdL2q1DwUYj0s3IhA7ZCxnV0G4IbmWXUrogFS,
+https://www.aircraftspruce.ca/,200,2604ed03b69f2e1196bba0d5823ead90,19,True,2604ed03b69f2e1196bba0d5823ead90,
+https://www.santander.pl/klient-indywidualny,200,xH0OvbcPOrsSyFNLCFdzBA==,15,True,xH0OvbcPOrsSyFNLCFdzBA==,
+https://www.strawberry.no/,200,5ZZYENhIv2TNaueQH8x5ag==,4,True,5ZZYENhIv2TNaueQH8x5ag==,

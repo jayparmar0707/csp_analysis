@@ -1,0 +1,8 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.gov.uk/government/organisations/homes-and-communities-agency,200,crTBKvd8ruWdeA6UJdpISw==,2,True,crTBKvd8ruWdeA6UJdpISw==,
+http://tokensoft.io/,200,06644866d3f548e783ce924f86a349cc,1,True,06644866d3f548e783ce924f86a349cc,
+https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fgroups%2FAmericanPreppersNetwork,400,yH1XLRcj,1,True,yH1XLRcj,
+http://yoyodesign.org/,200,6522cce0b1d0498caa681839bf929b6d,1,True,6522cce0b1d0498caa681839bf929b6d,
+https://www.eglo.com/en/,200,,28,,Yno0bHZ2bXVyYWlmaTE0dWx0M2ZsNDBtbjlqYTFjYWk=,
+https://rcs.co.za/,200,rhX59qZjpko5eHdLrJtXCI+8,7,True,rhX59qZjpko5eHdLrJtXCI+8,
+https://candlesholocaustmuseum.org/,200,,13,,7083e53fa9ffa40dd2b13caf36226f79e728854d89e2b1f65ad6d1542fe91548,

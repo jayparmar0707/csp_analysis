@@ -1,0 +1,10 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.google.com/?gws_rd=ssl,200,,13,,rh3WKmOROuJyKFJc99N78Q,
+https://licensing.symbian.org/,200,3UYtf0ZC5gIUL1E5sHiqTg,14,True,3UYtf0ZC5gIUL1E5sHiqTg,
+https://www.rushbet.co/,200,NMI4LHPN3nK7rlWl+6Kb+7Eyi/s=,21,True,NMI4LHPN3nK7rlWl+6Kb+7Eyi/s=,
+https://www.healthshare.com.au/,200,HbjiqGGMcjehCUDLHSa0rw==,5,True,HbjiqGGMcjehCUDLHSa0rw==,
+https://spanx.ca/,200,929c671ba9ee8bdb67fa2f4c6aa84e79,18,True,929c671ba9ee8bdb67fa2f4c6aa84e79,
+https://www.nlarbeidsinspectie.nl/,200,ZjgwNTg5MTk1Y2M1NDJkYThiMjNkM2UwNTlmYThjOWY=,2,True,ZjgwNTg5MTk1Y2M1NDJkYThiMjNkM2UwNTlmYThjOWY=,
+https://www.klascement.net/,200,659ae01fb4f2c4dcad7c797302adbb6faa1ad7d5d72620e7,2,True,659ae01fb4f2c4dcad7c797302adbb6faa1ad7d5d72620e7,
+https://store.google.com:443/category/watches_trackers?hl=en-US&utm_source=fitbit_redirect&utm_medium=google_ooo&utm_campaign=category,200,Lfpklu4RTDvtdo67pnIPWw,31,True,Lfpklu4RTDvtdo67pnIPWw,
+https://pbebank.com/,200,pbscript,5,True,pbscript,

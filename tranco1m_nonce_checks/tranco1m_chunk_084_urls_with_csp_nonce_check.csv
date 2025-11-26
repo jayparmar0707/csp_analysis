@@ -1,0 +1,8 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://kandil-kalender.com/,200,5238c9d1-8019-4d68-b004-57ee4bca3717,10,True,5238c9d1-8019-4d68-b004-57ee4bca3717,
+https://www.kolide.com/,200,540a451fe343c3878da6af994aa11462,0,False,,
+https://www.foodora.se/restaurants/new?lng=18.059163&lat=59.331232&vertical=restaurants,403,,0,,,
+https://www.mathem.se/se/,200,MTI2MTIyMmEtODhkMy00ODViLWIzNDktMGYxN2M5MTBmYmEy,0,False,,
+https://leonbets.com/,200,Wth05jaDHLDDI+aBThJAlw==,6,True,Wth05jaDHLDDI+aBThJAlw==,
+https://mander.xyz/,200,c0e0a409a41e3943160a5336aa6dda68,1,True,c0e0a409a41e3943160a5336aa6dda68,
+https://feddit.nl/,200,99ec8aa0798f539004ed7da30ed4b1ca,1,True,99ec8aa0798f539004ed7da30ed4b1ca,

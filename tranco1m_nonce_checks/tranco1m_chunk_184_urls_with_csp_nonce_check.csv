@@ -1,0 +1,11 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://personalbov.com/,200,8046a57a-c7e0-4d78-ad3d-fca2b9cab861,10,True,8046a57a-c7e0-4d78-ad3d-fca2b9cab861,
+https://actualtech.com/,200,a924aa77717fc3e495b0918be0065f71,3,True,a924aa77717fc3e495b0918be0065f71,
+https://www.usateamhandball.org/,200,RTuT3keqEIVyctzZa9g5IA==,6,True,RTuT3keqEIVyctzZa9g5IA==,
+https://www.kpn.com:443/,200,Pox19OZE5brotX87mAaQwg==,10,True,Pox19OZE5brotX87mAaQwg==,
+https://www.kartause.ch/en,200,a21f6fdd-f6ee-477f-a475-25224d9cfe37,4,True,a21f6fdd-f6ee-477f-a475-25224d9cfe37,
+https://www.elitefourum.com/,200,gtYgGxTiT9pSP3ZrnpFark0bu,53,True,gtYgGxTiT9pSP3ZrnpFark0bu,
+https://www.myorca.com/,200,0f/skadgNuMn04UgzJA5ahABs98kqRrtqYzobWGpDKE=,7,True,0f/skadgNuMn04UgzJA5ahABs98kqRrtqYzobWGpDKE=,
+https://clojureverse.org/,200,HApo6FqPlTraQ2C3MwmgOS4t0,26,True,HApo6FqPlTraQ2C3MwmgOS4t0,
+https://urbansportsclub.com/nl,200,07f4c589791bd5154b5c30a1f2e5b251,9,True,07f4c589791bd5154b5c30a1f2e5b251,
+https://editorajbc.com.br/,200,YVNaUExobno4aGJKNkdzczFFRzJvQUFBQUF3,17,True,YVNaUExobno4aGJKNkdzczFFRzJvQUFBQUF3,

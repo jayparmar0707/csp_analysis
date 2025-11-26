@@ -1,0 +1,9 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://thefratellis.com/,200,sC69+q2+H1GbLx00HgqkQg==,2,True,sC69+q2+H1GbLx00HgqkQg==,
+https://taamjib.hd.co.th/,200,6QkbVX1H4NicdOhf0GcptuQ7B,37,True,6QkbVX1H4NicdOhf0GcptuQ7B,
+https://stop-tabac.ch/,200,a0knEza3y-Dw8wUD3K2SBm8KnkO3Epvhzu,9,False,a0knEza3y-Dw8wUD3K2SBm8KnkO3Epvhzu_5AS6bvymha3y6R6NDFw,
+https://www.genres.de/,200,ZEK6n2mENiePLiWeVPxlhibtXSQBVZ-cIgfHFUN1kLPixxFZasz5XQ,12,True,ZEK6n2mENiePLiWeVPxlhibtXSQBVZ-cIgfHFUN1kLPixxFZasz5XQ,
+https://www.tamedia.ch/de/marken/details/newsnet/tab/werbung,404,ODIzYTY1Y2UtN2NlOC00MDgzLWI2YTEtOGJjYTRjNWQ0Zjcw,4,True,ODIzYTY1Y2UtN2NlOC00MDgzLWI2YTEtOGJjYTRjNWQ0Zjcw,
+https://www.bakertilly.nl/,200,i46YZ6nRkFlPvvpprY94cwNfuANXpxm7zD6jyf01,4,True,i46YZ6nRkFlPvvpprY94cwNfuANXpxm7zD6jyf01,
+https://numan.tokyo/?gs=3fb692efc912,200,Y2YwNWM2NDUtYWFlNi00YTExLWEwZTAtNTVhZjUxODlkMmQ4,104,True,Y2YwNWM2NDUtYWFlNi00YTExLWEwZTAtNTVhZjUxODlkMmQ4,
+https://cdon.se/film/,200,AEMfyKaOCsYHGyOOfscjJA==,24,True,AEMfyKaOCsYHGyOOfscjJA==,

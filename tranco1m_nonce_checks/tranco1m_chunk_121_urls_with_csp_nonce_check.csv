@@ -1,0 +1,10 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.facebook.com/bibliotecasvirtuales,400,vrxQ4oYB,1,True,vrxQ4oYB,
+https://leaf.dance/,200,20043eb4ea0454a2176980d086c0ef07,1,True,20043eb4ea0454a2176980d086c0ef07,
+https://www.google.com/,200,,12,,60HyCgdiyn08Pam2vo9WQA,
+https://aipi.social/,200,VC1515a2x9uvMqwDrXEihw==,0,False,,
+https://browzwear.com/custom-ai-models-for-b2b-ecommerce,200,9F981B+R90OTNqE6IjPSrw==,25,True,9F981B+R90OTNqE6IjPSrw==,
+https://circumstances.run/,200,PwoMovbyFAeOFvdB8Im1dw==,0,False,,
+https://www.yrkeshogskolan.se/,200,1de24820-ca62-11f0-aa9a-771e17e3657f,40,True,1de24820-ca62-11f0-aa9a-771e17e3657f,
+https://www.everence.com/,200,95j75UKcBglaUVLa6uHSDZ+Uiuuije0VdNoiU9X5Esk=,6,True,95j75UKcBglaUVLa6uHSDZ+Uiuuije0VdNoiU9X5Esk=,
+https://www.mestojablonec.cz/,200,,5,,67FlRk2+SUkt6qYEjylEoQ==,

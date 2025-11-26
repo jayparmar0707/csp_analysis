@@ -1,0 +1,4 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.google.com/,200,,12,,0qxi-r6Q48wqYSWCxvQQIQ,
+http://www.bing.com/translator/,200,TNGA+0uNJ+D4svAirexmnt9zKDP/eeHpdZt+dhCTHCA=,32,True,TNGA+0uNJ+D4svAirexmnt9zKDP/eeHpdZt+dhCTHCA=,
+https://mercteil.com/,200,cba42e0e-9aa7-4921-92c4-059259d83b5c,10,True,cba42e0e-9aa7-4921-92c4-059259d83b5c,

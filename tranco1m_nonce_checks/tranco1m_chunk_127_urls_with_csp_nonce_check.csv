@@ -1,0 +1,9 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://invus.com/,200,2xVyFR0AT5M7CYOYTkEtOQ==,6,True,2xVyFR0AT5M7CYOYTkEtOQ==,
+https://api.whatsapp.com/send/?phone=0110663005&text&type=phone_number&app_absent=0,200,tbZHdmuE,17,True,tbZHdmuE,
+https://www.kontoorbrands.com/,200,77a7c2a043ac54e93ae1be0c5c3e9b7158738b6908aba7f158d3a46d22bed00e,7,True,77a7c2a043ac54e93ae1be0c5c3e9b7158738b6908aba7f158d3a46d22bed00e,
+https://www.vegadreams.de/,200,QIq+CyLSZuLwFxrtFoWEkA==,4,True,QIq+CyLSZuLwFxrtFoWEkA==,
+https://www.elring.us/,200,j9gC3imVVeqjCaTWBh4X2HC6QtpgYLN4WlqlRv5BtNu6QpLem65lpQ,3,True,j9gC3imVVeqjCaTWBh4X2HC6QtpgYLN4WlqlRv5BtNu6QpLem65lpQ,
+https://www.zi.de/,200,fdC8eg3y,7,False,fdC8eg3y_1Mq8wNYxveVVnDsuty33k--ZzY7g0_ji5Bf-xDl_y4ZOw,
+https://ecotable.fr/,200,,0,,,
+https://www.blgwonen.nl/home.html,200,7ZGfgPznMer80LKi/B5qxRiEMVAjZ/oW,17,True,7ZGfgPznMer80LKi/B5qxRiEMVAjZ/oW,

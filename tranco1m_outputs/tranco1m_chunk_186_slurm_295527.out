@@ -1,0 +1,121 @@
+Starting CSP filter pipeline for tranco1m_chunk_186.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_186.csv
+[resume] Found existing output - 0 URLs already done
+[resume] Remaining URLs to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://sdafmh.org.uk
+[DEBUG] [probe] URL=https://furosemide.wtf
+[DEBUG] [probe] URL=https://otravite.biz
+[DEBUG] [probe] URL=https://jornalbomdia.com.br
+[DEBUG] [probe] URL=https://pelotas.com.br
+[DEBUG] [probe] URL=https://portaldaconsolacao.com.br
+[DEBUG] [probe] URL=https://zeughauskeller.ch
+[DEBUG] [probe] URL=https://22bethu.com
+[DEBUG] [probe] URL=https://annuairefree.com
+[DEBUG] [probe] URL=https://articlefiesta.com
+[DEBUG] [probe] URL=https://bassboatcentral.com
+[DEBUG] [probe] URL=https://caringcross.com
+[DEBUG] [probe] URL=https://chattrube.com
+[DEBUG] [probe] URL=https://cornishpastyco.com
+[DEBUG] [probe] URL=https://dramapothecary.com
+[DEBUG] [probe] URL=https://energiefitness.com
+[DEBUG] [probe] URL=https://francandelerablo.com
+[DEBUG] [probe] URL=https://freealarmapp.com
+[DEBUG] [probe] URL=https://guarinodesign.com
+[DEBUG] [probe] URL=https://hornysextube.com
+[DEBUG] [probe] URL=https://humcommerce.com
+[DEBUG] [probe] URL=https://hypecbdstore.com
+[DEBUG] [probe] URL=https://innowise-group.com
+[DEBUG] [probe] URL=https://kareasbetguncel.com
+[DEBUG] [probe] URL=https://littlepartners.com
+[DEBUG] [probe] URL=https://livezesty.com
+[DEBUG] [probe] URL=https://mgislots.com
+[DEBUG] [probe] URL=https://middletownautism.com
+[DEBUG] [probe] URL=https://nkfu.com
+[DEBUG] [probe] URL=https://panfeast.com
+[DEBUG] [probe] URL=https://pearlpaint.com
+[DEBUG] [probe] URL=https://placestostay.com
+[DEBUG] [probe] URL=https://rocketclicks.com
+[DEBUG] [probe] URL=https://rockradio.com
+[DEBUG] [probe] URL=https://ryokushaka.com
+[DEBUG] [probe] URL=https://simplyconvivial.com
+[DEBUG] [probe] URL=https://slotv.com
+[DEBUG] [probe] URL=https://sustainabilitytracker.com
+[DEBUG] [probe] URL=https://topgearautosport.com
+[DEBUG] [probe] URL=https://tordarkmarketweb.com
+[DEBUG] [probe] URL=https://tradewindsimports.com
+[DEBUG] [probe] URL=https://vagas.com
+[DEBUG] [probe] URL=https://vanishingbees.com
+[DEBUG] [probe] URL=https://synthroid.company
+[DEBUG] [probe] URL=https://empoweryoutherasmus.eu
+[DEBUG] [probe] URL=https://supplychaininfo.eu
+[DEBUG] [probe] URL=https://fu.ga
+[DEBUG] [probe] URL=https://hirek.hu
+[DEBUG] [probe] URL=https://semums.ac.ir
+[DEBUG] [probe] URL=https://rs-watanabe.co.jp
+[DEBUG] [probe] URL=https://jfma.or.jp
+[DEBUG] [probe] URL=https://ponos.jp
+[DEBUG] [probe] URL=https://anonymousemail.me
+[DEBUG] [probe] URL=https://2o7.net
+[DEBUG] [probe] URL=https://ccbh.net
+[DEBUG] [probe] URL=https://partnerselect.net
+[DEBUG] [probe] URL=https://w18.net
+[DEBUG] [probe] URL=https://andolives.nl
+[DEBUG] [probe] URL=https://raadsleden.nl
+[DEBUG] [probe] URL=https://vosinterieur.nl
+[DEBUG] [probe] URL=https://aegidian.org
+[DEBUG] [probe] URL=https://ccgsd-ccdgs.org
+[DEBUG] [probe] URL=https://ctdatacollaborative.org
+[DEBUG] [probe] URL=https://demnetafrica.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://freealarmapp.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ccgsd-ccdgs.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://otravite.biz
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ryokushaka.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://hornysextube.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://portaldaconsolacao.com.br
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://sdafmh.org.uk
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://energiefitness.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://tordarkmarketweb.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ponos.jp
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://jornalbomdia.com.br
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://dramapothecary.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://anonymousemail.me
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://partnerselect.net
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ctdatacollaborative.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://raadsleden.nl
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://guarinodesign.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://semums.ac.ir
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://pelotas.com.br
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://livezesty.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://placestostay.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://sustainabilitytracker.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://innowise-group.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://rocketclicks.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://articlefiesta.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://andolives.nl
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://nkfu.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://vagas.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://kareasbetguncel.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://hirek.hu
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://fu.ga
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://vanishingbees.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://empoweryoutherasmus.eu
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://cornishpastyco.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://2o7.net
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://w18.net
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://hypecbdstore.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://supplychaininfo.eu
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ccbh.net
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://rockradio.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://francandelerablo.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://slotv.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://tradewindsimports.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://rs-watanabe.co.jp
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://pearlpaint.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://jfma.or.jp
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://vosinterieur.nl
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://22bethu.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://zeughauskeller.ch
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://chattrube.com

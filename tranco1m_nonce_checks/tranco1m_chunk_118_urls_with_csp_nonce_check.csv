@@ -1,0 +1,10 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://gns3.com/,200,5a6578e27af1f791576ffb37344c648b,1,True,5a6578e27af1f791576ffb37344c648b,
+https://www.pur.com/,200,,0,,,
+https://gearset.com/,200,hDWZyAhBy0V/oufuAJHCuw==,18,True,hDWZyAhBy0V/oufuAJHCuw==,
+https://photostamps.com/,200,bec75d5cc2,7,True,bec75d5cc2,
+https://cloud.google.com/,200,GhGsS6PvjOTtVoEtDlvR8g,21,True,GhGsS6PvjOTtVoEtDlvR8g,
+https://www.zwitserleven.nl/,200,F72c9M1bhMQZufVMTo3hZ47k,16,True,F72c9M1bhMQZufVMTo3hZ47k,
+https://vision.se/,200,1d8fbb50-ca62-11f0-a618-f9ee2db6b030,58,True,1d8fbb50-ca62-11f0-a618-f9ee2db6b030,
+https://www.atlasofmutualheritage.nl/,200,aGscJduRsyjLbESNlv8T,11,True,aGscJduRsyjLbESNlv8T,
+https://aktuar.de/de/,200,BpaZLxm,8,False,BpaZLxm_ktt_SRlbTrbk6MJIpjsQNzF94nH2iIEEq5UG8729CyxVUQ,

@@ -1,0 +1,21 @@
+Starting Nonce spotcheck for tranco1m_chunk_174_urls_with_csp.csv
+              dataset  ...                                              error
+0  tranco1m_chunk_174  ...  https+http fail: HTTPSConnectionPool(host='ant...
+1  tranco1m_chunk_174  ...  https+http fail: HTTPSConnectionPool(host='par...
+2  tranco1m_chunk_174  ...  https+http fail: HTTPSConnectionPool(host='tel...
+3  tranco1m_chunk_174  ...  https+http fail: HTTPSConnectionPool(host='lig...
+4  tranco1m_chunk_174  ...  https+http fail: HTTPSConnectionPool(host='mos...
+
+[5 rows x 31 columns]
+Index(['dataset', 'dataset_csv', 'visit_id', 'fetched_at', 'input_url', 'url',
+       'final_url', 'redirect_chain_len', 'status_code', 'etld1',
+       'csp_header_name', 'csp_header_value', 'csp_report_only_name',
+       'csp_report_only_value', 'meta_csp', 'has_nonce', 'sf_nonce',
+       'sf_strict_dynamic', 'sf_unsafe_inline', 'sf_unsafe_eval',
+       'sf_wildcard', 'sf_uses_data', 'sf_uses_blob', 'ssl_verify_fallback',
+       'tried_http', 'strict_transport_security', 'x_frame_options',
+       'x_content_type_options', 'referrer_policy', 'permissions_policy',
+       'error', 'effective_csp'],
+      dtype='object')
+Wrote: ./tranco1m_nonce_checks/tranco1m_chunk_174_urls_with_csp_nonce_check.csv
+Nonce spotcheck for tranco1m_chunk_174_urls_with_csp.csv completed

@@ -1,0 +1,70 @@
+Starting CSP filter pipeline for tranco1m_chunk_174.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_174.csv
+[resume] Remaining URLs to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://partridges.co.uk
+[DEBUG] [probe] URL=https://rapidolondon.com.br
+[DEBUG] [probe] URL=https://care-show.com
+[DEBUG] [probe] URL=https://clarkspest.com
+[DEBUG] [probe] URL=https://crumplepop.com
+[DEBUG] [probe] URL=https://delitefulboutique.com
+[DEBUG] [probe] URL=https://e-conomic.com
+[DEBUG] [probe] URL=https://essay-online.com
+[DEBUG] [probe] URL=https://francoespanolas.com
+[DEBUG] [probe] URL=https://haigpoint.com
+[DEBUG] [probe] URL=https://inspirationpeak.com
+[DEBUG] [probe] URL=https://katerusby.com
+[DEBUG] [probe] URL=https://lacp.com
+[DEBUG] [probe] URL=https://lumoid.com
+[DEBUG] [probe] URL=https://meteo-villes.com
+[DEBUG] [probe] URL=https://myconferencesuite.com
+[DEBUG] [probe] URL=https://sahibinebak.com
+[DEBUG] [probe] URL=https://sevenspark.com
+[DEBUG] [probe] URL=https://siegeldivorcelaw.com
+[DEBUG] [probe] URL=https://smloudtrack.com
+[DEBUG] [probe] URL=https://sportsbettingevents.com
+[DEBUG] [probe] URL=https://traffic-distribution.com
+[DEBUG] [probe] URL=https://wooji-juice.com
+[DEBUG] [probe] URL=https://oxigin.de
+[DEBUG] [probe] URL=https://r-l-x.de
+[DEBUG] [probe] URL=https://intokustannus.fi
+[DEBUG] [probe] URL=https://bourse-de-paris.fr
+[DEBUG] [probe] URL=https://bizmakebiz.co.il
+[DEBUG] [probe] URL=https://stpeter.im
+[DEBUG] [probe] URL=https://acharya.ac.in
+[DEBUG] [probe] URL=https://betmatik.info
+[DEBUG] [probe] URL=https://qonversion.io
+[DEBUG] [probe] URL=https://deaplanetalibri.it
+[DEBUG] [probe] URL=https://mostradoltremare.it
+[DEBUG] [probe] URL=https://idverde.nl
+[DEBUG] [probe] URL=https://lightfactory.org
+[DEBUG] [probe] URL=https://internetstandard.pl
+[DEBUG] [probe] URL=https://twhealth.org.tw
+[DEBUG] [probe] URL=https://antiraid.com.ua
+[DEBUG] [probe] URL=https://michaelkorshandbagss.co.uk
+[DEBUG] [probe] URL=https://coregas.com.au
+[DEBUG] [probe] URL=https://scti.com.au
+[DEBUG] [probe] URL=https://molnuir.best
+[DEBUG] [probe] URL=https://banese.com.br
+[DEBUG] [probe] URL=https://cec.com.br
+[DEBUG] [probe] URL=https://affinitycu.ca
+[DEBUG] [probe] URL=https://media.cat
+[DEBUG] [probe] URL=https://thenorth-face.com.co
+[DEBUG] [probe] URL=https://acconci.com
+[DEBUG] [probe] URL=https://bluesprigautism.com
+[DEBUG] [probe] URL=https://boutiquelesfleurs.com
+[DEBUG] [probe] URL=https://capitolromance.com
+[DEBUG] [probe] URL=https://chessking.com
+[DEBUG] [probe] URL=https://fromscratchfast.com
+[DEBUG] [probe] URL=https://hannasomatics.com
+[DEBUG] [probe] URL=https://insolroll.com
+[DEBUG] [probe] URL=https://jamiemetzl.com
+[DEBUG] [probe] URL=https://jeanpierreklifa.com
+[DEBUG] [probe] URL=https://justdreamweaver.com
+[DEBUG] [probe] URL=https://maujor.com
+[DEBUG] [probe] URL=https://pineisland-eagle.com
+[DEBUG] [probe] URL=https://swaddlebee.com
+[DEBUG] [probe] URL=https://taxsavant.com
+[DEBUG] [probe] URL=https://themafiaboss.com

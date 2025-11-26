@@ -1,0 +1,83 @@
+Starting CSP filter pipeline for tranco1m_chunk_026.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_026.csv
+[filter] Removed existing output file: ./tranco1m_csps/tranco1m_chunk_026_urls_with_csp.csv
+[filter] Valid domains to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://jkzpl.cn
+[DEBUG] [probe] URL=https://ks55.cn
+[DEBUG] [probe] URL=https://lwhns.cn
+[DEBUG] [probe] URL=https://gzyingbao.cn
+[DEBUG] [probe] URL=https://itanway.com.cn
+[DEBUG] [probe] URL=https://szweihan.com.cn
+[DEBUG] [probe] URL=https://ngage.cn
+[DEBUG] [probe] URL=https://urbgroup.cn
+[DEBUG] [probe] URL=https://myplatform.com.cn
+[DEBUG] [probe] URL=https://esban.cn
+[DEBUG] [probe] URL=https://kouzang.cn
+[DEBUG] [probe] URL=https://hxb8w.cn
+[DEBUG] [probe] URL=https://cbayp.cn
+[DEBUG] [probe] URL=https://chuyain.cn
+[DEBUG] [probe] URL=https://x9314.cn
+[DEBUG] [probe] URL=https://multiplemyeloma.cc
+[DEBUG] [probe] URL=https://11y87d.cn
+[DEBUG] [probe] URL=https://kanjx.cn
+[DEBUG] [probe] URL=https://nyxam.cn
+[DEBUG] [probe] URL=https://fgya.cn
+[DEBUG] [probe] URL=https://gfvc.cn
+[DEBUG] [probe] URL=https://ylyjzs.com
+[DEBUG] [probe] URL=https://0596buy.cn
+[DEBUG] [probe] URL=https://k705.cn
+[DEBUG] [probe] URL=https://meeposhop.com
+[DEBUG] [probe] URL=https://sxseeds.com.cn
+[DEBUG] [probe] URL=https://nyhhy.cn
+[DEBUG] [probe] URL=https://xiangtangpu.cn
+[DEBUG] [probe] URL=https://t2t1.cn
+[DEBUG] [probe] URL=https://ybnw.com.cn
+[DEBUG] [probe] URL=https://jijin8.net
+[DEBUG] [probe] URL=https://jdlnw.cn
+[DEBUG] [probe] URL=https://paotui123.cn
+[DEBUG] [probe] URL=https://pixelpro.cn
+[DEBUG] [probe] URL=https://rghhj.cn
+[DEBUG] [probe] URL=https://ctaj.cn
+[DEBUG] [probe] URL=https://hgzq.cn
+[DEBUG] [probe] URL=https://mayichain.cn
+[DEBUG] [probe] URL=https://giisoo.cn
+[DEBUG] [probe] URL=https://yunweiba.cn
+[DEBUG] [probe] URL=https://eaaqh13.cn
+[DEBUG] [probe] URL=https://ht9999.cn
+[DEBUG] [probe] URL=https://qafgyvhi.cn
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://itanway.com.cn
+[DEBUG] [probe] URL=https://qiyuanfeng.com
+[DEBUG] [probe] URL=https://eoonoo.com.cn
+[DEBUG] [probe] URL=https://intrument.com.cn
+[DEBUG] [probe] URL=https://gngas.cn
+[DEBUG] [probe] URL=https://hua78.cn
+[DEBUG] [probe] URL=https://11g56x.cn
+[DEBUG] [probe] URL=https://pangosoft.cn
+[DEBUG] [probe] URL=https://qdniit.cn
+[DEBUG] [probe] URL=https://yb13.cn
+[DEBUG] [probe] URL=https://syblklt.cn
+[DEBUG] [probe] URL=https://jxbook.com.cn
+[DEBUG] [probe] URL=https://cr668.cn
+[DEBUG] [probe] URL=https://hunanren.cn
+[DEBUG] [probe] URL=https://lnfilm.cn
+[DEBUG] [probe] URL=https://pule.net.cn
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://syblklt.cn
+[DEBUG] [probe] URL=https://lindisha.cn
+[DEBUG] [probe] URL=https://ryfood.com.cn
+[DEBUG] [probe] URL=https://ayhtuvh.cn
+[DEBUG] [probe] URL=https://11d29h.cn
+[DEBUG] [probe] URL=https://deercolor.com
+[DEBUG] [probe] URL=https://hbbtyj.com.cn
+[DEBUG] [probe] URL=https://cookjob.net.cn
+[DEBUG] [probe] URL=https://adrxhg.cn
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://jkzpl.cn
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://hxb8w.cn
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ks55.cn
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://cbayp.cn
+[DEBUG] [probe] URL=https://wpgmg.cn
+[DEBUG] [probe] URL=https://jzdw.net
+[DEBUG] [probe] URL=https://hpoc.cn
+[DEBUG] [probe] URL=https://rfvw.cn

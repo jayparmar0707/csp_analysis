@@ -1,0 +1,7 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.broadcom.com:443/products/software/aiops-observability/tanzu-observability,200,MGJkZDMxZmRkMg/ZDQ1NzAwODQ4YTcyMzU=,5,True,MGJkZDMxZmRkMg/ZDQ1NzAwODQ4YTcyMzU=,
+https://www.rioopen.com/pt-br,200,d890a95a-2e85-442d-bf1c-da24f1669143,7,True,d890a95a-2e85-442d-bf1c-da24f1669143,
+https://www.instagram.com/,200,CVmVtqtc,40,True,CVmVtqtc,
+https://webscraper.io/,200,iTfnMjhfLeKBvCfME67jVuR4nRd4RJ2V,1,True,iTfnMjhfLeKBvCfME67jVuR4nRd4RJ2V,
+https://www.engie-homeservices.fr/,200,OEO0iqPLpmf4uPzsLOGxwfnz,10,True,OEO0iqPLpmf4uPzsLOGxwfnz,
+https://brasstrains.com/,200,RDByWDFRYTJLVnJsS3NvbmtrMWFtWnQ3UnIzT3VMa1c=,0,False,,

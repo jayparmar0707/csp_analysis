@@ -1,0 +1,9 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://wetdry.world/,200,+RpZH1OBe8k2713WJIHfag==,0,False,,
+https://www.broadcom.com/products/software/value-stream-management/rally,200,ZTc3NjgyMjk3YQ/ZjBiMDczOGZhNjkwNGY=,5,True,ZTc3NjgyMjk3YQ/ZjBiMDczOGZhNjkwNGY=,
+https://www.viviun.com/,200,DhLO4+ZdEM2LZkwUN8eS2w==,2,True,DhLO4+ZdEM2LZkwUN8eS2w==,
+https://www.paypal.com/jp/home,200,YjUyOWZiNWYtYjNjMS00MWUzLWI3YTItZmIzMjRjNDRiMmE1,14,True,YjUyOWZiNWYtYjNjMS00MWUzLWI3YTItZmIzMjRjNDRiMmE1,
+https://glasgow.social/,200,zTKn2au09eeYRnw42J1v6g==,0,False,,
+https://www.eucast.org/,200,Olf8nNIdcP8hk2sysuhGovvSpYmZg2-BNu-FGDQtAeowdMqwcWhf1w,6,True,Olf8nNIdcP8hk2sysuhGovvSpYmZg2-BNu-FGDQtAeowdMqwcWhf1w,
+https://homelet.co.uk/,200,15bab8699e7b4ee0ac19b650448c2a81,0,False,,
+https://vedantalimited.com/,200,42697557635344489217858617418774,0,False,,

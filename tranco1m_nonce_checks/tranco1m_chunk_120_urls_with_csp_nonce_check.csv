@@ -1,0 +1,7 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://source.thenbs.com/bimlibrary,200,DENzmYIOEtGLoYiBEnoUtQ==,0,False,,
+https://www.triodos.de/,200,3b674422-f426-41eb-966d-9c6fe71aec89,4,True,3b674422-f426-41eb-966d-9c6fe71aec89,
+https://www.walmartphotocentre.ca/,200,bd507e6eccc47f238b34c3b022759809,17,True,bd507e6eccc47f238b34c3b022759809,
+https://sso.passport.yandex.ru/push?retpath=https%3A%2F%2Fedadeal.ru%2F&uuid=2ad527e3-4455-400b-adbf-62760494f564,200,fdfba4886eb6e2e7cf23b4bbb86a0b7e,1,True,fdfba4886eb6e2e7cf23b4bbb86a0b7e,
+https://www.artm.quebec/,200,b9acbb4d2e,34,True,b9acbb4d2e,
+https://www.simplytel.de/,200,e4cfcacf7b2b4869304efafff22c420c,6,True,d210c479e170dbb2a8a9aa9d4d687904,

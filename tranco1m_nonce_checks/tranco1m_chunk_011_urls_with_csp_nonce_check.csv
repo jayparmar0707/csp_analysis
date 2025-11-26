@@ -1,0 +1,8 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.gov.uk/government/organisations/ministry-of-defence,200,CdGLUuCzbs78slHS6nQMEg==,2,True,CdGLUuCzbs78slHS6nQMEg==,
+https://gns3.com/,200,d451182aa9a0fb07b749aa90b89f61d9,1,True,d451182aa9a0fb07b749aa90b89f61d9,
+https://www.isrctn.com/,200,vX0l4UuD3TqjclyYzJg3ag==,5,True,vX0l4UuD3TqjclyYzJg3ag==,
+https://app.kit.com:443/users/login,200,,12,,9fDh2ajCX0tt4NjDee4AGw==,
+https://www.unimart.com/,200,fe40b21c98a12709f92936155914c78d,8,True,fe40b21c98a12709f92936155914c78d,
+https://www.giftcards.com/us/en,200,l-NjL0Hm00yqhriGLLlf8w,1,True,l-NjL0Hm00yqhriGLLlf8w,
+https://internetconsultatie.nl/,200,t8wT12DMjUcSIpfkYuKVxn1/z7msCk9NLQW1cF5bUxI=,1,True,t8wT12DMjUcSIpfkYuKVxn1/z7msCk9NLQW1cF5bUxI=,

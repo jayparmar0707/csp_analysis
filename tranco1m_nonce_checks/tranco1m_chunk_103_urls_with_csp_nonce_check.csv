@@ -1,0 +1,10 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://play.google.com/store/games?device=windows,200,C8pT4Fj0mhswEMx1rPxGVQ,26,True,C8pT4Fj0mhswEMx1rPxGVQ,
+https://direitonet.com.br/,200,46df539e-cf59-4934-bc63-741a43724ecb,10,True,46df539e-cf59-4934-bc63-741a43724ecb,
+https://emurj.com/womens/vintage?from=ec,200,afbed197c7b18adcb266a4ae7959e6d2,9,True,afbed197c7b18adcb266a4ae7959e6d2,
+https://forospyware.com/,200,ljP7RpXV253RbjxvtvomOBcW1,29,True,ljP7RpXV253RbjxvtvomOBcW1,
+https://cancer.ca/en/about-us/prostate-cancer,200,cf3f6db2afe54fb9a9a29a73c0bd73ec,12,True,cf3f6db2afe54fb9a9a29a73c0bd73ec,
+https://steenwijkerland.nl/,200,NjkzNzNjMDktMTU4ZS00OTBlLWIzMDMtZDg1ZGE0M2FjMDli,13,True,NjkzNzNjMDktMTU4ZS00OTBlLWIzMDMtZDg1ZGE0M2FjMDli,
+https://www.gotocompany.com/,200,6+j8EOxnB9gU/02wiNfoxQ==,12,True,6+j8EOxnB9gU/02wiNfoxQ==,
+https://quokk.au/,200,ttXDgoEb4y,9,True,ttXDgoEb4y,
+https://redcross.sg/,200,jdsjnjk52435njk4354knl,0,False,,

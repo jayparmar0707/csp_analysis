@@ -1,0 +1,4 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.jrebel.com/,200,,2,,wH4Pcc-rG5ZmpxTNIkGwUg,
+https://sigmoid.social/,200,OpcbbcHBksw3X8v4GPrMVw==,0,False,,
+https://kfst.dk/,200,JYaZGkHUcF9ZA68QdCCESw==,4,True,JYaZGkHUcF9ZA68QdCCESw==,

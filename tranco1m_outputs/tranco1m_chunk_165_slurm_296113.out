@@ -1,0 +1,79 @@
+Starting CSP filter pipeline for tranco1m_chunk_165.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_165.csv
+[filter] Removed existing output file: ./tranco1m_csps/tranco1m_chunk_165_urls_with_csp.csv
+[filter] Valid domains to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://unitybooks.co.nz
+[DEBUG] [probe] URL=https://novaregion.org
+[DEBUG] [probe] URL=https://allekurier.pl
+[DEBUG] [probe] URL=https://sirimo.co.uk
+[DEBUG] [probe] URL=https://npia.police.uk
+[DEBUG] [probe] URL=https://vfh.ae
+[DEBUG] [probe] URL=https://theworkpit.com.au
+[DEBUG] [probe] URL=https://bbwmilftube.com
+[DEBUG] [probe] URL=https://burrellcollection.com
+[DEBUG] [probe] URL=https://czwrestling.com
+[DEBUG] [probe] URL=https://fiatpress.com
+[DEBUG] [probe] URL=https://fjexpeditions.com
+[DEBUG] [probe] URL=https://gbrailfreight.com
+[DEBUG] [probe] URL=https://gentaur.com
+[DEBUG] [probe] URL=https://heluvagood.com
+[DEBUG] [probe] URL=https://kensetsu-plaza.com
+[DEBUG] [probe] URL=https://mayyam.com
+[DEBUG] [probe] URL=https://mygrandstrandhealth.com
+[DEBUG] [probe] URL=https://peachweathers.com
+[DEBUG] [probe] URL=https://retrogamingmagazine.com
+[DEBUG] [probe] URL=https://shipsmonthly.com
+[DEBUG] [probe] URL=https://sinfinimusic.com
+[DEBUG] [probe] URL=https://sympla.com
+[DEBUG] [probe] URL=https://tendercareltd.com
+[DEBUG] [probe] URL=https://toramp.com
+[DEBUG] [probe] URL=https://flixbus.cz
+[DEBUG] [probe] URL=https://beis.de
+[DEBUG] [probe] URL=https://gratis-hoerspiele.de
+[DEBUG] [probe] URL=https://jogkodex.hu
+[DEBUG] [probe] URL=https://mailtoday.in
+[DEBUG] [probe] URL=https://gungendo.co.jp
+[DEBUG] [probe] URL=https://sint.nl
+[DEBUG] [probe] URL=https://primegibraltar.co.uk
+[DEBUG] [probe] URL=https://bjr.org.uk
+[DEBUG] [probe] URL=https://bookmaker.xyz
+[DEBUG] [probe] URL=https://babyanything.com.au
+[DEBUG] [probe] URL=https://coolkidz.com.au
+[DEBUG] [probe] URL=https://stadtarchiv-schaffhausen.ch
+[DEBUG] [probe] URL=https://backyardfortworth.com
+[DEBUG] [probe] URL=https://gipartners.com
+[DEBUG] [probe] URL=https://laokay.com
+[DEBUG] [probe] URL=https://loongon.com
+[DEBUG] [probe] URL=https://mibotadevino.com
+[DEBUG] [probe] URL=https://montereybaywhalewatch.com
+[DEBUG] [probe] URL=https://vogalonga.com
+[DEBUG] [probe] URL=https://xsz-av.com
+[DEBUG] [probe] URL=https://rieker-eshop.cz
+[DEBUG] [probe] URL=https://adelswelt.de
+[DEBUG] [probe] URL=https://gites-de-france-calvados.fr
+[DEBUG] [probe] URL=https://okmugello.it
+[DEBUG] [probe] URL=https://twin2.co.jp
+[DEBUG] [probe] URL=https://sweecheong.com.my
+[DEBUG] [probe] URL=https://combataircraft.net
+[DEBUG] [probe] URL=https://breathelondon.org
+[DEBUG] [probe] URL=https://jainqq.org
+[DEBUG] [probe] URL=https://massadvocates.org
+[DEBUG] [probe] URL=https://newcomm.org
+[DEBUG] [probe] URL=https://pharmasug.org
+[DEBUG] [probe] URL=https://worldwariiaviation.org
+[DEBUG] [probe] URL=https://panama2019.pa
+[DEBUG] [probe] URL=https://mod.gov.rw
+[DEBUG] [probe] URL=https://semilac.co.uk
+[DEBUG] [probe] URL=https://thefarmgirl.co.uk
+[DEBUG] [probe] URL=https://88vv.click
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://unitybooks.co.nz
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://sirimo.co.uk
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://sympla.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://beis.de
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://sinfinimusic.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://vfh.ae
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://npia.police.uk
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://allekurier.pl

@@ -1,0 +1,10 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+http://pureshopping.com/,200,227d78724028404aba1ba3fec127e8a8,1,True,227d78724028404aba1ba3fec127e8a8,
+https://www.corrietenboom.com/,200,ge1c9abcd157eb9d0516d8bdcc87d577,2,True,ge1c9abcd157eb9d0516d8bdcc87d577,
+https://www.cilicia.com/,200,Xuigv7lk6HbrRRsA7ly4tQ,13,True,Xuigv7lk6HbrRRsA7ly4tQ,
+https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fsites.google.com%2Fa%2Fmp3dev.org%2Fwww&dsh=S1679696822%3A1764117361776825&followup=https%3A%2F%2Fsites.google.com%2Fa%2Fmp3dev.org%2Fwww&ifkv=ARESoU0m3etSaKCJHqip93VjB83h8b3ck0Qy0osa57YmDZFi5iK3wnWlW8JZty9g10PcJ4_kfQGt0w&osid=1&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin,200,1fOrpyTTTHCq,23,False,1fOrpyTTTHCq_YImcV0Hyg,
+https://peoplemaking.games/,200,xgPsLgh3NaYlhCgJ7+1nnA==,0,False,,
+https://www.paypal.com/de/webapps/mpp/home,200,ZWYzYzU3YWMtNjRiOC00NGVmLThhNDctNzBiNDdlOGMyNDQ2,14,True,ZWYzYzU3YWMtNjRiOC00NGVmLThhNDctNzBiNDdlOGMyNDQ2,
+https://www.cheshirefire.gov.uk/,200,2Y2lVGlxu+1ZkGARwvEikQ==,0,False,,
+https://functional.cafe/,200,zKsDbyaqv4kBIVUv2A0lVQ==,0,False,,
+https://pukeariki.com/,200,/qZyiBGXsL95uDlG5QzidWwM,3,True,/qZyiBGXsL95uDlG5QzidWwM,

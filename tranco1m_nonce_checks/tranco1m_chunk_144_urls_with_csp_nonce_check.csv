@@ -1,0 +1,6 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.facebook.com/BenjaminButtonMovie,400,tPKamZP7,1,True,tPKamZP7,
+https://www.franceobjetstrouves.fr/,200,e6502e39a0e9d4ee9c93c2ba7b282040,4,True,e6502e39a0e9d4ee9c93c2ba7b282040,
+https://forum.image.sc/,200,qf1Apzo3SktOrs9ZxLB60u6f3,41,True,qf1Apzo3SktOrs9ZxLB60u6f3,
+https://www.bundesdruckerei-gmbh.de/de,200,Rgr2g35td4,1,False,Rgr2g35td4_57pcUEsPz7A,
+https://shelter.moe/,200,M13a8hZa4XIE1E6T52kIMg==,0,False,,

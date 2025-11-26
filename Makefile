@@ -4,14 +4,14 @@ PYTHON := python
 
 # Core artifacts
 VENV           := csp_security_venv
-INPUT_CSV      := input/github1000.csv
-CRAWL_CSV      := output/urls_with_csp.csv
-ANALYSIS_DIR   := analysis_out
-NONCE_OUT_DIR  := out_nonce
-NONCE_SPOT_CSV := $(NONCE_OUT_DIR)/nonce_spotcheck.csv
+INPUT_CSV      := input/tranco1m.csv
+CRAWL_CSV      := tranco1m_combined/first.csv
+ANALYSIS_DIR   := tranco_analysis_out
+NONCE_OUT_DIR  := tranco_out_nonce
+NONCE_SPOT_CSV := tranco1m_combined/nonce.csv
 VISIT_ID       := 1
 CONCURRENCY    := 10
-FILE_TYPE      := png
+FILE_TYPE      := pdf
 NONCE_SPOT_N   := None
 NONCE_SPOT_WORKERS := 16
 IN_ROWS := 5000
@@ -92,8 +92,7 @@ $(CRAWL_CSV):
 		--input $(INPUT_CSV) \
 		--output $(CRAWL_CSV) \
 		--visit-id $(VISIT_ID) \
-		--concurrency $(CONCURRENCY) \
-		--rows ${ROWS}
+		--concurrency $(CONCURRENCY) 
 
 # Re-run stats-only (does NOT re-crawl; just reads the CSV).
 # If you want a stats-only entry point later, you can wrap get_stats() separately.

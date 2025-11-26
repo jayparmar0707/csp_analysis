@@ -1,0 +1,78 @@
+Starting CSP filter pipeline for tranco1m_chunk_156.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_156.csv
+[filter] Removed existing output file: ./tranco1m_csps/tranco1m_chunk_156_urls_with_csp.csv
+[filter] Valid domains to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://gamemakers.jp
+[DEBUG] [probe] URL=https://yumemesse.or.jp
+[DEBUG] [probe] URL=https://mrbetcasino.nz
+[DEBUG] [probe] URL=https://dojobali.org
+[DEBUG] [probe] URL=https://nsliforyouth.org
+[DEBUG] [probe] URL=https://ussdams.org
+[DEBUG] [probe] URL=https://magazynuj.pl
+[DEBUG] [probe] URL=https://afetplatformu.org.tr
+[DEBUG] [probe] URL=https://reviewmylife.co.uk
+[DEBUG] [probe] URL=https://idleon.wiki
+[DEBUG] [probe] URL=https://ahf.ca
+[DEBUG] [probe] URL=https://1966batmobile.com
+[DEBUG] [probe] URL=https://bongdaso.com
+[DEBUG] [probe] URL=https://capstonepartners.com
+[DEBUG] [probe] URL=https://chadbourne.com
+[DEBUG] [probe] URL=https://consciousentities.com
+[DEBUG] [probe] URL=https://dax-tourisme.com
+[DEBUG] [probe] URL=https://decadence-anime.com
+[DEBUG] [probe] URL=https://dmy-berlin.com
+[DEBUG] [probe] URL=https://dropcontact.com
+[DEBUG] [probe] URL=https://ecouterradioenligne.com
+[DEBUG] [probe] URL=https://enduraflap.com
+[DEBUG] [probe] URL=https://garralab.com
+[DEBUG] [probe] URL=https://hotrodsbyboyd.com
+[DEBUG] [probe] URL=https://lalunanuova.com
+[DEBUG] [probe] URL=https://lastminutebulharsko.com
+[DEBUG] [probe] URL=https://matchboxrestaurants.com
+[DEBUG] [probe] URL=https://maxandchloe.com
+[DEBUG] [probe] URL=https://monsieurstore.com
+[DEBUG] [probe] URL=https://okcountyrecords.com
+[DEBUG] [probe] URL=https://p69game7.com
+[DEBUG] [probe] URL=https://reasonpapers.com
+[DEBUG] [probe] URL=https://sportmacher.com
+[DEBUG] [probe] URL=https://thaiscore.com
+[DEBUG] [probe] URL=https://themeparks-uk.com
+[DEBUG] [probe] URL=https://ustradenumbers.com
+[DEBUG] [probe] URL=https://wheatkidsclothing.com
+[DEBUG] [probe] URL=https://yntxwl.com
+[DEBUG] [probe] URL=https://vgpparks.eu
+[DEBUG] [probe] URL=https://riauonline.co.id
+[DEBUG] [probe] URL=https://tessmann.it
+[DEBUG] [probe] URL=https://onelicense.net
+[DEBUG] [probe] URL=https://slidefinder.net
+[DEBUG] [probe] URL=https://cambodialandminemuseum.org
+[DEBUG] [probe] URL=https://eaachapter.org
+[DEBUG] [probe] URL=https://msia.org
+[DEBUG] [probe] URL=https://weatherwise.org
+[DEBUG] [probe] URL=https://andreearaicu.ro
+[DEBUG] [probe] URL=https://duab.se
+[DEBUG] [probe] URL=https://kinema.sk
+[DEBUG] [probe] URL=https://hyperdrug.co.uk
+[DEBUG] [probe] URL=https://qdevents.co.uk
+[DEBUG] [probe] URL=https://thames.me.uk
+[DEBUG] [probe] URL=https://beaumontsociety.org.uk
+[DEBUG] [probe] URL=https://geocoder.us
+[DEBUG] [probe] URL=https://dieselprogress.com
+[DEBUG] [probe] URL=https://happyfamilystore.best
+[DEBUG] [probe] URL=https://altadisusa.com
+[DEBUG] [probe] URL=https://antonioburgos.com
+[DEBUG] [probe] URL=https://bestfriendsbysheri.com
+[DEBUG] [probe] URL=https://bricoshoppe.com
+[DEBUG] [probe] URL=https://careerigniter.com
+[DEBUG] [probe] URL=https://davidoffgeneva.com
+[DEBUG] [probe] URL=https://ephemeride.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://sportmacher.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://afetplatformu.org.tr
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://reviewmylife.co.uk
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://garralab.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://idleon.wiki
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://lastminutebulharsko.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ahf.ca

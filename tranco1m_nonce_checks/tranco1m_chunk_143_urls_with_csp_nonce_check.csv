@@ -1,0 +1,4 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.ineco.com/ineco/,200,rAnd0m123,0,False,,
+https://www.powershop.com.au/,200,Zjc5MzlhM2QtNzBjNS00ZmYxLTg4MTYtNzNlMmNlZDk5NzFk,58,True,Zjc5MzlhM2QtNzBjNS00ZmYxLTg4MTYtNzNlMmNlZDk5NzFk,
+http://menestrel.fr/,,,,,,"HTTPConnectionPool(host='menestrel.fr', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x14eb53fdb690>, 'Connection to menestrel.fr timed out. (connect timeout=12)'))"

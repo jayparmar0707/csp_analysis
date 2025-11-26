@@ -1,0 +1,76 @@
+Starting CSP filter pipeline for tranco1m_chunk_172.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_172.csv
+[filter] Removed existing output file: ./tranco1m_csps/tranco1m_chunk_172_urls_with_csp.csv
+[filter] Valid domains to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://kverulant.org
+[DEBUG] [probe] URL=https://perinton.org
+[DEBUG] [probe] URL=https://srbr.org
+[DEBUG] [probe] URL=https://pillswithoutprescription.pro
+[DEBUG] [probe] URL=https://min-cultura.pt
+[DEBUG] [probe] URL=https://megavaz.ru
+[DEBUG] [probe] URL=https://hckosice.sk
+[DEBUG] [probe] URL=https://najpreprava.sk
+[DEBUG] [probe] URL=https://buseterim.com.tr
+[DEBUG] [probe] URL=https://naturalworldpets.co.uk
+[DEBUG] [probe] URL=https://therobertsontrust.org.uk
+[DEBUG] [probe] URL=https://sudestada.com.uy
+[DEBUG] [probe] URL=https://tourismabbotsford.ca
+[DEBUG] [probe] URL=https://zoloft.capetown
+[DEBUG] [probe] URL=https://fluoxetine.cfd
+[DEBUG] [probe] URL=https://anebquebec.com
+[DEBUG] [probe] URL=https://bigdropbrew.com
+[DEBUG] [probe] URL=https://bybonniejewelry.com
+[DEBUG] [probe] URL=https://cadeau3d.com
+[DEBUG] [probe] URL=https://carrollcomputinginc.com
+[DEBUG] [probe] URL=https://ciadosuplemento.com
+[DEBUG] [probe] URL=https://cocoandbreezy.com
+[DEBUG] [probe] URL=https://detroitmom.com
+[DEBUG] [probe] URL=https://jci-hitachi.com
+[DEBUG] [probe] URL=https://joehenrylovesyoumadly.com
+[DEBUG] [probe] URL=https://jun88ld.com
+[DEBUG] [probe] URL=https://landerscenter.com
+[DEBUG] [probe] URL=https://medecine-des-arts.com
+[DEBUG] [probe] URL=https://mommasgonecity.com
+[DEBUG] [probe] URL=https://novacarhire.com
+[DEBUG] [probe] URL=https://obsbackpacks.com
+[DEBUG] [probe] URL=https://parnassus.com
+[DEBUG] [probe] URL=https://samshek.com
+[DEBUG] [probe] URL=https://saudigermanhealth.com
+[DEBUG] [probe] URL=https://consobaby.de
+[DEBUG] [probe] URL=https://contrainformacion.es
+[DEBUG] [probe] URL=https://luxprint.es
+[DEBUG] [probe] URL=https://fintechasia.net
+[DEBUG] [probe] URL=https://starcomnetwork.net
+[DEBUG] [probe] URL=https://vntradesg.org
+[DEBUG] [probe] URL=https://ar-svx.ru
+[DEBUG] [probe] URL=https://meb-expo.ru
+[DEBUG] [probe] URL=https://buyalbuterol.shop
+[DEBUG] [probe] URL=https://luxoliving.com.au
+[DEBUG] [probe] URL=https://90phut.channel
+[DEBUG] [probe] URL=https://alley.com
+[DEBUG] [probe] URL=https://annickgoutal.com
+[DEBUG] [probe] URL=https://aquabumps.com
+[DEBUG] [probe] URL=https://beaumondetraveler.com
+[DEBUG] [probe] URL=https://bionaturgreen.com
+[DEBUG] [probe] URL=https://cinca.com
+[DEBUG] [probe] URL=https://enchantingbymoncheri.com
+[DEBUG] [probe] URL=https://excellencerhum.com
+[DEBUG] [probe] URL=https://giftrocker.com
+[DEBUG] [probe] URL=https://histosearch.com
+[DEBUG] [probe] URL=https://legendarytones.com
+[DEBUG] [probe] URL=https://mikeroweworks.com
+[DEBUG] [probe] URL=https://pieter.com
+[DEBUG] [probe] URL=https://sgonlinecasinosingapore.com
+[DEBUG] [probe] URL=https://tejwin.com
+[DEBUG] [probe] URL=https://tenga-global.com
+[DEBUG] [probe] URL=https://tensmusclestimulators.com
+[DEBUG] [probe] URL=https://throughtheloopyc.com
+[DEBUG] [probe] URL=https://pagepersonnel.es
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://cadeau3d.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://kverulant.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://zoloft.capetown
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://bybonniejewelry.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://aquabumps.com

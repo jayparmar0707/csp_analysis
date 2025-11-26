@@ -1,0 +1,9 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.google.com/,200,,12,,GMYXa3NnTGpm-1VA94MhMw,
+https://www.atb.com/personal/,200,A6G073+0vnE6ai2ShMHC4gyUCLWUa0uxdEkuL5eLk4w=,12,True,A6G073+0vnE6ai2ShMHC4gyUCLWUa0uxdEkuL5eLk4w=,
+https://www.pret.com:443/en-US,200,,24,,b1002145-bfd6-4bbe-b71b-023deefdd3d9,
+https://www.google.com/,200,,12,,iEQtV9kshG1rF4RG1edqZA,
+https://mockflow.com/,200,1c96a1569d0c4e908aa9f885b717a7fd,5,False,2d3d00e101b24bca8c066691f26800b2,
+https://www.planethoster.fr/,200,6b29ec7e7ef24ac29f64438897efc3ca3756c884421cfce861ffe2a4e2319f24,8,True,6b29ec7e7ef24ac29f64438897efc3ca3756c884421cfce861ffe2a4e2319f24,
+https://www.contractscounsel.com/,200,GuWSonZiPPTpRe72EDVzFw==,4,True,GuWSonZiPPTpRe72EDVzFw==,
+https://allegrolokalnie.pl/,200,HiLRagtfvZQPD6hNUUOC+Q,8,True,HiLRagtfvZQPD6hNUUOC+Q,

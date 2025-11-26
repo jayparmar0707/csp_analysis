@@ -1,0 +1,79 @@
+Starting CSP filter pipeline for tranco1m_chunk_019.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_019.csv
+[filter] Removed existing output file: ./tranco1m_csps/tranco1m_chunk_019_urls_with_csp.csv
+[filter] Valid domains to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://hgtsm.cn
+[DEBUG] [probe] URL=https://scczc.cn
+[DEBUG] [probe] URL=https://168mq.cn
+[DEBUG] [probe] URL=https://jtzpjx.cn
+[DEBUG] [probe] URL=https://37hl.net.cn
+[DEBUG] [probe] URL=https://ttgcjxlt.cn
+[DEBUG] [probe] URL=https://82372.cn
+[DEBUG] [probe] URL=https://fatre.cn
+[DEBUG] [probe] URL=https://dgfz.net.cn
+[DEBUG] [probe] URL=https://265zz.cn
+[DEBUG] [probe] URL=https://ok-export.com.cn
+[DEBUG] [probe] URL=https://tdmap.cn
+[DEBUG] [probe] URL=https://yudingla.com
+[DEBUG] [probe] URL=https://jehp.com.cn
+[DEBUG] [probe] URL=https://lpqo.com.cn
+[DEBUG] [probe] URL=https://jcsfoods.com
+[DEBUG] [probe] URL=https://xhgp.com.cn
+[DEBUG] [probe] URL=https://kp36.cn
+[DEBUG] [probe] URL=https://nbcchs.com.cn
+[DEBUG] [probe] URL=https://fzyl.net.cn
+[DEBUG] [probe] URL=https://tu51.cn
+[DEBUG] [probe] URL=https://angellawyer.com.cn
+[DEBUG] [probe] URL=https://sumelen.cn
+[DEBUG] [probe] URL=https://0757tz.cn
+[DEBUG] [probe] URL=https://27kqd15.cn
+[DEBUG] [probe] URL=https://71206.cn
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://angellawyer.com.cn
+[DEBUG] [probe] URL=https://hdjfw.cn
+[DEBUG] [probe] URL=https://xiazai9.cn
+[DEBUG] [probe] URL=https://sinq.cn
+[DEBUG] [probe] URL=https://cqxxw.net
+[DEBUG] [probe] URL=https://dxhx.com.cn
+[DEBUG] [probe] URL=https://dwenxue.cn
+[DEBUG] [probe] URL=https://rruyt.cn
+[DEBUG] [probe] URL=https://zaon.cn
+[DEBUG] [probe] URL=https://52345.org.cn
+[DEBUG] [probe] URL=https://shangrila-tour.com
+[DEBUG] [probe] URL=https://0002h.cn
+[DEBUG] [probe] URL=https://orphannet.cn
+[DEBUG] [probe] URL=https://icaigen.com
+[DEBUG] [probe] URL=https://nbbzmy.com
+[DEBUG] [probe] URL=https://hzyanyue.cn
+[DEBUG] [probe] URL=https://a7133.cn
+[DEBUG] [probe] URL=https://gelidun.cn
+[DEBUG] [probe] URL=https://huikeng.cn
+[DEBUG] [probe] URL=https://innogames.com.cn
+[DEBUG] [probe] URL=https://huankongjian.cn
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://0002h.cn
+[DEBUG] [probe] URL=https://iismm.com
+[DEBUG] [probe] URL=https://gzclub.pro
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://82372.cn
+[DEBUG] [probe] URL=https://cuha.com.cn
+[DEBUG] [probe] URL=https://shklsy.cn
+[DEBUG] [probe] URL=https://ubwuuh.cn
+[DEBUG] [probe] URL=https://51youhuimai.cn
+[DEBUG] [probe] URL=https://zhengchangming.cn
+[DEBUG] [probe] URL=https://managementbank.com.cn
+[DEBUG] [probe] URL=https://housedroid.com.cn
+[DEBUG] [probe] URL=https://zhushuan.cn
+[DEBUG] [probe] URL=https://gumeicnc.cn
+[DEBUG] [probe] URL=https://yquh.cn
+[DEBUG] [probe] URL=https://0555job.cn
+[DEBUG] [probe] URL=https://jbyxz.cn
+[DEBUG] [probe] URL=https://rdphz.cn
+[DEBUG] [probe] URL=https://mobiav.cn
+[DEBUG] [probe] URL=https://qnxe.cn
+[DEBUG] [probe] URL=https://ondochdu.cn
+[DEBUG] [probe] URL=https://i-smarteng.com
+[DEBUG] [probe] URL=https://dongqiudi.com
+[DEBUG] [probe] URL=https://keirin.jp
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://51youhuimai.cn
+[DEBUG] [probe] URL=https://kawade.co.jp

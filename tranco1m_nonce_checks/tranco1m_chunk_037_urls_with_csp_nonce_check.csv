@@ -1,0 +1,10 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.naftogaz.com/,200,anrcfY4KOTRWDrYY8bhQZQ==,4,True,anrcfY4KOTRWDrYY8bhQZQ==,
+https://aidemos.meta.com/segment-anything,200,vCOwsCjh,33,True,vCOwsCjh,
+https://www.facebook.com/,400,Z8CxKH4m,1,True,Z8CxKH4m,
+https://tenor.com/,200,ZjVmNWM4YjgtZjlmNy00MGE0LTg3MWMtZWVkYmVlOWMxM2Rk,3,True,ZjVmNWM4YjgtZjlmNy00MGE0LTg3MWMtZWVkYmVlOWMxM2Rk,
+https://www.google.com/,200,,12,,wn2B8FgnmzYcxTuZJ44Swg,
+https://www.plygem.com/,200,fb62678dda2b2c7b5f58b0a5886737bf1595cf710f53b6c20c8b3be262d4b963,32,True,fb62678dda2b2c7b5f58b0a5886737bf1595cf710f53b6c20c8b3be262d4b963,
+https://www.northstarshoes.com/,200,57454a6bf0ca37583886,8,True,57454a6bf0ca37583886,
+https://twin.com/,200,6eRP/ARWz+TMNe+lWm7iPA==,6,True,6eRP/ARWz+TMNe+lWm7iPA==,
+https://www.blackline.com/,200,LWKUG8jqatX0RwzUzzhd0A==,10,True,LWKUG8jqatX0RwzUzzhd0A==,

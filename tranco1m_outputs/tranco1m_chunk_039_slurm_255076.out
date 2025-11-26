@@ -1,0 +1,10 @@
+Starting CSP filter pipeline for tranco1m_chunk_039.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_039.csv
+[resume] Found existing output - 5000 URLs already done
+[resume] Remaining URLs to crawl: 0
+[DEBUG] [filter] Starting thread pool...
+
+[filter] Finished. Saved → ./tranco1m_csps/tranco1m_chunk_039_urls_with_csp.csv
+CSP filter pipeline for tranco1m_chunk_039.csv completed

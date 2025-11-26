@@ -1,0 +1,7 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.playthroneandliberty.com/en-us,200,,8,,3addc3d6745c4fc293aec43e16d78fe3,
+https://www.icdl.com/,200,4XQGeBGAxiCUxivUayBosQ,16,True,4XQGeBGAxiCUxivUayBosQ,
+https://zohobackstage.eu/,404,,0,,,
+https://services.global.ntt/en-us/,200,NTk5Njc3NTFub25jZS1yYW5kb20=,12,True,NTk5Njc3NTFub25jZS1yYW5kb20=,
+https://livellosegreto.it/,200,NJ7Kb7vCphDr1rgcGJfAiA==,0,False,,
+https://rutaxi.ru/,200,GY3V+5xDstKaVI+Md+hc+Q==,2,True,GY3V+5xDstKaVI+Md+hc+Q==,

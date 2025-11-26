@@ -1,0 +1,5 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.xolphin.com/ssl/,200,VSKyhu24FngiVN2ndPOWuKyiEto=,3,True,VSKyhu24FngiVN2ndPOWuKyiEto=,
+https://newleftreview.es/,200,9797138e1107b85bfc0e47186393067f,5,True,9797138e1107b85bfc0e47186393067f,
+https://www.eijsden-margraten.nl/nl,200,4d6bc000-8a6f-4eff-b8c9-779befcbcfa9,3,True,4d6bc000-8a6f-4eff-b8c9-779befcbcfa9,
+https://www.nl-ix.net/,200,O5mhKToackcpP2m0omRcDA==,0,False,,

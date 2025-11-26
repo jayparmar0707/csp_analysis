@@ -1,0 +1,10 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.cdr.com/,200,zcoOFUFRDAUXt8P4Mrm4zunvq2aqXPMa,2,False,Po4IT95RH3NMyg8g7ZhxhypjMz2qmVuZ,
+https://www.cosmocasino.com/en/,200,bda6061891674c5aa4933453329cc254,16,True,bda6061891674c5aa4933453329cc254,
+https://www.conocophillips.com/marathonoil/,200,U1L24N8018TUCY1M,6,True,Q961Q6G3DRJ19KUN,
+https://browzwear.com/,200,WwoCqX+ineRO6xCoBlhaTQ==,33,True,WwoCqX+ineRO6xCoBlhaTQ==,
+https://www.teamusa.com/,200,gaLLxBl/P4jVtTc9jQQYjw==,6,True,gaLLxBl/P4jVtTc9jQQYjw==,
+https://mastodon.design/,200,t1Vy/Y0sLiZEB3qmJW73vw==,0,False,,
+https://anaya.es/,200,kP9w3lW0Vf2y7Qx8bZ1hNQ==,1,True,kP9w3lW0Vf2y7Qx8bZ1hNQ==,
+https://www.easybell.de/,200,QDdxrGW2JbitRn3S9,28,False,QDdxrGW2JbitRn3S9_7GyM4rVCGDK42mwjOGZpM-Qbts4ot_87bbkw,
+https://www.sheypoor.com/,200,,0,,,

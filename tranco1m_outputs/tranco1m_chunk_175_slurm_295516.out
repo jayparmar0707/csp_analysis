@@ -1,0 +1,71 @@
+Starting CSP filter pipeline for tranco1m_chunk_175.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_175.csv
+[resume] Found existing output - 0 URLs already done
+[resume] Remaining URLs to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://brooklynmaker.com
+[DEBUG] [probe] URL=https://rachaelgrad.com
+[DEBUG] [probe] URL=https://bareminerals.jp
+[DEBUG] [probe] URL=https://music.co.jp
+[DEBUG] [probe] URL=https://shopforwatts.co.uk
+[DEBUG] [probe] URL=https://brancedshoes.com
+[DEBUG] [probe] URL=https://lauragodbold.com
+[DEBUG] [probe] URL=https://zulubeads.com
+[DEBUG] [probe] URL=https://diveintocode.jp
+[DEBUG] [probe] URL=https://thebikecollective.com.au
+[DEBUG] [probe] URL=https://camerawholesalers.com
+[DEBUG] [probe] URL=https://homefabricsindia.com
+[DEBUG] [probe] URL=https://la-gentile.com
+[DEBUG] [probe] URL=https://uniconta.com
+[DEBUG] [probe] URL=https://tritius.cz
+[DEBUG] [probe] URL=https://delaserkliniek.nl
+[DEBUG] [probe] URL=https://stickerkid.sg
+[DEBUG] [probe] URL=https://monacogroup.ca
+[DEBUG] [probe] URL=https://cnxlearn.com
+[DEBUG] [probe] URL=https://danvaletudo.com
+[DEBUG] [probe] URL=https://julis.de
+[DEBUG] [probe] URL=https://velo-route.fr
+[DEBUG] [probe] URL=https://theedition.mv
+[DEBUG] [probe] URL=https://different-bikes.nl
+[DEBUG] [probe] URL=https://annuaire.pro
+[DEBUG] [probe] URL=https://blendtec.uk
+[DEBUG] [probe] URL=https://commencal-jp.com
+[DEBUG] [probe] URL=https://damessafashion.com
+[DEBUG] [probe] URL=https://martinsshoestores.com
+[DEBUG] [probe] URL=https://tjkelly.com
+[DEBUG] [probe] URL=https://cykelgear.dk
+[DEBUG] [probe] URL=https://geoc.jp
+[DEBUG] [probe] URL=https://bungalowtradingco.com.au
+[DEBUG] [probe] URL=https://filaencolombia.com
+[DEBUG] [probe] URL=https://inter-miami-az.com
+[DEBUG] [probe] URL=https://jdhsports.com
+[DEBUG] [probe] URL=https://myjoliecandle.com
+[DEBUG] [probe] URL=https://optaline.com
+[DEBUG] [probe] URL=https://thelatinstore.com
+[DEBUG] [probe] URL=https://urara-hakusanbito.com
+[DEBUG] [probe] URL=https://goldsteig-wandern.de
+[DEBUG] [probe] URL=https://gron.uk
+[DEBUG] [probe] URL=https://baby-prestige.com
+[DEBUG] [probe] URL=https://eventrentalsystems.com
+[DEBUG] [probe] URL=https://gulfgoldgroup.com
+[DEBUG] [probe] URL=https://hyper-bingo.com
+[DEBUG] [probe] URL=https://unkoi.com
+[DEBUG] [probe] URL=https://mymonero.online
+[DEBUG] [probe] URL=https://weddingwish.com.au
+[DEBUG] [probe] URL=https://babeside.com
+[DEBUG] [probe] URL=https://backbayhardware.com
+[DEBUG] [probe] URL=https://sebonicfinancial.com
+[DEBUG] [probe] URL=https://toledano-mag.com
+[DEBUG] [probe] URL=https://dacice.cz
+[DEBUG] [probe] URL=https://bbk-berlin.de
+[DEBUG] [probe] URL=https://sundogbaelt.dk
+[DEBUG] [probe] URL=https://abshire.info
+[DEBUG] [probe] URL=https://miracleshome.org
+[DEBUG] [probe] URL=https://penarepoint.co.uk
+[DEBUG] [probe] URL=https://gymconcepts.ca
+[DEBUG] [probe] URL=https://fossilireland.com
+[DEBUG] [probe] URL=https://hecmo.com
+[DEBUG] [probe] URL=https://risettelingerie.com
+[DEBUG] [probe] URL=https://smartpropel.com

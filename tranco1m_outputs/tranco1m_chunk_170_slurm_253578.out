@@ -1,0 +1,73 @@
+Starting CSP filter pipeline for tranco1m_chunk_170.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_170.csv
+[resume] Remaining URLs to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://goo-dextractofficials.com
+[DEBUG] [probe] URL=https://hondatuningmagazine.com
+[DEBUG] [probe] URL=https://nbccindia.com
+[DEBUG] [probe] URL=https://plenary.com
+[DEBUG] [probe] URL=https://reamstories.com
+[DEBUG] [probe] URL=https://rinksidesportstampa.com
+[DEBUG] [probe] URL=https://sadaalomma.com
+[DEBUG] [probe] URL=https://sage-ereference.com
+[DEBUG] [probe] URL=https://tiempox.com
+[DEBUG] [probe] URL=https://upnriforum.com
+[DEBUG] [probe] URL=https://wolfgourmet.com
+[DEBUG] [probe] URL=https://xango.com
+[DEBUG] [probe] URL=https://deloitte.de
+[DEBUG] [probe] URL=https://glg-gesundheit.de
+[DEBUG] [probe] URL=https://newcollege.edu
+[DEBUG] [probe] URL=https://arcas.es
+[DEBUG] [probe] URL=https://freakland.es
+[DEBUG] [probe] URL=https://playbac.fr
+[DEBUG] [probe] URL=https://qlibri.it
+[DEBUG] [probe] URL=https://kyukyo-u.ac.jp
+[DEBUG] [probe] URL=https://diydatarecovery.nl
+[DEBUG] [probe] URL=https://adventconspiracy.org
+[DEBUG] [probe] URL=https://illustratedgarden.org
+[DEBUG] [probe] URL=https://daewoo.com.pk
+[DEBUG] [probe] URL=https://cleaninghouse24.ru
+[DEBUG] [probe] URL=https://karado.ru
+[DEBUG] [probe] URL=https://kroncbs.ru
+[DEBUG] [probe] URL=https://stimul57.ru
+[DEBUG] [probe] URL=https://xn--80adilbnkyeg0b8f4b.xn--p1ai
+[DEBUG] [probe] URL=https://onlinedrugstore.agency
+[DEBUG] [probe] URL=https://filba.org.ar
+[DEBUG] [probe] URL=https://theurbanhippie.biz
+[DEBUG] [probe] URL=https://theosophical.ca
+[DEBUG] [probe] URL=https://actuallyanna.com
+[DEBUG] [probe] URL=https://bowlingconcepts.com
+[DEBUG] [probe] URL=https://drafthistory.com
+[DEBUG] [probe] URL=https://itswalky.com
+[DEBUG] [probe] URL=https://kubexfitness.com
+[DEBUG] [probe] URL=https://micahcarrick.com
+[DEBUG] [probe] URL=https://powerfall.com
+[DEBUG] [probe] URL=https://stuffed-animals.com
+[DEBUG] [probe] URL=https://theeverydaymomlife.com
+[DEBUG] [probe] URL=https://thermopolis.com
+[DEBUG] [probe] URL=https://trendworldwide.com
+[DEBUG] [probe] URL=https://urspidershop.com
+[DEBUG] [probe] URL=https://vibiana.com
+[DEBUG] [probe] URL=https://zspc.com
+[DEBUG] [probe] URL=https://hc-vitkovice.cz
+[DEBUG] [probe] URL=https://dialog.de
+[DEBUG] [probe] URL=https://loba.de
+[DEBUG] [probe] URL=https://generasimaju.co.id
+[DEBUG] [probe] URL=https://worldwar2history.info
+[DEBUG] [probe] URL=https://tuttofarma.it
+[DEBUG] [probe] URL=https://mottox.co.jp
+[DEBUG] [probe] URL=https://belca.or.jp
+[DEBUG] [probe] URL=https://etn.news
+[DEBUG] [probe] URL=https://coolermedia.nl
+[DEBUG] [probe] URL=https://staantribune.nl
+[DEBUG] [probe] URL=https://ballance.co.nz
+[DEBUG] [probe] URL=https://futurechurch.org
+[DEBUG] [probe] URL=https://hipmimedan.org
+[DEBUG] [probe] URL=https://losangelespcg.org
+[DEBUG] [probe] URL=https://reyn.org
+[DEBUG] [probe] URL=https://olive-sretenka.ru
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://goo-dextractofficials.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://bowlingconcepts.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://nbccindia.com

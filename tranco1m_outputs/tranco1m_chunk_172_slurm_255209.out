@@ -1,0 +1,12 @@
+Starting CSP filter pipeline for tranco1m_chunk_172.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_172.csv
+[resume] Found existing output - 4995 URLs already done
+[resume] Remaining URLs to crawl: 5
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://branshes.com
+[DEBUG] [probe] URL=https://lilalu-shop.com
+[DEBUG] [probe] URL=https://destockdrive.com
+[DEBUG] [probe] URL=https://ivorydress.kz
+[DEBUG] [probe] URL=https://creatingbags.com

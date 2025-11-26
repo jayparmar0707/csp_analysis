@@ -1,0 +1,12 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.lancashirebusinessview.co.uk/,200,YMB4nUBwGUeJxW3WBE7LD7g2ixIyQLFQ,4,True,YMB4nUBwGUeJxW3WBE7LD7g2ixIyQLFQ,
+https://weirder.earth/,200,J/nMeSclSPulXVdYRCV9ug==,0,False,,
+https://organspende-register.de/erklaerendenportal/,200,RSQRJKqrGH45IJxyKL45RSdeklefXY0opbcstcdopstpqJKVWrsvwdenohi12,2,True,RSQRJKqrGH45IJxyKL45RSdeklefXY0opbcstcdopstpqJKVWrsvwdenohi12,
+https://adflegal.org/?utm_source=vanity-url&utm_medium=redirect&utm_campaign=alliancedefendingfreedom.org,200,FLkPhWkmP3ZjjWM/eVHuCWPDT/fu0f2+8ddao+zHZEE=,12,True,FLkPhWkmP3ZjjWM/eVHuCWPDT/fu0f2+8ddao+zHZEE=,
+https://www.gov.uk/browse/business,200,U6SOea2xBjyGL7ZrsF+lvw==,2,True,U6SOea2xBjyGL7ZrsF+lvw==,
+https://www.nationalvision.com/,200,,3,,e82d71c8d0ce4a0fba73ec9a22b609dd,
+https://creators.google/en-us/content-creation-products/own-your-content/web-stories/,200,,0,,,
+https://crazypeople.online/,200,a839e7878227e14f3a3c9915d36e6d26,1,True,a839e7878227e14f3a3c9915d36e6d26,
+https://www.babyscakes.fr/,200,MDE1YzQ3ODItZmNkYy00ZjdjLThiOTMtZjE4ZjQ1ODQyYzYy,7,True,MDE1YzQ3ODItZmNkYy00ZjdjLThiOTMtZjE4ZjQ1ODQyYzYy,
+https://www.johnsmith.co.uk/secure/login.asp?target=/default.asp,200,b48548c603f890cc430739aeb21e3048cf8c9eff,10,True,b48548c603f890cc430739aeb21e3048cf8c9eff,
+https://www.communicatierijk.nl/,200,YTA1ZjU3ZWItMTdiOC00MGY4LThjZTAtM2NiOWMwZjA0ZTkz,66,True,YTA1ZjU3ZWItMTdiOC00MGY4LThjZTAtM2NiOWMwZjA0ZTkz,

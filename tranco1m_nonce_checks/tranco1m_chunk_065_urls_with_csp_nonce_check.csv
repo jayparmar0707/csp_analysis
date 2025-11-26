@@ -1,0 +1,10 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.cvwizard.com/,200,8BTuJqAmrVaoYcO5qpUucA==,2,True,8BTuJqAmrVaoYcO5qpUucA==,
+https://www.araglegal.com/,200,eBHti2F1jJ1n4xosSb2p3fZwtGWT9kj7,7,True,eBHti2F1jJ1n4xosSb2p3fZwtGWT9kj7,
+https://www.headfirstbristol.co.uk/,200,bp9evk6jZ8e6Ty9ca1WoVw,1,False,oNTx8thWtplFe8yNTF7gg,
+https://about.google/,200,2rob,5,False,2rob_EiuZQfeYVZuR3LOsg,
+https://www.upn.edu.pe/,200,12b+C2aF6urHyLmycjEa4Q==,7,True,12b+C2aF6urHyLmycjEa4Q==,
+https://www.thealphabetgiftshop.co.uk/,200,,0,,,
+https://www.lempertz.com/de/,200,sOkUeRTKKqr0U6ovwFATEsEp20op5aSsdyO6,5,False,sOkUeRTKKqr0U6ovwFATEsEp20op5aSsdyO6_nAUcMSLixbvHYLTgQ,
+https://www.nix18.nl/,200,NmJlMjYxMDEtNDQyZi00YmU5LWFhNGUtNjAxZjY0ZDZlYTAz,55,True,NmJlMjYxMDEtNDQyZi00YmU5LWFhNGUtNjAxZjY0ZDZlYTAz,
+https://www.camsonline.com/,200,cmFuZG9tLWNzcC1ub25jZQ==,11,True,cmFuZG9tLWNzcC1ub25jZQ==,

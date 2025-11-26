@@ -1,0 +1,8 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.google.com/search?udm=50&aep=11,200,RteK2S0iSMIQCogueRJBTw,5,True,RteK2S0iSMIQCogueRJBTw,
+https://usebeacon.app/,200,OFFNL3CVdQIJOZ9f,1,True,OFFNL3CVdQIJOZ9f,
+https://www.google.com/,200,,12,,PRoHCaShB5gakdG6vQGTDg,
+https://www.nextgenatpfinals.com/en,200,dc792832-f31b-4ab0-9a8f-cf8115a74219,20,True,dc792832-f31b-4ab0-9a8f-cf8115a74219,
+https://obook.com/,,,,,,"HTTPSConnectionPool(host='obook.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, ""[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'obook.com'. (_ssl.c:1016)"")))"
+https://www.datavoorgezondheid.nl/,200,MWFhYzEwMGEtZTgzZS00YWY4LTlhYTctMTZiZDYxNzJhYmM1,73,True,MWFhYzEwMGEtZTgzZS00YWY4LTlhYTctMTZiZDYxNzJhYmM1,
+https://www.richardwinterton.co.uk/,200,09f3662220334d438f2261e8c92c063b,1,True,09f3662220334d438f2261e8c92c063b,

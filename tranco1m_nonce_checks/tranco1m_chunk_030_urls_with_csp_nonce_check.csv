@@ -1,0 +1,9 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://admob.google.com/home/,200,81c9hiLBhWv0ZLO6F2Y5Qw,12,True,81c9hiLBhWv0ZLO6F2Y5Qw,
+https://www.tmf-group.com,200,4bc8fe3d-caea-47ab-8cb1-e93de4631b77,14,True,4bc8fe3d-caea-47ab-8cb1-e93de4631b77,
+https://dejobs.org/,200,8ab00351477209e2b6a77bce66d9b809,3,True,8ab00351477209e2b6a77bce66d9b809,
+https://forbrug.dk/,200,KcpM6UVwT95nj30SPNukPQ==,3,True,KcpM6UVwT95nj30SPNukPQ==,
+https://www.llyfrgell.cymru/index.php?id=13594,200,,2,,Ab04P_B5fZ9P6LVpFJfDeflUB9_lYtYdAvVoc04Fv_qfoCNLvdG4Wg,
+https://www.psychologytools.com:443/,200,,4,,fbPz1OXCxR1yQave6ZoBAZeDCZOh6oc1,
+https://www.ethikrat.org/,200,-qBJ1Zkvyv2n0WCYRjnM0yLW8xZNfS0UqplOwcbktt-KvGwcfWcwCA,5,True,-qBJ1Zkvyv2n0WCYRjnM0yLW8xZNfS0UqplOwcbktt-KvGwcfWcwCA,
+https://www.vontobel.com/en-us/,200,ZmE2NzMxYmYtYTdmMC00OWI4LWFiODMtZWU3YjJkMWNhMzBh,252,True,ZmE2NzMxYmYtYTdmMC00OWI4LWFiODMtZWU3YjJkMWNhMzBh,

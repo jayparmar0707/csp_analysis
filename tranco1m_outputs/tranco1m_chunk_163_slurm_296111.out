@@ -1,0 +1,77 @@
+Starting CSP filter pipeline for tranco1m_chunk_163.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_163.csv
+[filter] Removed existing output file: ./tranco1m_csps/tranco1m_chunk_163_urls_with_csp.csv
+[filter] Valid domains to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://photoshopcontest.com
+[DEBUG] [probe] URL=https://royalbatch.com
+[DEBUG] [probe] URL=https://semiconductorfilms.com
+[DEBUG] [probe] URL=https://sexytube.com
+[DEBUG] [probe] URL=https://tunnelsup.com
+[DEBUG] [probe] URL=https://indonesiakuat.cyou
+[DEBUG] [probe] URL=https://depantengel.de
+[DEBUG] [probe] URL=https://monster.fi
+[DEBUG] [probe] URL=https://yonogames.com.in
+[DEBUG] [probe] URL=https://bitfocus.io
+[DEBUG] [probe] URL=https://iamworry.co.kr
+[DEBUG] [probe] URL=https://iwebplus.co.kr
+[DEBUG] [probe] URL=https://f-rpg.me
+[DEBUG] [probe] URL=https://museoanahuacalli.org.mx
+[DEBUG] [probe] URL=https://plazz.net
+[DEBUG] [probe] URL=https://hoteldenhaagwassenaar.nl
+[DEBUG] [probe] URL=https://aerbvi.org
+[DEBUG] [probe] URL=https://flawlesswidescreen.org
+[DEBUG] [probe] URL=https://leporno.org
+[DEBUG] [probe] URL=https://cerialest.ru
+[DEBUG] [probe] URL=https://gsras.ru
+[DEBUG] [probe] URL=https://ingfootball.ru
+[DEBUG] [probe] URL=https://meteonovosti.ru
+[DEBUG] [probe] URL=https://selectorr.ru
+[DEBUG] [probe] URL=https://suvenirnaya-produktsiya-spb-0.ru
+[DEBUG] [probe] URL=https://webway.ru
+[DEBUG] [probe] URL=https://tubisad.org.tr
+[DEBUG] [probe] URL=https://cerb.ai
+[DEBUG] [probe] URL=https://uniritter.edu.br
+[DEBUG] [probe] URL=https://worldanimalprotection.org.br
+[DEBUG] [probe] URL=https://mbaedu.cn
+[DEBUG] [probe] URL=https://sia.codes
+[DEBUG] [probe] URL=https://advanzpharma.com
+[DEBUG] [probe] URL=https://ampguts.com
+[DEBUG] [probe] URL=https://celebshaunt.com
+[DEBUG] [probe] URL=https://cyborlink.com
+[DEBUG] [probe] URL=https://dermotkennedy.com
+[DEBUG] [probe] URL=https://downtownfranklintn.com
+[DEBUG] [probe] URL=https://getloaded.com
+[DEBUG] [probe] URL=https://liquidbarcodes.com
+[DEBUG] [probe] URL=https://malheurenterprise.com
+[DEBUG] [probe] URL=https://markethiut.com
+[DEBUG] [probe] URL=https://stbet-casino.com
+[DEBUG] [probe] URL=https://primetaxinc.net
+[DEBUG] [probe] URL=https://clapper.org
+[DEBUG] [probe] URL=https://jilifree100.ph
+[DEBUG] [probe] URL=https://bancoalimentar.pt
+[DEBUG] [probe] URL=https://ccifr.ru
+[DEBUG] [probe] URL=https://nezih.com.tr
+[DEBUG] [probe] URL=https://bukmekerskayakontora.com.ua
+[DEBUG] [probe] URL=https://vetzo.com.ua
+[DEBUG] [probe] URL=https://direct-action.org.ua
+[DEBUG] [probe] URL=https://00293282.xyz
+[DEBUG] [probe] URL=https://141592653589793238462643383279502884197169399375105820974944592.com
+[DEBUG] [probe] URL=https://al-yaqeen.com
+[DEBUG] [probe] URL=https://ecopeanut.com
+[DEBUG] [probe] URL=https://elonnashop.com
+[DEBUG] [probe] URL=https://entirelypetspharmacy.com
+[DEBUG] [probe] URL=https://houstonsignsandawnings.com
+[DEBUG] [probe] URL=https://miramarspeedcircuit.com
+[DEBUG] [probe] URL=https://nestlemedicalhub.com
+[DEBUG] [probe] URL=https://oldedwardshospitality.com
+[DEBUG] [probe] URL=https://pimpmykeyboard.com
+[DEBUG] [probe] URL=https://siirthaberci.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://tunnelsup.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://celebshaunt.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://cyborlink.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://jilifree100.ph
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://dermotkennedy.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://iamworry.co.kr

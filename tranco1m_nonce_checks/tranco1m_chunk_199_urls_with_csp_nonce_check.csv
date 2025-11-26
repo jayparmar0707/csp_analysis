@@ -1,0 +1,6 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.damen.com/,200,720a17759e7440a6b40383d2511afd25,0,False,,
+https://www.petroskills.com/,200,NY3/q6nPz+2GgdX7vcbIbA==,6,True,NY3/q6nPz+2GgdX7vcbIbA==,
+https://www.druganddevicelawblog.com/,200,5912fcc567535f5c1491229feaa3688830d1f0972ee938ef492629b4c00ea3e8,20,True,5912fcc567535f5c1491229feaa3688830d1f0972ee938ef492629b4c00ea3e8,
+https://www.robotminor.nl/,200,zxDc2OWzFzkCY8cOa0Hby6C0M,4,True,zxDc2OWzFzkCY8cOa0Hby6C0M,
+https://violetashoes.com/,200,ODBhNjg1ZWYtZDQ0OC00MGMyLWI2MDItYjVlYWY4ODkwYmZl,7,True,ODBhNjg1ZWYtZDQ0OC00MGMyLWI2MDItYjVlYWY4ODkwYmZl,

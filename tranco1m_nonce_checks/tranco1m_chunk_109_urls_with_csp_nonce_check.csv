@@ -1,0 +1,10 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.actifio.com/,200,QCd5G0yI4ehbz6oJE9AgCQ,1,True,QCd5G0yI4ehbz6oJE9AgCQ,
+https://www.facebook.com/JudgeJudy,400,yvKOGGFC,1,True,yvKOGGFC,
+https://www.columbiathreadneedleus.com/,200,10cc6839ca1ce18cb0aa2f7b8442c3d2a4ba5f9eb86481d15dd65bb605af9623,25,True,10cc6839ca1ce18cb0aa2f7b8442c3d2a4ba5f9eb86481d15dd65bb605af9623,
+https://www.d-trust.net/de,200,36FB8x4FsTEpDZusrw0ANA,1,True,36FB8x4FsTEpDZusrw0ANA,
+https://serp.media/,200,R56Vi9n9YrTxsTdRKB9rpz5X,6,True,R56Vi9n9YrTxsTdRKB9rpz5X,
+https://www.theufl.com/,200,k1vdhRNKS+uNu6Pi0r9uGHhw,8,True,k1vdhRNKS+uNu6Pi0r9uGHhw,
+https://yandex.com,200,A5qcMknJIV6xN4WyX0u8FQ==,30,True,A5qcMknJIV6xN4WyX0u8FQ==,
+https://www.webchikuma.com/?gs=d21ed031e5a0,200,NzU0NDY5MzktODkxMi00OTc2LThjZDUtMjQyNjQ4NTE2NGUy,96,True,NzU0NDY5MzktODkxMi00OTc2LThjZDUtMjQyNjQ4NTE2NGUy,
+https://houstonaudubon.org/,200,,19,,02cf5acdf2f9dd044f4c588c5af3099dd2a330568ea561d328fc346a0c9d7488,

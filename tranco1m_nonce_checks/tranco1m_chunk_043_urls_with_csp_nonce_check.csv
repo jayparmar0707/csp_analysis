@@ -1,0 +1,17 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+http://runbabyrun.fr/,200,8a5428cc7195482abadd2ab2e51d64c9,1,True,8a5428cc7195482abadd2ab2e51d64c9,
+https://marketingplatform.google.com/about/enterprise/,200,Grrb2hfNGHEuU8eLnnFNdg,10,True,Grrb2hfNGHEuU8eLnnFNdg,
+https://www.google.com/?gws_rd=ssl,200,,13,,qHeGQGHr8IFJxBdJWdI00g,
+https://dns.google/,200,6AJxZvM7ugsS54Lb221WaQ,1,True,6AJxZvM7ugsS54Lb221WaQ,
+https://www.google.com/?gws_rd=ssl,200,,12,,Cge1twt-WvUdfas4phlbZQ,
+https://www.viamichelin.es/,200,9k/nslPB4q5fNyfcqTDELg==,5,True,9k/nslPB4q5fNyfcqTDELg==,
+https://issues.chromium.org/issues,200,WEWoOio7A7xtt45ny0SJRA,11,True,WEWoOio7A7xtt45ny0SJRA,
+https://bookwyrm.social/,200,GxI60UYoWuRnJvsY/ULk4w==,1,True,GxI60UYoWuRnJvsY/ULk4w==,
+https://www.gov.uk/government/organisations/student-loans-company,200,EWY/PoLaCGWDBKuftGYCkg==,2,True,EWY/PoLaCGWDBKuftGYCkg==,
+https://kmcchain.com/,,,,,,"HTTPSConnectionPool(host='kmcchain.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1016)')))"
+https://esasafe.com/,200,,8,,esa2023x,
+https://mykaoshop.com/,200,5d05c1953e8d7f2acc08d8eb7a3f36c4,7,True,5d05c1953e8d7f2acc08d8eb7a3f36c4,
+https://www.greenchoice.nl/,200,IhZcJbczp7ZupqEGjxkQgRPC,6,True,IhZcJbczp7ZupqEGjxkQgRPC,
+https://www.deka.de/privatkunden,200,zB62KbTDSqm/+N54HeCxFMeb,9,True,zB62KbTDSqm/+N54HeCxFMeb,
+https://www.slm.de/de-de,200,1tQNsjqhEKhSZkx8gSlxcw==,8,True,1tQNsjqhEKhSZkx8gSlxcw==,
+https://opportunityiowa.gov/,200,2CdoPuJ8GQLSXfNDJHAQA,2,True,2CdoPuJ8GQLSXfNDJHAQA,

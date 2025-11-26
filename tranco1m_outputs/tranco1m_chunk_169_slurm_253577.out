@@ -1,0 +1,74 @@
+Starting CSP filter pipeline for tranco1m_chunk_169.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_169.csv
+[resume] Remaining URLs to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://galilu.pl
+[DEBUG] [probe] URL=https://portodelisboa.pt
+[DEBUG] [probe] URL=https://omoda.ru
+[DEBUG] [probe] URL=https://rerooms.ru
+[DEBUG] [probe] URL=https://sportyakutia.ru
+[DEBUG] [probe] URL=https://npu.edu.tw
+[DEBUG] [probe] URL=https://energypark.org.tw
+[DEBUG] [probe] URL=https://kff.tw
+[DEBUG] [probe] URL=https://ableskills.co.uk
+[DEBUG] [probe] URL=https://scrum.vc
+[DEBUG] [probe] URL=https://online-roulett.at
+[DEBUG] [probe] URL=https://la-la.bet
+[DEBUG] [probe] URL=https://zgc.gov.cn
+[DEBUG] [probe] URL=https://wal.co
+[DEBUG] [probe] URL=https://addy.com
+[DEBUG] [probe] URL=https://americansolutions.com
+[DEBUG] [probe] URL=https://awakeningstate.com
+[DEBUG] [probe] URL=https://bctrains.com
+[DEBUG] [probe] URL=https://bearings-home.com
+[DEBUG] [probe] URL=https://bigertbergstrom.com
+[DEBUG] [probe] URL=https://bira91.com
+[DEBUG] [probe] URL=https://coastalobserver.com
+[DEBUG] [probe] URL=https://continentalautogroup.com
+[DEBUG] [probe] URL=https://edprotadal.com
+[DEBUG] [probe] URL=https://erzurumsonnokta.com
+[DEBUG] [probe] URL=https://fake.com
+[DEBUG] [probe] URL=https://fransmart.com
+[DEBUG] [probe] URL=https://freebdsmsites.com
+[DEBUG] [probe] URL=https://gigamesh.com
+[DEBUG] [probe] URL=https://maskmagazine.com
+[DEBUG] [probe] URL=https://purelivingforlife.com
+[DEBUG] [probe] URL=https://rocktron.com
+[DEBUG] [probe] URL=https://sidneyparker.com
+[DEBUG] [probe] URL=https://smartcitysweden.com
+[DEBUG] [probe] URL=https://topcv.com
+[DEBUG] [probe] URL=https://twotravelingtexans.com
+[DEBUG] [probe] URL=https://unimaticwatches.com
+[DEBUG] [probe] URL=https://westcentralauctionco.com
+[DEBUG] [probe] URL=https://wijkconnect.com
+[DEBUG] [probe] URL=https://mhdvmobilu.cz
+[DEBUG] [probe] URL=https://789bet.fail
+[DEBUG] [probe] URL=https://emigrate.gov.in
+[DEBUG] [probe] URL=https://kansaz.in
+[DEBUG] [probe] URL=https://lingvist.io
+[DEBUG] [probe] URL=https://polihub.it
+[DEBUG] [probe] URL=https://vibra.co.jp
+[DEBUG] [probe] URL=https://spyka.net
+[DEBUG] [probe] URL=https://financer.nl
+[DEBUG] [probe] URL=https://koffiestore.nl
+[DEBUG] [probe] URL=https://nef.org
+[DEBUG] [probe] URL=https://czarna4.pl
+[DEBUG] [probe] URL=https://rapidclubs.ru
+[DEBUG] [probe] URL=https://rosrealt.ru
+[DEBUG] [probe] URL=https://artfx.school
+[DEBUG] [probe] URL=https://cocoaslim.top
+[DEBUG] [probe] URL=https://basketballaustria.at
+[DEBUG] [probe] URL=https://mlsarchitects.ca
+[DEBUG] [probe] URL=https://10lineloto-4.com
+[DEBUG] [probe] URL=https://4baums.com
+[DEBUG] [probe] URL=https://adeunis.com
+[DEBUG] [probe] URL=https://benjos.com
+[DEBUG] [probe] URL=https://chattanooga-music.com
+[DEBUG] [probe] URL=https://dunnry.com
+[DEBUG] [probe] URL=https://embassysuitesniagara.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://rerooms.ru
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://galilu.pl
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://sportyakutia.ru
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://kff.tw

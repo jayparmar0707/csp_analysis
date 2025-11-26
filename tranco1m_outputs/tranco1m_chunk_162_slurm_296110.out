@@ -1,0 +1,111 @@
+Starting CSP filter pipeline for tranco1m_chunk_162.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_162.csv
+[filter] Removed existing output file: ./tranco1m_csps/tranco1m_chunk_162_urls_with_csp.csv
+[filter] Valid domains to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://spinkup.it
+[DEBUG] [probe] URL=https://avi.jp
+[DEBUG] [probe] URL=https://tabethastouch.co.uk
+[DEBUG] [probe] URL=https://kkpitt.com.au
+[DEBUG] [probe] URL=https://judofinance.com.au
+[DEBUG] [probe] URL=https://sint-pieters-leeuw.be
+[DEBUG] [probe] URL=https://cnpc.net.cn
+[DEBUG] [probe] URL=https://grammyintheschools.com
+[DEBUG] [probe] URL=https://k-speed.com
+[DEBUG] [probe] URL=https://kiddobabysitters.com
+[DEBUG] [probe] URL=https://thelondonfilmandmediaconference.com
+[DEBUG] [probe] URL=https://leipzig-lexikon.de
+[DEBUG] [probe] URL=https://tlm.de
+[DEBUG] [probe] URL=https://predictablesource.io
+[DEBUG] [probe] URL=https://kadogawa.lg.jp
+[DEBUG] [probe] URL=https://stealback.com.mx
+[DEBUG] [probe] URL=https://purejoytoys.net
+[DEBUG] [probe] URL=https://katsubet.partners
+[DEBUG] [probe] URL=https://skurup.se
+[DEBUG] [probe] URL=https://laboheme.shop
+[DEBUG] [probe] URL=https://leadingedgesharpening.ca
+[DEBUG] [probe] URL=https://alkalimaonline.com
+[DEBUG] [probe] URL=https://apdiving.com
+[DEBUG] [probe] URL=https://dqtexas.com
+[DEBUG] [probe] URL=https://lestarigo.com
+[DEBUG] [probe] URL=https://thegallerycollection.com
+[DEBUG] [probe] URL=https://icom-deutschland.de
+[DEBUG] [probe] URL=https://topsports24.de
+[DEBUG] [probe] URL=https://tsahal.fr
+[DEBUG] [probe] URL=https://ville-noyon.fr
+[DEBUG] [probe] URL=https://griffel.in
+[DEBUG] [probe] URL=https://ohgahall.or.jp
+[DEBUG] [probe] URL=https://dzs.pl
+[DEBUG] [probe] URL=https://theplushkingdom.com.au
+[DEBUG] [probe] URL=https://ngtay.cn
+[DEBUG] [probe] URL=https://gaocaisj.com
+[DEBUG] [probe] URL=https://mytrainerfitness.com
+[DEBUG] [probe] URL=https://butlers.de
+[DEBUG] [probe] URL=https://klima-kollekte.de
+[DEBUG] [probe] URL=https://still-lexikon.de
+[DEBUG] [probe] URL=https://eehc.gov.eg
+[DEBUG] [probe] URL=https://gentingcasino.es
+[DEBUG] [probe] URL=https://dsifootcandy.lk
+[DEBUG] [probe] URL=https://newsonf1.net
+[DEBUG] [probe] URL=https://bygdeposten.no
+[DEBUG] [probe] URL=https://sykehuset-ostfold.no
+[DEBUG] [probe] URL=https://bdae.com
+[DEBUG] [probe] URL=https://djawards.com
+[DEBUG] [probe] URL=https://dovermotorspeedway.com
+[DEBUG] [probe] URL=https://fazzaco.com
+[DEBUG] [probe] URL=https://mooresjewellers.com
+[DEBUG] [probe] URL=https://pmlatam.com
+[DEBUG] [probe] URL=https://aqualand-moravia.cz
+[DEBUG] [probe] URL=https://music-city.cz
+[DEBUG] [probe] URL=https://profimedia.cz
+[DEBUG] [probe] URL=https://vdv.cz
+[DEBUG] [probe] URL=https://radioleverkusen.de
+[DEBUG] [probe] URL=https://casinos.it
+[DEBUG] [probe] URL=https://facethefactsusa.org
+[DEBUG] [probe] URL=https://alittlearty.co.uk
+[DEBUG] [probe] URL=https://pte.at
+[DEBUG] [probe] URL=https://revistafator.com.br
+[DEBUG] [probe] URL=https://mathematik.ch
+[DEBUG] [probe] URL=https://ijxtq.cn
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://stealback.com.mx
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://mooresjewellers.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://icom-deutschland.de
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://leipzig-lexikon.de
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://kkpitt.com.au
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://katsubet.partners
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://fazzaco.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://griffel.in
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://thegallerycollection.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://mytrainerfitness.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://cnpc.net.cn
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ngtay.cn
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://tlm.de
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://butlers.de
+[DEBUG] [probe] URL=https://galvan-sposa.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://klima-kollekte.de
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://tabethastouch.co.uk
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://spinkup.it
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://kiddobabysitters.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://dzs.pl
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://leadingedgesharpening.ca
+[DEBUG] [probe] URL=https://poplidays.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://dovermotorspeedway.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://topsports24.de
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://vdv.cz
+[DEBUG] [probe] URL=https://rakbankerd.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://dqtexas.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://facethefactsusa.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://dsifootcandy.lk
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://pte.at
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://gentingcasino.es
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ohgahall.or.jp
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://apdiving.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://casinos.it
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ville-noyon.fr
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://tsahal.fr
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://gaocaisj.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://profimedia.cz
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://djawards.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://kadogawa.lg.jp

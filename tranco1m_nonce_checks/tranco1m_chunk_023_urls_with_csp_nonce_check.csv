@@ -1,0 +1,4 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://mattilsynet.no/,200,BXb1d5hB1qClVVH8bOKtaQ==,1,True,BXb1d5hB1qClVVH8bOKtaQ==,
+https://kolektiva.social/,200,3RW9B78xsO1qAAByOt6Q3A==,0,False,,
+https://promorepublic.com/en/,200,XC2yeVnJMvPt2cE99i3bTkDiMFRUMCe0sH9oU0hrB,59,True,XC2yeVnJMvPt2cE99i3bTkDiMFRUMCe0sH9oU0hrB,

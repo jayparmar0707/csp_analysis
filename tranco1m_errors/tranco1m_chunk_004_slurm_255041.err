@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/lustre/fs1/home/ja339952/CAP5150-CSP-Project/./pipeline/filter_csp_urls.py", line 403, in <module>
+    filter_csp_urls(
+  File "/lustre/fs1/home/ja339952/CAP5150-CSP-Project/./pipeline/filter_csp_urls.py", line 341, in filter_csp_urls
+    completed.add(row["input_url"])
+                  ~~~^^^^^^^^^^^^^
+KeyError: 'input_url'

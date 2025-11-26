@@ -1,0 +1,7 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.google.com/?gws_rd=ssl,200,,13,,OxjHaPDXB4Q2YrFyAvjh_Q,
+https://chaterz.nl/,200,+4N5IZ43EYerdQSYXwxr0Q==,2,True,+4N5IZ43EYerdQSYXwxr0Q==,
+https://www.theadulttoyshop.com/,200,,0,,,
+https://www.totvs.com/fluig/,200,IHgpV4UB2mpIfNzPGgxZ+Q==,1,True,IHgpV4UB2mpIfNzPGgxZ+Q==,
+https://mastodon.de/,200,fGlwbdrmsUTbFc0VgrQong==,0,False,,
+https://www.welcome-hotels.com/,200,58459b299369c22d25f2cd82e8a87541d116566203840d6631f770c125ad39b1,0,False,,

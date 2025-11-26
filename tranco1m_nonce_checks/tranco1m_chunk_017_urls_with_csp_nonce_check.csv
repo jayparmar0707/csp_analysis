@@ -1,0 +1,5 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.vrt.be/vrtmax/kanalen/radio-1/?utm_campaign=web-migratie&utm_medium=redirect&utm_source=radio1-be,200,,0,,,
+https://www.bth.se/,200,1cf2b800-ca62-11f0-95a6-f5fbdb46c7b5,41,True,1cf2b800-ca62-11f0-95a6-f5fbdb46c7b5,
+https://aus.social/,200,RDjuNgwV+AMbqwEJJvr5Ig==,0,False,,
+https://astrosociety.org/,200,,14,,c011819def66ce7267367e9091af0514fa4ca024ec1a59032f6efcf9a83bfcb3,

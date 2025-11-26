@@ -1,0 +1,70 @@
+Starting CSP filter pipeline for tranco1m_chunk_173.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_173.csv
+[resume] Remaining URLs to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://flowgate.net
+[DEBUG] [probe] URL=https://aviator-obzor-kz.ru
+[DEBUG] [probe] URL=https://josepheverett.shop
+[DEBUG] [probe] URL=https://ln.com.ua
+[DEBUG] [probe] URL=https://321horoscope.com
+[DEBUG] [probe] URL=https://chefkarlacastro.com
+[DEBUG] [probe] URL=https://constructionandbuildingphotography.com
+[DEBUG] [probe] URL=https://ewtelehealth.com
+[DEBUG] [probe] URL=https://newnanwreckerandtowing.com
+[DEBUG] [probe] URL=https://ovlix.com
+[DEBUG] [probe] URL=https://smcasino-game.com
+[DEBUG] [probe] URL=https://ao-metalektro.nl
+[DEBUG] [probe] URL=https://openxmlformats.org
+[DEBUG] [probe] URL=https://nut.edu.cn
+[DEBUG] [probe] URL=https://bjac.org.cn
+[DEBUG] [probe] URL=https://juksun.com
+[DEBUG] [probe] URL=https://seuros.com
+[DEBUG] [probe] URL=https://veritablevalor.com
+[DEBUG] [probe] URL=https://hbet.moe
+[DEBUG] [probe] URL=https://atheneadigital.net
+[DEBUG] [probe] URL=https://jxatei.net
+[DEBUG] [probe] URL=https://pedaalslag.nl
+[DEBUG] [probe] URL=https://perennialte.ch
+[DEBUG] [probe] URL=https://bjxy.cn
+[DEBUG] [probe] URL=https://bjhmoh.cn
+[DEBUG] [probe] URL=https://analogadam.com
+[DEBUG] [probe] URL=https://antiy.com
+[DEBUG] [probe] URL=https://globalunitedspirits.com
+[DEBUG] [probe] URL=https://isourceprofessionals.com
+[DEBUG] [probe] URL=https://certprof.org
+[DEBUG] [probe] URL=https://bdp.cn
+[DEBUG] [probe] URL=https://cbimc.cn
+[DEBUG] [probe] URL=https://hbhgzy.com.cn
+[DEBUG] [probe] URL=https://backyardbearsdayschool.com
+[DEBUG] [probe] URL=https://chaco.com
+[DEBUG] [probe] URL=https://jack-foster.com
+[DEBUG] [probe] URL=https://ko66-casino.com
+[DEBUG] [probe] URL=https://lpcware.com
+[DEBUG] [probe] URL=https://nenshi.com
+[DEBUG] [probe] URL=https://thani.estate
+[DEBUG] [probe] URL=https://midg.ru
+[DEBUG] [probe] URL=https://charlescoleman.shop
+[DEBUG] [probe] URL=https://ekonomika-ukraine.com.ua
+[DEBUG] [probe] URL=https://ytqcvc.cn
+[DEBUG] [probe] URL=https://cirrkus.com
+[DEBUG] [probe] URL=https://yasminpuncak.com
+[DEBUG] [probe] URL=https://perltraining.org
+[DEBUG] [probe] URL=https://ryanfisher.shop
+[DEBUG] [probe] URL=https://elliottgelfond.top
+[DEBUG] [probe] URL=https://gzhmt.edu.cn
+[DEBUG] [probe] URL=https://treefrogcanopytours.com
+[DEBUG] [probe] URL=https://rpz24.ir
+[DEBUG] [probe] URL=https://ma3loma.shop
+[DEBUG] [probe] URL=https://decosantis.com
+[DEBUG] [probe] URL=https://gqnotes.com
+[DEBUG] [probe] URL=https://imrobotic.com
+[DEBUG] [probe] URL=https://lovelynarratives.com
+[DEBUG] [probe] URL=https://nftis.store
+[DEBUG] [probe] URL=https://pietral.de
+[DEBUG] [probe] URL=https://archv.net
+[DEBUG] [probe] URL=https://rrdtool.org
+[DEBUG] [probe] URL=https://hifast.cn
+[DEBUG] [probe] URL=https://sgmltools.org
+[DEBUG] [probe] URL=https://gazitalk.com

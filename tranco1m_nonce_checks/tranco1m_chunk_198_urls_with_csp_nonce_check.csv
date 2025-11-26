@@ -1,0 +1,8 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://opleidingsportaal.nl/,404,kSZpua7PM0CAmhQe5NWHaw==,0,False,,
+https://navigates.gates.com/emea,200,Z29lc2V2ZXJ5d2hlcmVnb25lYW5ncnl0YWtlbmtuZXd3aW5kb3djb3JyZWN0cmF3b24=,1,True,Z29lc2V2ZXJ5d2hlcmVnb25lYW5ncnl0YWtlbmtuZXd3aW5kb3djb3JyZWN0cmF3b24=,
+https://squareup.com/jp/ja,200,,3,,Ae+slGql/FUAzmPlKJbrYg==,
+https://www.tablefever.com/nl,200,bbc1ac2e38f5df17feb41575226005f4,5,True,bbc1ac2e38f5df17feb41575226005f4,
+https://www.forsvarshistoriskmuseum.no/,200,62ba8e9256f51e13e42ffec3c17fbaa4c95ef10bec6e,3,True,62ba8e9256f51e13e42ffec3c17fbaa4c95ef10bec6e,
+https://www.sofcpre.fr/,200,DNAZPMIP49,1,True,DNAZPMIP49,
+https://ubuntupocketguide-com.l.ink,200,8af3b4bfc762bca81cad16a4,0,False,,

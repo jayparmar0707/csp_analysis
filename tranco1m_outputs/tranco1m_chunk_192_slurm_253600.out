@@ -1,0 +1,72 @@
+Starting CSP filter pipeline for tranco1m_chunk_192.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_192.csv
+[resume] Remaining URLs to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://italtel.com
+[DEBUG] [probe] URL=https://kareprp.com
+[DEBUG] [probe] URL=https://ktdc.com
+[DEBUG] [probe] URL=https://lacostejeans.com
+[DEBUG] [probe] URL=https://lagrange12.com
+[DEBUG] [probe] URL=https://liquidnet.com
+[DEBUG] [probe] URL=https://macadamiahair.com
+[DEBUG] [probe] URL=https://meloxibic.com
+[DEBUG] [probe] URL=https://merakimother.com
+[DEBUG] [probe] URL=https://motionstudiosbristol.com
+[DEBUG] [probe] URL=https://nexira.com
+[DEBUG] [probe] URL=https://ouresquina.com
+[DEBUG] [probe] URL=https://plinko-belgisch.com
+[DEBUG] [probe] URL=https://sargentwelch.com
+[DEBUG] [probe] URL=https://sinemia.com
+[DEBUG] [probe] URL=https://solet.com
+[DEBUG] [probe] URL=https://store-08.com
+[DEBUG] [probe] URL=https://tripfiction.com
+[DEBUG] [probe] URL=https://uslegendcars.com
+[DEBUG] [probe] URL=https://xuesong365.com
+[DEBUG] [probe] URL=https://berlebach.de
+[DEBUG] [probe] URL=https://docusign.de
+[DEBUG] [probe] URL=https://freestylelibre.de
+[DEBUG] [probe] URL=https://mamacommunity.de
+[DEBUG] [probe] URL=https://editions-delagrave.fr
+[DEBUG] [probe] URL=https://hiking.gov.hk
+[DEBUG] [probe] URL=https://hit.hu
+[DEBUG] [probe] URL=https://drrmlims.ac.in
+[DEBUG] [probe] URL=https://tiz-cycling-live.io
+[DEBUG] [probe] URL=https://oak.is
+[DEBUG] [probe] URL=https://platformarchitecture.it
+[DEBUG] [probe] URL=https://miniso.co.ke
+[DEBUG] [probe] URL=https://gudriem.lv
+[DEBUG] [probe] URL=https://dropitto.me
+[DEBUG] [probe] URL=https://tifana.net
+[DEBUG] [probe] URL=https://treemotion.net
+[DEBUG] [probe] URL=https://skateatsea.nl
+[DEBUG] [probe] URL=https://warmtestore.nl
+[DEBUG] [probe] URL=https://indierecordings.no
+[DEBUG] [probe] URL=https://levitra2023.online
+[DEBUG] [probe] URL=https://tretinointab.online
+[DEBUG] [probe] URL=https://acgilbert.org
+[DEBUG] [probe] URL=https://ashlandcounty.org
+[DEBUG] [probe] URL=https://militera.org
+[DEBUG] [probe] URL=https://minet.org
+[DEBUG] [probe] URL=https://nhfoodbank.org
+[DEBUG] [probe] URL=https://privacyidea.org
+[DEBUG] [probe] URL=https://trapezeasset.org
+[DEBUG] [probe] URL=https://dachnik18.ru
+[DEBUG] [probe] URL=https://sirius-ft.ru
+[DEBUG] [probe] URL=https://buynolvadex.store
+[DEBUG] [probe] URL=https://hirist.tech
+[DEBUG] [probe] URL=https://funyo.tv
+[DEBUG] [probe] URL=https://ds3club.co.uk
+[DEBUG] [probe] URL=https://harveysfurniture.co.uk
+[DEBUG] [probe] URL=https://the-shops.co.uk
+[DEBUG] [probe] URL=https://outsidein.org.uk
+[DEBUG] [probe] URL=https://shp.org.uk
+[DEBUG] [probe] URL=https://barcelonajersey.us
+[DEBUG] [probe] URL=https://beanthere.co.za
+[DEBUG] [probe] URL=https://goodell.biz
+[DEBUG] [probe] URL=https://bauducco.com.br
+[DEBUG] [probe] URL=https://viggoslots.ca
+[DEBUG] [probe] URL=https://clean.co
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://lacostejeans.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://kareprp.com

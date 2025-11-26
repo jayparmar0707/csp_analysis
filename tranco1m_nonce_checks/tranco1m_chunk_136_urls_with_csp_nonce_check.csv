@@ -1,0 +1,15 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.facebook.com/gamebreakertv,400,e6T6Gl3q,1,True,e6T6Gl3q,
+https://chateaudechantillycafe.com/,200,e3a9b796-4bb6-4179-b0a4-17da6131774e,10,True,e3a9b796-4bb6-4179-b0a4-17da6131774e,
+https://hearnow.com/,200,pKAtwj3rTdFxGJpGwDfrb7d8VgnoLOIm,1,True,pKAtwj3rTdFxGJpGwDfrb7d8VgnoLOIm,
+https://hipodromodelazarzuela.es/,,,,,,"HTTPSConnectionPool(host='hipodromodelazarzuela.es', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1016)')))"
+https://quantive.com/,200,086a6d1a-ee61-4668-ad69-5b903d9401ba,0,False,,
+https://www.leiderdorp.nl/,200,7u4sbqlB8Yt4pkxNWIDXXLoMWyqqvwyr0ltx5TgdbRA6mwCE6dye3Q,7,True,7u4sbqlB8Yt4pkxNWIDXXLoMWyqqvwyr0ltx5TgdbRA6mwCE6dye3Q,
+https://www.comses.net/,200,7IpoNoUCJOmi7T85DQ09dA==,5,True,7IpoNoUCJOmi7T85DQ09dA==,
+https://zoon.ru,,,,,,"('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+https://zodiac.casino/en/,200,e00877b2370f44ab9a954e8e3156570d,18,True,e00877b2370f44ab9a954e8e3156570d,
+https://www.trucknetuk.com/,200,QaUEn3gULCzXtpaNlY5dboadq,35,True,QaUEn3gULCzXtpaNlY5dboadq,
+https://www.datasnipper.com/,200,,2,,,
+https://www.sif.org.sg/,200,aSZPBbRK9,61,False,aSV0pVbIJjqKvmZ8cwwTXAAAABU,
+https://www.bestbets.com:443/web/,200,4AEemGb0xJptoIGFP3Nd,8,True,4AEemGb0xJptoIGFP3Nd,
+https://www.ggdzeeland.nl/,200,dc5ddc4ae2d570a064cdcced55737196,16,True,dc5ddc4ae2d570a064cdcced55737196,

@@ -1,0 +1,71 @@
+Starting CSP filter pipeline for tranco1m_chunk_180.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_180.csv
+[filter] Removed existing output file: ./tranco1m_csps/tranco1m_chunk_180_urls_with_csp.csv
+[filter] Valid domains to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://jhmlm.com
+[DEBUG] [probe] URL=https://lyricsmint.com
+[DEBUG] [probe] URL=https://olinouniforms.com
+[DEBUG] [probe] URL=https://perfectlycustomizeddaily.com
+[DEBUG] [probe] URL=https://seakayakermag.com
+[DEBUG] [probe] URL=https://surefeedback.com
+[DEBUG] [probe] URL=https://ukrainian-recipes.com
+[DEBUG] [probe] URL=https://mastercard.cz
+[DEBUG] [probe] URL=https://sierrawild.gov
+[DEBUG] [probe] URL=https://hpagrisnet.gov.in
+[DEBUG] [probe] URL=https://stockdoro.it
+[DEBUG] [probe] URL=https://haj.co.jp
+[DEBUG] [probe] URL=https://nakano-group.co.jp
+[DEBUG] [probe] URL=https://ksp.or.jp
+[DEBUG] [probe] URL=https://ryongnamsan.edu.kp
+[DEBUG] [probe] URL=https://vdi.gov.lv
+[DEBUG] [probe] URL=https://dekinderkledingwinkel.nl
+[DEBUG] [probe] URL=https://goedkoopparfum24.nl
+[DEBUG] [probe] URL=https://vestia.nl
+[DEBUG] [probe] URL=https://alwaleedphilanthropies.org
+[DEBUG] [probe] URL=https://asianfilmarchive.org
+[DEBUG] [probe] URL=https://galwaycommunityheritage.org
+[DEBUG] [probe] URL=https://learnaboutag.org
+[DEBUG] [probe] URL=https://nationalchildrensmuseum.org
+[DEBUG] [probe] URL=https://traceca-org.org
+[DEBUG] [probe] URL=https://avana.sbs
+[DEBUG] [probe] URL=https://cbssyr.sy
+[DEBUG] [probe] URL=https://discovernewmarket.co.uk
+[DEBUG] [probe] URL=https://whatnextjournal.co.uk
+[DEBUG] [probe] URL=https://apacs.org.uk
+[DEBUG] [probe] URL=https://kes.org.uk
+[DEBUG] [probe] URL=https://gkb.at
+[DEBUG] [probe] URL=https://actucine.com
+[DEBUG] [probe] URL=https://ambitoweb.com
+[DEBUG] [probe] URL=https://arabic-media.com
+[DEBUG] [probe] URL=https://carrowkeel.com
+[DEBUG] [probe] URL=https://cashconvertnow.com
+[DEBUG] [probe] URL=https://dbrnews.com
+[DEBUG] [probe] URL=https://discoverwestman.com
+[DEBUG] [probe] URL=https://encalife.com
+[DEBUG] [probe] URL=https://fostersfreeze.com
+[DEBUG] [probe] URL=https://frozen-layer.com
+[DEBUG] [probe] URL=https://gumdropltd.com
+[DEBUG] [probe] URL=https://haitiobserver.com
+[DEBUG] [probe] URL=https://hambletonhall.com
+[DEBUG] [probe] URL=https://jagregory.com
+[DEBUG] [probe] URL=https://keywestseaplanecharters.com
+[DEBUG] [probe] URL=https://rogersmedia.com
+[DEBUG] [probe] URL=https://rsrecords.com
+[DEBUG] [probe] URL=https://scionofzion.com
+[DEBUG] [probe] URL=https://stuburt.com
+[DEBUG] [probe] URL=https://sublimewithrome.com
+[DEBUG] [probe] URL=https://voiply.com
+[DEBUG] [probe] URL=https://kagels-trading.de
+[DEBUG] [probe] URL=https://phonesonline.ie
+[DEBUG] [probe] URL=https://diro.io
+[DEBUG] [probe] URL=https://safetynet-jutaku.jp
+[DEBUG] [probe] URL=https://mas.ac.mn
+[DEBUG] [probe] URL=https://autumfame.net
+[DEBUG] [probe] URL=https://longlivevinyl.net
+[DEBUG] [probe] URL=https://martial-art-forum.net
+[DEBUG] [probe] URL=https://icpc.gov.ng
+[DEBUG] [probe] URL=https://insideoutside.nl
+[DEBUG] [probe] URL=https://skanska.no

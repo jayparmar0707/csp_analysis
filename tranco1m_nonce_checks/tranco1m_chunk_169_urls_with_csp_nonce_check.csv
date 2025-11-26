@@ -1,0 +1,4 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.murmurs.com/,200,JZWHWmCQujI7r6H7R9Uy0URmE,32,True,JZWHWmCQujI7r6H7R9Uy0URmE,
+https://hunt.town/,200,,16,,w1p4cV/Q55n1TpcjCBMV0RNtzTrFWFAvQmLEeQ6Fj7nrygDg16U8NoVQvLDl5mU8TUhGtRvOIsGgw8QhumM4pLly/ms2q52repieg9xsJh/yzO1qahNGXmIL/JInJT72N0mJoSzf6FoIRl63sGYyxW8fhJ5x3+4gddDDBEp+cEo=,
+https://www.healthcouncil.nl/,200,YTIxMTg4NmEtNDE0Mi00MWY0LWE5ZjEtNzdiZWE1M2UwYWI0,59,True,YTIxMTg4NmEtNDE0Mi00MWY0LWE5ZjEtNzdiZWE1M2UwYWI0,

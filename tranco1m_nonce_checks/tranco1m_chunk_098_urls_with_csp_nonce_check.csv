@@ -1,0 +1,6 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://toad.social/,200,j20YDx5o1+5S3xTu4NkNig==,0,False,,
+https://expressional.social/,200,jeprJbiEXUs7RZ/oRV0KGw==,0,False,,
+https://www.optimizelocation.com/users/partition/login,403,cMfFVKt0Y8iLIdC2tnOvrg==,0,False,,
+https://mementomori.social/,200,a2bp4aztBe3L5vMS6AiSyQ==,0,False,,
+https://curity.io/,200,51f2088cf02e19e728cf98afd6b87e6e,17,True,51f2088cf02e19e728cf98afd6b87e6e,

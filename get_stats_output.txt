@@ -1,0 +1,165 @@
+(CAP5150_CSP_Project) [ja339952@ec2 CAP5150-CSP-Project]$ python ./pipeline/get_stats.py --output ./tranco1m_combined/first.csv
+================================================================================
+[DEBUG] Starting get_stats()
+[DEBUG] CSV path = ./tranco1m_combined/first.csv
+================================================================================
+[DEBUG] Loading CSV...
+[DEBUG] Loaded. Shape = (999743, 31)
+[DEBUG] 'error' column found
+[DEBUG] Error rows count = 722462
+
+=== Basic ===
+Total rows: 999743
+Rows with error: 722462 (72.26%)
+[DEBUG] Dataset columns found = ['dataset', 'dataset_csv', 'visit_id']
+
+=== Rows by dataset / visit ===
+dataset             dataset_csv             visit_id
+tranco1m_chunk_001  tranco1m_chunk_001.csv  1           4999
+tranco1m_chunk_002  tranco1m_chunk_002.csv  1           4999
+tranco1m_chunk_003  tranco1m_chunk_003.csv  1           4999
+tranco1m_chunk_004  tranco1m_chunk_004.csv  1           4999
+tranco1m_chunk_005  tranco1m_chunk_005.csv  1           4999
+                                                        ...
+tranco1m_chunk_196  tranco1m_chunk_196.csv  1           4999
+tranco1m_chunk_197  tranco1m_chunk_197.csv  1           4996
+tranco1m_chunk_198  tranco1m_chunk_198.csv  1           4998
+tranco1m_chunk_199  tranco1m_chunk_199.csv  1           4999
+tranco1m_chunk_200  tranco1m_chunk_200.csv  1           4998
+Length: 200, dtype: int64
+
+=== Status Codes (top 20) ===
+[DEBUG] Unique status codes = 76
+status_code
+         722462
+200.0    241432
+403.0     19216
+404.0     12735
+307.0      1263
+526.0       546
+402.0       245
+400.0       227
+401.0       220
+521.0       204
+409.0       165
+406.0       131
+525.0        87
+523.0        87
+202.0        85
+444.0        81
+520.0        71
+410.0        60
+530.0        43
+423.0        40
+Name: count, dtype: int64
+
+=== Raw error distribution (top 20) ===
+[DEBUG] err_df rows = 722462
+error
+https+http fail: Exceeded 5 redirects. / Exceeded 5 redirects.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  325
+SSL+HTTP fail: Exceeded 5 redirects.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             55
+SSL+HTTP fail: Response ended prematurely                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        25
+https+http fail: HTTPSConnectionPool(host='ineer.org', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError("HTTPSConnectionPool(host='ineer.org', port=443): Read timed out. (read timeout=5)")) / HTTPSConnectionPool(host='ineer.org', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError("HTTPSConnectionPool(host='ineer.org', port=443): Read timed out. (read timeout=5)"))                                                                                                                        8
+SSL+HTTP fail: HTTPSConnectionPool(host='www.baidu.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1016)')))                                                                                                                                                                                                                                                                                                                        6
+https+http fail: Exceeded 5 redirects. / No host specified.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       5
+SSL+HTTP fail: HTTPSConnectionPool(host='cakhiatvzz.cn.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1016)')))                                                                                                                                                                                                                                                                                                                    4
+SSL+HTTP fail: HTTPSConnectionPool(host='qqslotvicersa.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1016)')))                                                                                                                                                                                                                                                                                                                    4
+SSL+HTTP fail: HTTPSConnectionPool(host='www.intelliscore.net', port=443): Max retries exceeded with url: /product.html (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1016)')))                                                                                                                                                                                                                                                                                                     3
+SSL+HTTP fail: HTTPSConnectionPool(host='xoilac.ad', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1016)')))                                                                                                                                                                                                                                                                                                                            3
+SSL+HTTP fail: HTTPSConnectionPool(host='www.toogoodtogo.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)')))                                                                                                                                                                                                                                                                                                        3
+https+http fail: HTTPSConnectionPool(host='spinpalacecasino.com', port=443): Max retries exceeded with url: /us (Caused by ResponseError('too many 503 error responses')) / HTTPSConnectionPool(host='spinpalacecasino.com', port=443): Max retries exceeded with url: /us (Caused by ResponseError('too many 503 error responses'))                                                                                                                                                                                                              2
+SSL+HTTP fail: HTTPSConnectionPool(host='penaltyshoot-out.games', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1016)')))                                                                                                                                                                                                                                                                                                               2
+SSL+HTTP fail: HTTPSConnectionPool(host='www.zerokilledwatches.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)')))                                                                                                                                                                                                                                                                                                  2
+SSL+HTTP fail: HTTPSConnectionPool(host='us.ecco.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)')))                                                                                                                                                                                                                                                                                                                2
+https+http fail: HTTPSConnectionPool(host='lsm99play.bet', port=443): Max retries exceeded with url: / (Caused by ResponseError('too many 503 error responses')) / HTTPSConnectionPool(host='lsm99play.bet', port=443): Max retries exceeded with url: / (Caused by ResponseError('too many 503 error responses'))                                                                                                                                                                                                                                2
+SSL+HTTP fail: HTTPSConnectionPool(host='kentgallery.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1016)')))                                                                                                                                                                                                                                                                                                                      2
+https+http fail: HTTPSConnectionPool(host='becksentertainment.com', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError("HTTPSConnectionPool(host='becksentertainment.com', port=443): Read timed out. (read timeout=10)")) / HTTPSConnectionPool(host='becksentertainment.com', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError("HTTPSConnectionPool(host='becksentertainment.com', port=443): Read timed out. (read timeout=10)"))                                                                  2
+https+http fail: HTTPSConnectionPool(host='business.adobe.com', port=443): Max retries exceeded with url: /products/magento/magento-commerce.html (Caused by ReadTimeoutError("HTTPSConnectionPool(host='business.adobe.com', port=443): Read timed out. (read timeout=10)")) / HTTPSConnectionPool(host='business.adobe.com', port=443): Max retries exceeded with url: /products/magento/magento-commerce.html (Caused by ReadTimeoutError("HTTPSConnectionPool(host='business.adobe.com', port=443): Read timed out. (read timeout=10)"))      2
+SSL+HTTP fail: HTTPSConnectionPool(host='www.entrepreneur.com', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.entrepreneur.com', port=443): Read timed out. (read timeout=10)"))                                                                                                                                                                                                                                                                                                         2
+Name: count, dtype: int64
+
+=== Error buckets ===
+[DEBUG] Assigning error buckets
+[DEBUG] Bucket 'TLS/SSL' matched 6761 rows
+[DEBUG] Bucket 'Timeout' matched 18475 rows
+[DEBUG] Bucket 'DNS failure' matched 690282 rows
+[DEBUG] Bucket '429/503 rate' matched 2209 rows
+[DEBUG] Bucket 'Connection err' matched 4394 rows
+bucket
+DNS failure            690282
+Timeout                 18475
+TLS/SSL                  6761
+Connection err           4394
+429/503 rate             2209
+Other/uncategorized       341
+Name: count, dtype: int64
+
+=== ssl_verify_fallback ===
+[DEBUG] Column 'ssl_verify_fallback' found
+ssl_verify_fallback
+False    981523
+True      18220
+Name: count, dtype: int64
+
+=== tried_http ===
+[DEBUG] Column 'tried_http' found
+tried_http
+False    954890
+True      44853
+Name: count, dtype: int64
+
+=== CSP presence ===
+[DEBUG] Checking CSP header fields
+[DEBUG] Total CSP-present rows = 61786
+[DEBUG] Rows with code 200: 241432
+CSP on HTTP 200s: 24.65% (n=241432)
+[DEBUG] Rows with code 403: 19216
+CSP on HTTP 403s: 1.67% (n=19216)
+[DEBUG] Rows with code 400: 227
+CSP on HTTP 400s: 29.96% (n=227)
+[DEBUG] Rows with code 404: 12735
+CSP on HTTP 404s: 3.85% (n=12735)
+CSP overall: 6.18%
+
+=== Nonce coverage ===
+[DEBUG] Total nonce rows = 1730
+[DEBUG] Rows with status 200: 241432
+Nonce present on HTTP 200s: 0.69%
+Nonce present overall: 0.17%
+
+=== Top error hosts ===
+[DEBUG] Extracting hosts
+host
+0-1.ru               1
+0-16.cn              1
+0-6.com              1
+0-articles.xyz       1
+0-u-0.com            1
+00-experience.com    1
+00-tv.com            1
+000.nl               1
+000.pe               1
+000008.net           1
+00000l.cn            1
+000102.cn            1
+0001p.cn             1
+0001t.cn             1
+0001u.cn             1
+Name: error, dtype: int64
+
+=== Example nonce candidates (top 10) ===
+[DEBUG] Nonce candidate count = 1656
+                                             final_url                                   csp_header_value
+9                                  https://www.gov.uk/  default-src 'self'; base-uri 'none'; img-src '...
+12                               https://gravatar.com/  default-src gravatar.com *.gravatar.com; scrip...
+47                                      https://x.com/  connect-src 'self' blob: https://fonts.googlea...
+56                          https://www.instagram.com/  default-src *.facebook.com *.fbcdn.net *.insta...
+57                             https://www.google.com/                                                NaN
+77                          https://www.pinterest.com/  default-src 'self' blob: s.pinimg.com s1.pinim...
+78                        https://policies.google.com/  script-src 'report-sample' 'nonce-Py_TcWt9jUK-...
+93                         https://www.google.com/maps                                                NaN
+99   https://play.google.com/store/games?device=win...  require-trusted-types-for 'script';report-uri ...
+110                                     https://x.com/  connect-src 'self' blob: https://fonts.googlea...
+================================================================================
+[DEBUG] Finished get_stats()
+================================================================================

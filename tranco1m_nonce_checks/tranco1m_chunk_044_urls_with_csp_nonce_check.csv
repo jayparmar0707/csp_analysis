@@ -1,0 +1,10 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.gov.uk/government/organisations/ofqual,200,ocEMxc7vanjVtWQeK6h+RQ==,2,True,ocEMxc7vanjVtWQeK6h+RQ==,
+https://me.dm/,200,de4exUWTnvSs8nqsZ4pOTg==,0,False,,
+https://www.farmacotherapeutischkompas.nl/,200,M0JGRDczMEY2OUY5RTYyNDQxMzVGNzcxRUQ1Mjc4Mzc,1,True,M0JGRDczMEY2OUY5RTYyNDQxMzVGNzcxRUQ1Mjc4Mzc,
+https://zirk.us/,200,6zzgxA2IeA6FI7lSn2h7Wg==,0,False,,
+https://www.scheepjes.com/en/,200,eRlGg4ee6FWPu,21,False,eRlGg4ee6FWPu_n8muqK74p6R-9gPFZH,
+https://www.palmknihy.cz/,200,,23,,MDnz2qLySks6zkuJqZR6lUPSLWhOmjAJ,
+https://cispa.de/en,200,f468c50680fed11007e375c535483d02,3,True,f468c50680fed11007e375c535483d02,
+https://www.inghams.co.uk:443/,200,TD+9jXQdBx3Je0/r2NCouCaexBMWUzViZvpKPlzl5Sk=,10,True,TD+9jXQdBx3Je0/r2NCouCaexBMWUzViZvpKPlzl5Sk=,
+https://www.sephora.me/qa-en,200,84be4e94fea3efe52ec9e05d443771ad,1,True,84be4e94fea3efe52ec9e05d443771ad,

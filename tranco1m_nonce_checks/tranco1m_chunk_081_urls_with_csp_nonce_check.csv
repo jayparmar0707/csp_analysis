@@ -1,0 +1,5 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.broadcom.com/products/software/network-management/appneta,200,NmE2MzEwNmY5Ng/M2ViNmE3ZWUxNzZlYTk=,5,True,NmE2MzEwNmY5Ng/M2ViNmE3ZWUxNzZlYTk=,
+https://denhelder.nl/,200,ZTAxZjY5MzMtYjFmYy00ZWU4LWFlOTEtNDU2ZTQ5M2MwYWIw,11,True,ZTAxZjY5MzMtYjFmYy00ZWU4LWFlOTEtNDU2ZTQ5M2MwYWIw,
+https://www.parship.nl/,200,c444195f20205eb3d48e9f8ea0a94b2f,9,True,c444195f20205eb3d48e9f8ea0a94b2f,
+https://www.dkfz.de/en/error-404,200,frkiGIyM2komu,1,False,frkiGIyM2komu_gOGvf73KKWuX0eGTM2Xu3OHqIW5mAvNRUo_r2eHw,

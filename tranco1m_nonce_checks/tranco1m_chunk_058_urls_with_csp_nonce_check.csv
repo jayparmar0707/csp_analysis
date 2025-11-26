@@ -1,0 +1,4 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.facebook.com/,400,CbIjX0qr,1,True,CbIjX0qr,
+https://www.buch7.de/,403,CXrGBO/yCpVQCPrBlLrkFg==,0,False,,
+https://northernlighthealth.org/,200,otszShtLFU+0MvN7T6YZ3Q==,38,True,otszShtLFU+0MvN7T6YZ3Q==,

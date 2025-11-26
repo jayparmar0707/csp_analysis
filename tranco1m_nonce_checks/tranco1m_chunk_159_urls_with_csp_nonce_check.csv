@@ -1,0 +1,8 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.facebook.com/Perrier,400,QTwThDl2,1,True,QTwThDl2,
+https://mint-camera.com/,200,jlKVx9jNrJI+M2dnXzXskQ==,5,True,jlKVx9jNrJI+M2dnXzXskQ==,
+https://www.facebook.com/VeignLLC,400,GDqNpUrZ,1,True,GDqNpUrZ,
+https://queropassagem.com.br/,200,,0,,,
+https://ipic.ca/,200,x8jmqXvMGIfk7,41,False,x8jmqXvMGIfk7_yzAXmg76t,
+https://www.triumph-adler.com/ta-en-de,200,qeORh5yvR7PYKhdBFDrYaoBhGnF0zEZO,0,False,,
+http://fullpackcanva.com/,,,,,,"HTTPConnectionPool(host='fullpackcanva.com', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x145b8a770910>, 'Connection to fullpackcanva.com timed out. (connect timeout=12)'))"

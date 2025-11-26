@@ -1,0 +1,14 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://atozworkforce.idprism-auth.amazon.com?client_id=36eb297db69e3157c9f85ca8ad&nonce=P251126003528280IAD9P7K22D5RS3I&redirect_uri=https%3A%2F%2Fidp.federate.amazon.com%2Fapi%2Fv1%2Fintermediate&relying_party=internal.transfer.portal.prod&response_type=code&scope=openid&state=us-east-1_P251126003528280IAD9P7K22D5RS3I_58b61833-557f-4c80-89a9-72831ae8cbc6,200,aat5dauGp9bCv6YK,0,False,,
+https://disserpro.ru/,,,,,,"HTTPSConnectionPool(host='disserpro.ru', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1016)')))"
+https://www.workforce-resource.com/login,200,7mygFwbQRH5vt/mkGpA7pw==,2,True,7mygFwbQRH5vt/mkGpA7pw==,
+https://verity.com/,200,rBc0EUpBUN7zdSTAZINiBg==,2,True,rBc0EUpBUN7zdSTAZINiBg==,
+https://supermouth.com/,200,629e17fc31004c5654d5ea0fa51276ff,9,True,629e17fc31004c5654d5ea0fa51276ff,
+https://www.uplevelingyourbusiness.com/,200,aSRr1nOQxyJfc59Js-VClwAAA4E,13,True,aSRr1nOQxyJfc59Js-VClwAAA4E,
+https://libretooth.gr/,200,JY4KaMO8KjgHtZ+GQ5uNoA==,0,False,,
+https://www.faortega.org/,200,0f22b41c3f1cce26ef9e2b512c017370,7,True,0f22b41c3f1cce26ef9e2b512c017370,
+https://www.iyp.com.tw:443/,200,N8Hy-3ivWiIiYvbP,8,True,N8Hy-3ivWiIiYvbP,
+https://www.blackrock.com/us/individual/insights,200,l48c9R9Y0uAyxUVqy6ZUNQ==,6,True,l48c9R9Y0uAyxUVqy6ZUNQ==,
+https://mvc.edu/,200,,0,,,
+https://mobilis.dz/,200,sYymvZyjp+xvCuvHkLzG2A==,3,True,sYymvZyjp+xvCuvHkLzG2A==,
+https://www.lovethework.com:443/en,200,ZjkwNWQ1MzUtMzk5Zi00OWEwLTg4ZTUtZjRhNTZkMjdjOGQz,1,False,,

@@ -1,0 +1,8 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://spicerparts.com/,200,vKP,12,False,vKP_Kmoyj_pqhTsvkIH7dg,
+https://nbp.com.pk/,200,,0,,,
+https://www.myheritage.es/,200,d13b240aeca67ff8086ed3e010030444,45,True,d13b240aeca67ff8086ed3e010030444,
+https://urbanists.social/,200,ZU3Wz2o3aUecktk2ovuocg==,0,False,,
+https://igsu.ro/,200,SY5UH79lEf71K+c++xtY6Q==,6,True,SY5UH79lEf71K+c++xtY6Q==,
+https://www.elektronauts.com/,200,lsmixgoin5kB1weVgmuusUJSI,36,True,lsmixgoin5kB1weVgmuusUJSI,
+https://huayuworld.org/,200,TGNsszgEQ0S6A96jYi7rEA==,51,True,TGNsszgEQ0S6A96jYi7rEA==,

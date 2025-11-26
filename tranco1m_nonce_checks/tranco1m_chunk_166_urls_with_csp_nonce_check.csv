@@ -1,0 +1,4 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.zodiac-casino.co.uk/en-gb/,200,fa84ba256a4246feb2906f48096f6ab2,18,True,fa84ba256a4246feb2906f48096f6ab2,
+https://dju.social/,200,+PC/Lm8sPtqcboalmz9Cpg==,0,False,,
+https://vacaymyway.com:443/,200,,0,,,

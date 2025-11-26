@@ -1,0 +1,6 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.infinitecampus.com/,200,,0,,,
+https://chryslercapital.com/,200,6a1f43844d,24,True,6a1f43844d,
+https://quantive.com/,200,6eb434ef-10c0-4a02-a4a6-eb7398c8d585,0,False,,
+https://mastodon.nu/,200,DzTgHUzQLAlNQEm4i12MjQ==,0,False,,
+https://elixirforum.com/,200,NcH7DYmB2XBxOW6sNixjBryKM,27,True,NcH7DYmB2XBxOW6sNixjBryKM,

@@ -1,0 +1,8 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.google.com/?gws_rd=ssl,200,,12,,PSmp6WBnVq44ywoSfWE0EA,
+https://co.pinterest.com/,200,2cf0eb482b307e9d39c756cdd88f2ccd,54,True,2cf0eb482b307e9d39c756cdd88f2ccd,
+https://service.standardchartered.com.tw/,403,2726c7f26c,0,False,,
+https://www.eemsdelta.nl/,200,WTJFMU5qbGlNelUyWldFNE5tWmg=,2,True,WTJFMU5qbGlNelUyWldFNE5tWmg=,
+https://www.jongbloed.nl/,200,8de9664b3f43d8fb,4,True,8de9664b3f43d8fb,
+https://herbalife.ru/,200,,0,,,
+https://avidreader.com.au/,200,,326,,R0Ratc/H/dSu58uVe7cUqA==,

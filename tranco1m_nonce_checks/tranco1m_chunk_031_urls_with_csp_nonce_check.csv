@@ -1,0 +1,8 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.gov.uk/government/organisations/office-of-fair-trading,200,xiLV2Avz6OOuYM8mPfuR1w==,2,True,xiLV2Avz6OOuYM8mPfuR1w==,
+https://www.garmin.com/en-US/c/jlaudio/,200,acbefb82-bd24-444e-b2a5-47659a9d0795,10,True,acbefb82-bd24-444e-b2a5-47659a9d0795,
+https://www.bigregister.nl/,200,M2ZlMzA5MjU3MjkxNDg5ZWEwMWQ5MzhjNGQwMDE3MmE=,2,True,M2ZlMzA5MjU3MjkxNDg5ZWEwMWQ5MzhjNGQwMDE3MmE=,
+https://www.macktrucks.com/,200,ZzFgwhZvB4YXmPXmnW0xPQKM,2,True,ZzFgwhZvB4YXmPXmnW0xPQKM,
+https://clz.com/,200,ba7f057f031b02cd62b5393c,2,True,ba7f057f031b02cd62b5393c,
+https://www.mycorporation.com/,200,xaHAKEDStoBe3kB/c9rq+hGac8dgLWdBI4FojDzzGeg=,11,True,xaHAKEDStoBe3kB/c9rq+hGac8dgLWdBI4FojDzzGeg=,
+https://www.ttec.com/,200,MlGF21,0,False,,

@@ -83,9 +83,13 @@ def main():
         help="number of parallel workers (threads) for HTTP requests",
     )
     args = ap.parse_args()
-    os.makedirs(args.out, exist_ok=True)
+    
+    out_dir = os.path.dirname(args.out)
+    os.makedirs(out_dir, exist_ok=True)
 
     df = pd.read_csv(args.csv)
+    
+    print(df.head())
 
     if args.n is None:
         args.n = len(df)
@@ -107,6 +111,8 @@ def main():
     # Sample
     if len(candidates) > args.n:
         candidates = candidates.sample(args.n, random_state=42)
+        
+    print(candidates.columns)
 
     # Decide which URL column to use (prefer final_url if present)
     if "final_url" in candidates.columns:
@@ -127,9 +133,9 @@ def main():
             ):
                 rows.append(fut.result())
 
-    out_csv = os.path.join(args.out, "nonce_spotcheck.csv")
-    pd.DataFrame(rows).to_csv(out_csv, index=False)
-    print("Wrote:", out_csv)
+    
+    pd.DataFrame(rows).to_csv(args.out, index=False)
+    print("Wrote:", args.out)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,4 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://startup.google.com/,200,pmP5w2NHFb8qeaY3DNCgRg,8,True,pmP5w2NHFb8qeaY3DNCgRg,
+https://www.facebook.com/Rango,400,70p3jPE8,1,True,70p3jPE8,
+https://centraltransport.com/,200,,8,,a0904488-eceb-447c-81c3-cab929e8efd2,

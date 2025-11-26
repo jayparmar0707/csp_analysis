@@ -1,0 +1,4 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.sourcebooks.com/,200,dSc9fUxRKtd4R1W9UQhydFPVhsN2RVJ2AZ1MNoqJI3bvo,1,True,dSc9fUxRKtd4R1W9UQhydFPVhsN2RVJ2AZ1MNoqJI3bvo,
+https://www.aws.at/,200,W59jk9Di9,0,False,,
+https://www.unab.cl/,200,a6bb08358d,14,True,a6bb08358d,

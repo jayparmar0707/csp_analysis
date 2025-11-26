@@ -1,0 +1,9 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.broadcom.com/,200,OWEyYmM0ODJlYQ/N2U4NDZmZTI0OThjMzY=,5,True,OWEyYmM0ODJlYQ/N2U4NDZmZTI0OThjMzY=,
+https://x.com/raritytools,200,MzQzZDcxM2UtYTJlMS00MWYyLWI1MDUtNDlkNjBkMTJiN2Uw,10,True,MzQzZDcxM2UtYTJlMS00MWYyLWI1MDUtNDlkNjBkMTJiN2Uw,
+https://sciences.social/,200,K+Out5nyRz3Qw9uAbGEy2A==,0,False,,
+https://middlesexhealth.org:443/,200,Njg1NjQwRDgtMDcxMS01RkUyLTE5MjkxQTAxODEyNUVDQjM=,5,True,Njg1NjQwRDgtMDcxMS01RkUyLTE5MjkxQTAxODEyNUVDQjM=,
+https://itm-power.com/,200,URb-Lr0oJSMtO4tNst8jOwhFL1ZG7UMWwQnq7nrb90kMlU3c6TEjJJ0NTus,10,False,URb-Lr0oJSMtO4tNst8jOwhFL1ZG7UMWwQnq7nrb90kMlU3c6TEjJJ0NTus_uqO0,
+https://framacolibri.org/,200,reMGbWXWE3JDZ0fiwVoiym8IS,26,True,reMGbWXWE3JDZ0fiwVoiym8IS,
+https://www.tod.tv/en,200,MTdjNWU1ZTUtNzkxNy00NGRmLWEwMzUtZGU2M2U2MDhiNWIy,105,True,MTdjNWU1ZTUtNzkxNy00NGRmLWEwMzUtZGU2M2U2MDhiNWIy,
+https://www.ricoh.co.uk/,200,HewSu5lyRk2GIj9wbefIvGGNXOxLjgE2E0eUYRGp13lhf45cB8X3U0oRP6jBcxH1CvAFl2ouOkrWm8KL/tkWqw==,14,True,HewSu5lyRk2GIj9wbefIvGGNXOxLjgE2E0eUYRGp13lhf45cB8X3U0oRP6jBcxH1CvAFl2ouOkrWm8KL/tkWqw==,

@@ -1,0 +1,8 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.facebook.com/becksbeer/,400,kZBSMZX8,1,True,kZBSMZX8,
+https://www.unitedcup.com/en,200,1673bf9d-f734-4319-bb19-6ec22bf0163b,7,True,1673bf9d-f734-4319-bb19-6ec22bf0163b,
+https://aws.amazon.com/,200,,0,,,
+https://www.caisgroup.com,200,062f596be8f9fbc5defc562a84e6b5a8,10,True,062f596be8f9fbc5defc562a84e6b5a8,
+https://grweb.ics.forth.gr/public/,200,+ZzTBVOkMTZ1DR5Z+7yrzQNdS76rko3UowLxzkEC1As=,9,True,+ZzTBVOkMTZ1DR5Z+7yrzQNdS76rko3UowLxzkEC1As=,
+https://www.bibbyfinancialservices.com/,200,BjsekuEOwd7/+A/5XZwDDA==,150,True,BjsekuEOwd7/+A/5XZwDDA==,
+https://hostingviet.vn/,200,d5b775e59bf13c8e61bfc3e2,30,True,d5b775e59bf13c8e61bfc3e2,

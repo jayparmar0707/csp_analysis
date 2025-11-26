@@ -1,0 +1,13 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://x.com/plutado,200,NWExYzUwMTYtYTQzNy00MTk0LWJhM2YtN2ZjMTllMDMwNTgz,10,True,NWExYzUwMTYtYTQzNy00MTk0LWJhM2YtN2ZjMTllMDMwNTgz,
+https://www.scapinoballet.nl/nl,200,PuOTumu99mzNU13WP0ITEQ,0,False,,
+https://www.google.com/,200,,12,,MilrxyXdGfZ5z4URIaSjHg,
+https://www.penguinreaders.co.uk,200,69264b1e00cbf,24,True,69264b1e00cbf,
+https://event.it/,200,,6,,7dcce9e285e292131085fdbebad33b83d89427731aa53293b896a4ae05059faf,
+https://sagilityhealth.com/,200,7be23091f645d16afa265b1b6973728ed37a327df1c747e1298aecc1ee93278c,0,False,,
+https://www.grantthornton.fr/fr/,200,dcf113af8c094d369b43e3fe90a0510f,28,True,dcf113af8c094d369b43e3fe90a0510f,
+https://sertasimmons.com/,200,ODVmYTIyZWYtMTMxYS00ZTUxLTg0ZWMtZjcyYmNjOWQ3ZTlk,13,True,ODVmYTIyZWYtMTMxYS00ZTUxLTg0ZWMtZjcyYmNjOWQ3ZTlk,
+https://www.corebridgedirect.com/,200,sngKZQ/lGbMfE5m0Yb0RZSu3ZHmZjAHm20LGAYo37sDh/MWlhJSLa9WkwJZGmRru,16,True,sngKZQ/lGbMfE5m0Yb0RZSu3ZHmZjAHm20LGAYo37sDh/MWlhJSLa9WkwJZGmRru,
+https://www.gpe.co.uk/,200,,10,,GSLh3EbWxb6KFaDy5TbtEBxT,
+https://www.bluedragon.nl/,200,OK9rCbPg1diIutHnAXPJvw==,1,True,OK9rCbPg1diIutHnAXPJvw==,
+https://mainecahc.org/,200,,21,,a4a55e467251926b0cde92bd11e68b2c606c3c91291d7c5d07e9b65d52b879a0,

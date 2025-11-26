@@ -1,0 +1,10 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://dns.google/,200,I5OYvgkcKOFNTx1jvfROsA,1,True,I5OYvgkcKOFNTx1jvfROsA,
+https://aws.amazon.com/startups,200,YmI4NGRlNjMtYmM1ZS00MjYxLTk1NmEtOGIxNmNhZDI2YjZl,52,True,YmI4NGRlNjMtYmM1ZS00MjYxLTk1NmEtOGIxNmNhZDI2YjZl,
+https://teracom.se/,200,1e11bc91-ca62-11f0-83f6-a19c9e62ceb4,17,True,1e11bc91-ca62-11f0-83f6-a19c9e62ceb4,
+https://www.blabloom.com/nl/,200,G/jwEGCudtDDbexAPEXrwg==,3,True,G/jwEGCudtDDbexAPEXrwg==,
+https://www.cdpventurecapital.it,200,XeCeRIClc5gH94nS0zyuG5Qor2tNOLf7TCVwX70EGzBsM9rlG4dqMmYamJl9aVvR,9,True,XeCeRIClc5gH94nS0zyuG5Qor2tNOLf7TCVwX70EGzBsM9rlG4dqMmYamJl9aVvR,
+https://www.dallasopen.com/en,200,c541200b-8045-4e3d-bb8a-9cde8089f87c,9,True,c541200b-8045-4e3d-bb8a-9cde8089f87c,
+https://bookwyr.me/,200,MF7brRR878,3,True,MF7brRR878,
+https://www.fastlystatus.com/,200,fxkkb3D4kC7Uw,9,False,fxkkb3D4kC7Uw_C7VXgCg,
+https://fedifriends.social/,200,KM70HSFNGaDuxPj+PWEpEQ==,0,False,,

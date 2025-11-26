@@ -1,0 +1,3 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.socialedienstdrechtsteden.nl/,200,1e278e80ca6211f08000b90a8bfbcc81,2,True,1e278e80ca6211f08000b90a8bfbcc81,
+https://www.tropomi.eu/,200,ZDA5MjZjYTUtZTIzNS00NDdjLWEwODktN2JhMmI0NTliMGZj,52,True,ZDA5MjZjYTUtZTIzNS00NDdjLWEwODktN2JhMmI0NTliMGZj,

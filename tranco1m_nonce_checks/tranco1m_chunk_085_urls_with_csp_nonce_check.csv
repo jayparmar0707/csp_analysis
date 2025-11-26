@@ -1,0 +1,5 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://businessnorway.com/,200,08c078d1-e296-4a06-8673-6148ac358294,44,True,08c078d1-e296-4a06-8673-6148ac358294,
+https://www.odin.nl/,200,KaBjhXNznUn5HQJNmMuK,30,True,KaBjhXNznUn5HQJNmMuK,
+https://www.radcliffe.harvard.edu/,200,1A13KgDZP0LOaqv1UmF5CdSumZ3ZIP6r,4,True,1A13KgDZP0LOaqv1UmF5CdSumZ3ZIP6r,
+https://assetstore.unity.com/,200,d9f57b7b-fda1-42f1-bcfd-eaee1f98946b,47,True,d9f57b7b-fda1-42f1-bcfd-eaee1f98946b,

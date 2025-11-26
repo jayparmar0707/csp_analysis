@@ -1,0 +1,4 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.mercadopago.com.mx/,200,DKUYe5HuJRclKe7A5oWYDA==,7,True,DKUYe5HuJRclKe7A5oWYDA==,
+https://debank.com/,200,,0,,,
+https://www.zorginstituutnederland.nl/,200,OTJiZWVlYmItNWE1MS00YjRlLTlkMDUtOTMzMzczZTBlMmJi,61,True,OTJiZWVlYmItNWE1MS00YjRlLTlkMDUtOTMzMzczZTBlMmJi,

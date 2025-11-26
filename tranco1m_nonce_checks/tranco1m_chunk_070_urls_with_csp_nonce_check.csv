@@ -1,0 +1,6 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.google.com/?gws_rd=ssl,200,,12,,OJp7CNTAu9q8ItjrNnTh5w,
+https://www.google.com/,200,,12,,hutdRNxc2Jg7VdFPBOS5fg,
+https://www.google.com/chromebook/discover-chromebook/?modal-id=apps,200,,4,,XWru_1__R54LO7actbQ53A,
+https://erank.com/,200,,0,,,
+https://www.kimnet.nl/,200,N2MwM2FiYTgtNGZhZS00Y2E2LWE3YzktNDkxNjc0NzY0M2Q4,60,True,N2MwM2FiYTgtNGZhZS00Y2E2LWE3YzktNDkxNjc0NzY0M2Q4,

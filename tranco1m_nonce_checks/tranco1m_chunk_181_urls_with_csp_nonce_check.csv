@@ -1,0 +1,12 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fgroups%2Farts.com.tw,400,NerdCzZ2,1,True,NerdCzZ2,
+https://www.meshcommander.com/,200,cfrOCWsiOLM1mX7WC0CluQ,14,True,cfrOCWsiOLM1mX7WC0CluQ,
+https://joesecurity.org/,200,dYtzRArzSkvNes3k5ogXnMD4,12,True,dYtzRArzSkvNes3k5ogXnMD4,
+https://www.cortex-intelligence.com/,200,flrKSKi6i7USPWGEEHXaFw==,35,True,flrKSKi6i7USPWGEEHXaFw==,
+https://www.freedomfinancialnetwork.com/,200,Zjc1MDVlYjgtMGFlOS00NjEwLTkyZjYtNTA2NmUxMWE1ZmVm,0,False,,
+https://www.lehightechnologies.com/,200,h8sb0nskta7v8y6cj44cd0bt,3,True,h8sb0nskta7v8y6cj44cd0bt,
+https://cloud13.de/index.php/login,200,Ls7K1TB5ivsHTOonTl2SBdH4MV+G/eeqAMjvL/U7Gjk=,6,True,Ls7K1TB5ivsHTOonTl2SBdH4MV+G/eeqAMjvL/U7Gjk=,
+https://www.elements.org/,200,cKzChBdhRNRdWMOEIpzWO9DjdieQncjVofc7piaunlc=,8,True,cKzChBdhRNRdWMOEIpzWO9DjdieQncjVofc7piaunlc=,
+https://www.frontierag.co.uk/,200,NWQyOGY0M2EtNmZjZi00NjIyLWJkOWYtNGRjZDI1NjNiN2Iy,62,True,NWQyOGY0M2EtNmZjZi00NjIyLWJkOWYtNGRjZDI1NjNiN2Iy,
+https://www.dovoba.de/privatkunden.html,200,552aa5cf639964bb2e907ed879740ff65d9eaad8,0,False,,
+https://piefed.dk/,200,ORr7w7MSZ4,3,True,ORr7w7MSZ4,

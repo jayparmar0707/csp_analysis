@@ -1,0 +1,12 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://aws.amazon.com/,200,,0,,,
+https://www.nomanssky.com/,200,L+WV2cZBBu5TzdG2QLO7Vt1LuNc3MhbL5SV97MAAVJg=,6,True,L+WV2cZBBu5TzdG2QLO7Vt1LuNc3MhbL5SV97MAAVJg=,
+https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_21011677-e523-4ce6-91f6-fec56aa8cff1,200,,4,,zZ2Q/wPDE7EL5Qvw/q//X2q3W4qoHkwR,
+https://www.bruceclay.com/,200,,0,,,
+https://www.instagram.com/,200,mPppVSsm,40,True,mPppVSsm,
+https://www.mangaupdates.com:443,200,MTdkYjliOWYtZjE4ZS00NTAz,59,True,MTdkYjliOWYtZjE4ZS00NTAz,
+https://www.harrys.com/en/,200,2af4337423757e331d3ece56ffa9302d,11,True,2af4337423757e331d3ece56ffa9302d,
+https://www.hoffmann-group.com/US/en/hus/,200,ouG3c9Py72n2aL5YXLI0YQ==,76,True,ouG3c9Py72n2aL5YXLI0YQ==,
+https://www.transfernow.net:443/en,200,cb4d5de9-d4c6-4b25-9758-51bba1990fa3,30,True,cb4d5de9-d4c6-4b25-9758-51bba1990fa3,
+https://www.victorianplumbing.co.uk/,200,b+bNCk7aiXW51JNZcClZRw==,16,True,b+bNCk7aiXW51JNZcClZRw==,
+https://www.canstar.com.au/,200,,7,,542Vg0Ih4b133wvIhCngPg==,

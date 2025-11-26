@@ -1,0 +1,85 @@
+Starting CSP filter pipeline for tranco1m_chunk_155.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_155.csv
+[filter] Removed existing output file: ./tranco1m_csps/tranco1m_chunk_155_urls_with_csp.csv
+[filter] Valid domains to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://onibuscoffee.com
+[DEBUG] [probe] URL=https://petroneft.com
+[DEBUG] [probe] URL=https://pickem-mongolia.com
+[DEBUG] [probe] URL=https://shutterchance.com
+[DEBUG] [probe] URL=https://thatbaldchick.com
+[DEBUG] [probe] URL=https://theautismpage.com
+[DEBUG] [probe] URL=https://tmhardware.com
+[DEBUG] [probe] URL=https://viagranerrds.com
+[DEBUG] [probe] URL=https://okapi.fr
+[DEBUG] [probe] URL=https://moam.info
+[DEBUG] [probe] URL=https://racetime.info
+[DEBUG] [probe] URL=https://cercle.io
+[DEBUG] [probe] URL=https://arciserviziocivile.it
+[DEBUG] [probe] URL=https://noinotizie.it
+[DEBUG] [probe] URL=https://subaru-sti.co.jp
+[DEBUG] [probe] URL=https://netbetcasino.com.mx
+[DEBUG] [probe] URL=https://ahisd.net
+[DEBUG] [probe] URL=https://mylifenews.net
+[DEBUG] [probe] URL=https://bm-dakkapel.nl
+[DEBUG] [probe] URL=https://balletidaho.org
+[DEBUG] [probe] URL=https://centennial.org
+[DEBUG] [probe] URL=https://euintheus.org
+[DEBUG] [probe] URL=https://somaweb.org
+[DEBUG] [probe] URL=https://urbanleaguela.org
+[DEBUG] [probe] URL=https://tenormin.party
+[DEBUG] [probe] URL=https://agronews.com.pl
+[DEBUG] [probe] URL=https://magazin-veshalok.ru
+[DEBUG] [probe] URL=https://safes.so
+[DEBUG] [probe] URL=https://barkbusters.co.uk
+[DEBUG] [probe] URL=https://vortigernstudies.org.uk
+[DEBUG] [probe] URL=https://smu.org.uy
+[DEBUG] [probe] URL=https://fivesenses.com.au
+[DEBUG] [probe] URL=https://mercadoshops.com.co
+[DEBUG] [probe] URL=https://apellidoorigen.com
+[DEBUG] [probe] URL=https://bramblecrest.com
+[DEBUG] [probe] URL=https://carreradelamujer.com
+[DEBUG] [probe] URL=https://cartthrob.com
+[DEBUG] [probe] URL=https://cocobambu.com
+[DEBUG] [probe] URL=https://fortsaskatchewanrecord.com
+[DEBUG] [probe] URL=https://gmcr.com
+[DEBUG] [probe] URL=https://grupogto2.com
+[DEBUG] [probe] URL=https://madofftrustee.com
+[DEBUG] [probe] URL=https://mccallumtheatre.com
+[DEBUG] [probe] URL=https://onyx-hospitality.com
+[DEBUG] [probe] URL=https://peggyli.com
+[DEBUG] [probe] URL=https://quickstare.com
+[DEBUG] [probe] URL=https://ronpenndorf.com
+[DEBUG] [probe] URL=https://surfersparadise.com
+[DEBUG] [probe] URL=https://systemcenterdudes.com
+[DEBUG] [probe] URL=https://the-virtualshow.com
+[DEBUG] [probe] URL=https://unikaas.com
+[DEBUG] [probe] URL=https://visaexpress.com
+[DEBUG] [probe] URL=https://zingarokk.com
+[DEBUG] [probe] URL=https://aboutyou.cz
+[DEBUG] [probe] URL=https://sport-kuhn.de
+[DEBUG] [probe] URL=https://byothe.fr
+[DEBUG] [probe] URL=https://citique.fr
+[DEBUG] [probe] URL=https://altan.ie
+[DEBUG] [probe] URL=https://1dom.info
+[DEBUG] [probe] URL=https://pareto.io
+[DEBUG] [probe] URL=https://hnkanazawa.jp
+[DEBUG] [probe] URL=https://scat.or.jp
+[DEBUG] [probe] URL=https://innovativeleisure.net
+[DEBUG] [probe] URL=https://literacylaunch.net
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://moam.info
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://magazin-veshalok.ru
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://cartthrob.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://netbetcasino.com.mx
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://okapi.fr
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://byothe.fr
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ahisd.net
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://altan.ie
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://zingarokk.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://the-virtualshow.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://grupogto2.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://viagranerrds.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://pareto.io
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://bm-dakkapel.nl

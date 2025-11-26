@@ -1,0 +1,9 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.gov.uk,200,vR6/oQuiIsz3cCmpF7OdVw==,2,True,vR6/oQuiIsz3cCmpF7OdVw==,
+https://www.profee.com/,200,NTY0MTExNmQtZGJiMS00MmMyLTgyYzYtMjkyODVlN2I3MGM2,37,True,NTY0MTExNmQtZGJiMS00MmMyLTgyYzYtMjkyODVlN2I3MGM2,
+https://www.cassinfo.com/,200,dGD2fENhz+FxaMBYDdYTBg==,38,True,dGD2fENhz+FxaMBYDdYTBg==,
+https://beehaw.org/,200,6497cbaf1b0655cbd8af90978cd238af,1,True,6497cbaf1b0655cbd8af90978cd238af,
+https://www.zorginzicht.nl/ondersteuning/informatie-voor-clienten-over-kwaliteit-van-zorg,200,M0EwQjE2QzlCMTdEQ0U4MjUzRUNFN0Y0RDI1RkRDMDk,1,True,M0EwQjE2QzlCMTdEQ0U4MjUzRUNFN0Y0RDI1RkRDMDk,
+https://be.brussels/fr/transport-mobilite,200,MWM3NTczMjctMDc5MS00YzZhLTg3NDEtODQ3M2VkNjJhODkw,71,True,MWM3NTczMjctMDc5MS00YzZhLTg3NDEtODQ3M2VkNjJhODkw,
+https://yandex.com.am/,200,,0,,,
+https://www.luminousindia.com/,200,kQFXoLi8RK5WeVUauo8OTrpfI,11,True,kQFXoLi8RK5WeVUauo8OTrpfI,

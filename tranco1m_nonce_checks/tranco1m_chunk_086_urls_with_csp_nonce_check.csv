@@ -1,0 +1,11 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.google.com/?gws_rd=ssl,200,,12,,fY0IaRKAYl6H3sS9cjtB2Q,
+https://www.acronis.com/en/products/devicelock/,200,7dca0955921d0c9651d37a399234d5e7,13,True,7dca0955921d0c9651d37a399234d5e7,
+https://jbsfoodsgroup.com,200,1VmeHToL7heNE0WNWxQiQUsVLvWFmW8h,6,True,1VmeHToL7heNE0WNWxQiQUsVLvWFmW8h,
+https://ww3.nysif.com/,200,,0,,,
+https://rvig.nl/,200,wjpH1lUaUKYy2Mc62j1cgAlAZ2DjGO0G,2,True,wjpH1lUaUKYy2Mc62j1cgAlAZ2DjGO0G,
+https://kde.social/,200,3yDWWbp3RTwGLHhQOm1zHQ==,0,False,,
+https://www.edp.com.br/,200,ju/RA44xO5WhkullTLbah1jPsBSCVMrn3GiqWqM9MPg=,32,True,ju/RA44xO5WhkullTLbah1jPsBSCVMrn3GiqWqM9MPg=,
+https://www.space.net/,200,EjadeSeDl,6,False,EjadeSeDl_A_YjMZR3GPsT3NYPkLwZHXMtdVeYayvwX3jCrB_WFzkA,
+https://www.google.com/?gws_rd=ssl,200,,13,,0ZMiGhf0wteoKrdgaPnG6A,
+https://www.hindalco.com/,200,E3Kz/rXB1US4Vd6xCo2MNg==,2,True,E3Kz/rXB1US4Vd6xCo2MNg==,

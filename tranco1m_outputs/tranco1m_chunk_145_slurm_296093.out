@@ -1,0 +1,87 @@
+Starting CSP filter pipeline for tranco1m_chunk_145.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_145.csv
+[filter] Removed existing output file: ./tranco1m_csps/tranco1m_chunk_145_urls_with_csp.csv
+[filter] Valid domains to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://mecum.porn
+[DEBUG] [probe] URL=https://ip.pt
+[DEBUG] [probe] URL=https://1win6014.ru
+[DEBUG] [probe] URL=https://1landingpage.ru
+[DEBUG] [probe] URL=https://1c-nw.ru
+[DEBUG] [probe] URL=https://planetaobuvi.ru
+[DEBUG] [probe] URL=https://sellercheck.ru
+[DEBUG] [probe] URL=https://snyatie-lomki-narkolog11.ru
+[DEBUG] [probe] URL=https://otokiralamaistanbul.com.tr
+[DEBUG] [probe] URL=https://oma.org.tw
+[DEBUG] [probe] URL=https://astera.net.ua
+[DEBUG] [probe] URL=https://xmoviez.win
+[DEBUG] [probe] URL=https://chilliremovals.com.au
+[DEBUG] [probe] URL=https://kyfreepress.com.au
+[DEBUG] [probe] URL=https://electro-test.be
+[DEBUG] [probe] URL=https://iptv.by
+[DEBUG] [probe] URL=https://4seasonsresort.com
+[DEBUG] [probe] URL=https://ascentis.com
+[DEBUG] [probe] URL=https://bestcurvydatingsites.com
+[DEBUG] [probe] URL=https://briggsfreeman.com
+[DEBUG] [probe] URL=https://corferias.com
+[DEBUG] [probe] URL=https://crigenetics.com
+[DEBUG] [probe] URL=https://emanuelweb.com
+[DEBUG] [probe] URL=https://gislason.com
+[DEBUG] [probe] URL=https://govyi.com
+[DEBUG] [probe] URL=https://passionata.com
+[DEBUG] [probe] URL=https://phinancetechnologies.com
+[DEBUG] [probe] URL=https://planettogether.com
+[DEBUG] [probe] URL=https://shopinternationalplaza.com
+[DEBUG] [probe] URL=https://slotticacasino-pl.com
+[DEBUG] [probe] URL=https://starslots.com
+[DEBUG] [probe] URL=https://teq.com
+[DEBUG] [probe] URL=https://thefilterbubble.com
+[DEBUG] [probe] URL=https://ttacorp.com
+[DEBUG] [probe] URL=https://vflyer.com
+[DEBUG] [probe] URL=https://ynotlifestyle.com
+[DEBUG] [probe] URL=https://hunet.co.kr
+[DEBUG] [probe] URL=https://cikyaya.my
+[DEBUG] [probe] URL=https://prolife.nl
+[DEBUG] [probe] URL=https://albuterolmv.online
+[DEBUG] [probe] URL=https://greenchoices.org
+[DEBUG] [probe] URL=https://oktogo.ru
+[DEBUG] [probe] URL=https://ruscenter.ru
+[DEBUG] [probe] URL=https://shopfittingwarehouse.co.uk
+[DEBUG] [probe] URL=https://dialogos.wiki
+[DEBUG] [probe] URL=https://1option.com
+[DEBUG] [probe] URL=https://aclsmedicaltraining.com
+[DEBUG] [probe] URL=https://aclarilari.com
+[DEBUG] [probe] URL=https://dosxoline.com
+[DEBUG] [probe] URL=https://elektroda.com
+[DEBUG] [probe] URL=https://getketoral.com
+[DEBUG] [probe] URL=https://hoagorthopedicinstitute.com
+[DEBUG] [probe] URL=https://liveeditaurora.com
+[DEBUG] [probe] URL=https://mymilitarybenefits.com
+[DEBUG] [probe] URL=https://newsakmi.com
+[DEBUG] [probe] URL=https://nixalite.com
+[DEBUG] [probe] URL=https://piensachile.com
+[DEBUG] [probe] URL=https://plinko-welcome-bonus.com
+[DEBUG] [probe] URL=https://rbw.com
+[DEBUG] [probe] URL=https://scamptrailers.com
+[DEBUG] [probe] URL=https://scotchgard.com
+[DEBUG] [probe] URL=https://usessaywriter.com
+[DEBUG] [probe] URL=https://wolsey.com
+[DEBUG] [probe] URL=https://stop.help
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://crigenetics.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://planettogether.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://mymilitarybenefits.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://plinko-welcome-bonus.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://planetaobuvi.ru
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://greenchoices.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://astera.net.ua
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://emanuelweb.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://slotticacasino-pl.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://sellercheck.ru
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://kyfreepress.com.au
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://oktogo.ru
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://1landingpage.ru
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://rbw.com
+[DEBUG] [probe] URL=https://goldenpanda.it
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://chilliremovals.com.au

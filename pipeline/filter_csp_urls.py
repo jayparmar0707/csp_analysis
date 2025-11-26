@@ -1,3 +1,5 @@
+# -*- coding: utf-8 -*-
+
 import re
 import os
 import requests
@@ -18,6 +20,7 @@ from urllib3.util.retry import Retry
 from urllib3.exceptions import InsecureRequestWarning
 
 from get_urls import get_urls
+from get_stats import get_stats
 from threading import BoundedSemaphore
 from collections import defaultdict
 
@@ -78,6 +81,10 @@ def normalize_url(u):
     if parsed.scheme in ("http", "https"):
         return u
     return f"https://{u}"
+    
+def is_valid_domain(url):
+    domain_regex = r"^(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)$"
+    return re.match(domain_regex, url) is not None
 
 # ---------------------------
 # HTML Parsing
@@ -167,12 +174,12 @@ SESSION_HEADERS = {
 
 def make_session():
     s = requests.Session()
-    s.headers.update(SESSION_HEADERS)
+    s.headers.update(SESSION_HEADERS) 
     s.verify = certifi.where()
 
     retry = Retry(
-        total=2, connect=2, read=2,
-        backoff_factor=0.3,
+        total=1, connect=1, read=1,
+        backoff_factor=0.2,
         status_forcelist=[429,500,502,503,504],
         allowed_methods=["GET","HEAD","OPTIONS"]
     )
@@ -205,7 +212,7 @@ def base_result(input_url, orig, dataset, dataset_csv, visit_id):
 # ---------------------------
 # PROBE FUNCTION
 # ---------------------------
-def probe_url(url, dataset, dataset_csv, visit_id, timeout=15):
+def probe_url(url, dataset, dataset_csv, visit_id, timeout=(5, 10)):
 
     orig = normalize_url(url)
     debug(f"[probe] URL={orig}")
@@ -214,12 +221,14 @@ def probe_url(url, dataset, dataset_csv, visit_id, timeout=15):
 
     with host_sems[host]:
         session = make_session()
+        session.max_redirects = 5
+
         tried_http = False
         ssl_fallback = False
 
         def do_get(u, verify=True):
             if verify:
-                return session.get(u, timeout=timeout, allow_redirects=True)
+                return session.get(u, timeout=(5, 10), allow_redirects=True)
             else:
                 with warnings.catch_warnings():
                     warnings.simplefilter("ignore", InsecureRequestWarning)
@@ -307,7 +316,7 @@ def probe_url(url, dataset, dataset_csv, visit_id, timeout=15):
 def filter_csp_urls(
     input_dir="./input",
     output_path="./output/urls_with_csp.csv",
-    concurrency=32,
+    concurrency=128,
     dataset_name="github1000",
     dataset_csv="github1000.csv",
     in_rows=0,
@@ -323,8 +332,23 @@ def filter_csp_urls(
 
     if chunks > 0 and in_rows > 0:
         raise Exception("Cannot use both chunks and in_rows")
+        
+    # No resume: if output exists, delete and start fresh
+    if os.path.exists(output_path):
+        os.remove(output_path)
+        print(f"[filter] Removed existing output file: {output_path}")
+    
+    # Just filter to valid domains
+    urls = [x for x in urls if is_valid_domain(x)]
+    print(f"[filter] Valid domains to crawl: {len(urls)}")
 
-    with open(output_path, "w", newline="", encoding="utf-8") as fout:
+
+
+    file_exists = os.path.exists(output_path)
+    
+    url_len = len(urls)
+
+    with open(output_path, "w", newline="", encoding="utf-8", buffering=1) as fout:
         writer = csv.DictWriter(fout, FIELDNAMES, extrasaction="ignore")
         writer.writeheader()
 
@@ -335,149 +359,21 @@ def filter_csp_urls(
                 for u in urls
             }
 
-            for future in tqdm(as_completed(futures), total=len(futures), desc="Probing"):
-                result = future.result()
+            for i, future in enumerate(tqdm(as_completed(futures), total=len(futures), desc="Probing"), start=1):
+                if i == 5000:
+                    continue
+                try:
+                    result = future.result(timeout=45.0)  # not a tuple
+                except Exception as e:
+                    u = futures[future]
+                    result = base_result(u, normalize_url(u), dataset_name, dataset_csv, visit_id)
+                    result["error"] = f"future-timeout-or-error: {e}"
                 writer.writerow(result)
+                if (i % 25) == 0:
+                    fout.flush()
+
 
     print(f"\n[filter] Finished. Saved → {output_path}")
-
-# ---------------------------
-# STATS
-# ---------------------------
-def get_stats(csv_path="output/urls_with_csp.csv"):
-    import pandas as pd
-    from urllib.parse import urlparse
-
-    print(f"[stats] Loading {csv_path} ...")
-    df = pd.read_csv(csv_path)
-    print(f"[stats] Rows: {len(df)}")
-
-    # Normalize error column
-    if "error" not in df.columns:
-        df["error"] = ""
-    df["error"] = df["error"].fillna("")
-
-    # -----------------------------
-    # Basic
-    # -----------------------------
-    n_err = (df["error"] != "").sum()
-    print("\n=== Basic ===")
-    print(f"Total rows: {len(df)}")
-    print(f"Rows with error: {n_err} ({n_err / max(len(df),1):.2%})")
-
-    # Dataset / visit breakdown if present
-    ds_cols = [c for c in ["dataset", "dataset_csv", "visit_id"] if c in df.columns]
-    if ds_cols:
-        print("\n=== Rows by dataset / visit ===")
-        print(df.groupby(ds_cols).size())
-
-    # -----------------------------
-    # Status codes
-    # -----------------------------
-    print("\n=== Status Codes (top 20) ===")
-    print(df["status_code"].fillna("").astype(str).value_counts().head(20))
-
-    # -----------------------------
-    # Raw error distribution
-    # -----------------------------
-    err_df = df[df["error"] != ""]
-    print("\n=== Raw error distribution (top 20) ===")
-    if not err_df.empty:
-        print(err_df["error"].value_counts().head(20))
-    else:
-        print("No errors 🎉")
-
-    # -----------------------------
-    # Error buckets (non-overlapping)
-    # -----------------------------
-    print("\n=== Error buckets ===")
-    if not err_df.empty:
-        patterns = [
-            ("TLS/SSL",        r"SSL|CERTIFICATE|TLS"),
-            ("Timeout",        r"timed out|ConnectTimeout"),
-            ("DNS failure",    r"NameResolutionError|getaddrinfo failed"),
-            ("429/503 rate",   r"too many 429 error responses|too many 503 error responses"),
-            ("Connection err", r"Failed to establish a new connection|Connection aborted|Max retries exceeded"),
-        ]
-
-        # Each row gets at most one bucket, assigned in priority order
-        err_df = err_df.copy()
-        err_df["bucket"] = "Other/uncategorized"
-
-        for label, pat in patterns:
-            mask = err_df["bucket"].eq("Other/uncategorized") & \
-                   err_df["error"].str.contains(pat, case=False, regex=True, na=False)
-            err_df.loc[mask, "bucket"] = label
-
-        print(err_df["bucket"].value_counts())
-    else:
-        print("No errors to bucket 🎉")
-
-    # -----------------------------
-    # SSL / HTTP fallback usage
-    # -----------------------------
-    for col in ["ssl_verify_fallback", "tried_http"]:
-        if col in df.columns:
-            print(f"\n=== {col} ===")
-            print(df[col].fillna(False).value_counts())
-        else:
-            print(f"\n=== {col} ===")
-            print("Column missing")
-
-    # -----------------------------
-    # CSP presence by status code
-    # -----------------------------
-    hdr = df.get("csp_header_value", "").fillna("")
-    meta = df.get("meta_csp", "").fillna("")
-    rep  = df.get("csp_report_only_value", "").fillna("")
-    has_csp = (hdr != "") | (meta != "") | (rep != "")
-
-    print("\n=== CSP presence ===")
-    for code in [200, 403, 400, 404]:
-        mask = df["status_code"] == code
-        if mask.any():
-            pct = has_csp[mask].mean() * 100
-            print(f"CSP on HTTP {code}s: {pct:.2f}% (n={mask.sum()})")
-    overall_pct = has_csp.mean() * 100
-    print(f"CSP overall: {overall_pct:.2f}%")
-
-    # -----------------------------
-    # Nonce coverage
-    # -----------------------------
-    eff = hdr.where(hdr != "", meta)
-    eff = eff.where(eff != "", rep)
-    has_nonce = eff.str.contains(r"nonce-", case=False, regex=True, na=False)
-
-    print("\n=== Nonce coverage ===")
-    mask200 = df["status_code"] == 200
-    if mask200.any():
-        pct_nonce_200 = has_nonce[mask200].mean() * 100
-        print(f"Nonce present on HTTP 200s: {pct_nonce_200:.2f}% (n={mask200.sum()})")
-    print(f"Nonce present overall: {has_nonce.mean() * 100:.2f}%")
-
-    # -----------------------------
-    # Top error hosts
-    # -----------------------------
-    print("\n=== Top error hosts ===")
-    df["host"] = df["final_url"].fillna(df["url"]).astype(str).apply(
-        lambda u: urlparse(u).hostname or ""
-    )
-    if not err_df.empty:
-        print(
-            df[df["error"] != ""]
-            .groupby("host")["error"]
-            .count()
-            .sort_values(ascending=False)
-            .head(15)
-        )
-
-    # -----------------------------
-    # Example nonce candidates
-    # -----------------------------
-    print("\n=== Example nonce candidates (top 10) ===")
-    cand = df[has_nonce & df["status_code"].between(200, 399, inclusive="both")]
-    print(cand[["final_url", "csp_header_value"]].head(10))
-
 
 
 # ---------------------------

@@ -1,0 +1,13 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+http://shinetext.com/,200,653b6821167d4ec5a225f12876a048e3,1,True,653b6821167d4ec5a225f12876a048e3,
+https://sandersonfarms.com/,200,r89xUSJnIKy2e6LswGxKVVwgbw8=,13,True,r89xUSJnIKy2e6LswGxKVVwgbw8=,
+https://pki.goog/,200,,7,,Hme0fvCt8MRNVebluLMAaA,
+https://www.clickpharmacy.co.uk/,200,6onKj8lO80SAhxsqJ61fKA==,1,True,6onKj8lO80SAhxsqJ61fKA==,
+https://testingbot.com/,200,c3rsrcZgFoYKRxNloR22Tg==,6,True,c3rsrcZgFoYKRxNloR22Tg==,
+https://www.honeylove.com/,200,b2c8de8017ef6a20fd7eff464390fbd5,60,True,b2c8de8017ef6a20fd7eff464390fbd5,
+https://poonawallafincorp.com/,200,random,0,False,,
+https://www.goabase.net/,200,d0e4aadc234dd471560300cbfbade86bb3a1c737b2b63eb33334a5ffe0866626,9,True,d0e4aadc234dd471560300cbfbade86bb3a1c737b2b63eb33334a5ffe0866626,
+https://www.euthanasiecommissie.nl/,200,M2VkZTQ1ODAtYWI4ZS00ZjNkLThmOWMtOTc5YjYzYzc5Y2Iw,57,True,M2VkZTQ1ODAtYWI4ZS00ZjNkLThmOWMtOTc5YjYzYzc5Y2Iw,
+https://www.wearewithyou.org.uk/,200,NZvQdDbj193VpNOh0Ls3EsnM,6,True,NZvQdDbj193VpNOh0Ls3EsnM,
+https://www.igymarinas.com/,200,iSqD1xbOu1mWLxT3SqHOKQ==,41,True,iSqD1xbOu1mWLxT3SqHOKQ==,
+https://www.amateri.com/en/,200,iuEEXY5U4qTaaQ2PXKqY/Q==,30,True,iuEEXY5U4qTaaQ2PXKqY/Q==,

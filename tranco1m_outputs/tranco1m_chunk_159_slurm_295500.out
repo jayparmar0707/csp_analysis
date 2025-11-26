@@ -1,0 +1,105 @@
+Starting CSP filter pipeline for tranco1m_chunk_159.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_159.csv
+[resume] Found existing output - 0 URLs already done
+[resume] Remaining URLs to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://kaboodle.co.uk
+[DEBUG] [probe] URL=https://jita.bet
+[DEBUG] [probe] URL=https://superabc.com.br
+[DEBUG] [probe] URL=https://ahta.com.cn
+[DEBUG] [probe] URL=https://10buds.com
+[DEBUG] [probe] URL=https://888starz-app.com
+[DEBUG] [probe] URL=https://adultcomicsonly.com
+[DEBUG] [probe] URL=https://alejandrorioja.com
+[DEBUG] [probe] URL=https://anxz.com
+[DEBUG] [probe] URL=https://avidian.com
+[DEBUG] [probe] URL=https://be-plinko-be.com
+[DEBUG] [probe] URL=https://capitalallocators.com
+[DEBUG] [probe] URL=https://casino-sweetbonanza-fr.com
+[DEBUG] [probe] URL=https://copaco.com
+[DEBUG] [probe] URL=https://cssnectar.com
+[DEBUG] [probe] URL=https://gatecoin.com
+[DEBUG] [probe] URL=https://insightswest.com
+[DEBUG] [probe] URL=https://masie.com
+[DEBUG] [probe] URL=https://parsatv.com
+[DEBUG] [probe] URL=https://rdegges.com
+[DEBUG] [probe] URL=https://watersideshops.com
+[DEBUG] [probe] URL=https://woodkid.com
+[DEBUG] [probe] URL=https://bbclone.de
+[DEBUG] [probe] URL=https://unilocal.es
+[DEBUG] [probe] URL=https://ffri.jp
+[DEBUG] [probe] URL=https://plaync.co.kr
+[DEBUG] [probe] URL=https://convergeddevices.net
+[DEBUG] [probe] URL=https://savannahcathedral.org
+[DEBUG] [probe] URL=https://autonomy.paris
+[DEBUG] [probe] URL=https://ekonsument.pl
+[DEBUG] [probe] URL=https://arenda-jekskavatora-pogruzchika-197.ru
+[DEBUG] [probe] URL=https://kazangmu.ru
+[DEBUG] [probe] URL=https://mostbet5021.ru
+[DEBUG] [probe] URL=https://cruiseandtravel.co.uk
+[DEBUG] [probe] URL=https://lygonarmshotel.co.uk
+[DEBUG] [probe] URL=https://hotporn.us
+[DEBUG] [probe] URL=https://segrastre.com.br
+[DEBUG] [probe] URL=https://cps-net.org.cn
+[DEBUG] [probe] URL=https://aircondlounge.com
+[DEBUG] [probe] URL=https://allanimalsguide.com
+[DEBUG] [probe] URL=https://blankapparel.com
+[DEBUG] [probe] URL=https://bpsoft.com
+[DEBUG] [probe] URL=https://btc-pulse.com
+[DEBUG] [probe] URL=https://cloudfresh.com
+[DEBUG] [probe] URL=https://creativemathematics.com
+[DEBUG] [probe] URL=https://davecarrollmusic.com
+[DEBUG] [probe] URL=https://daylerees.com
+[DEBUG] [probe] URL=https://dee88thai.com
+[DEBUG] [probe] URL=https://denefits.com
+[DEBUG] [probe] URL=https://ecanopy.com
+[DEBUG] [probe] URL=https://friskybear.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://masie.com
+[DEBUG] [probe] URL=https://limespot.com
+[DEBUG] [probe] URL=https://myacma.com
+[DEBUG] [probe] URL=https://sicce.com
+[DEBUG] [probe] URL=https://skylightvoice.com
+[DEBUG] [probe] URL=https://the-isb.com
+[DEBUG] [probe] URL=https://thepmfajournal.com
+[DEBUG] [probe] URL=https://traverseearth.com
+[DEBUG] [probe] URL=https://validea.com
+[DEBUG] [probe] URL=https://williamsonmemorial.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://savannahcathedral.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://woodkid.com
+[DEBUG] [probe] URL=https://securityartwork.es
+[DEBUG] [probe] URL=https://flash-deal.fr
+[DEBUG] [probe] URL=https://doty.it
+[DEBUG] [probe] URL=https://tjmbc.co.kr
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://kazangmu.ru
+[DEBUG] [probe] URL=https://r7-casinoz.life
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://insightswest.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://anxz.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://mostbet5021.ru
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://cps-net.org.cn
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://blankapparel.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://gatecoin.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://hotporn.us
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://the-isb.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://convergeddevices.net
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://unilocal.es
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://casino-sweetbonanza-fr.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://be-plinko-be.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://friskybear.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://aircondlounge.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://kaboodle.co.uk
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://888starz-app.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://avidian.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://cssnectar.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ffri.jp
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://validea.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://segrastre.com.br
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ahta.com.cn
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://bbclone.de
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://jita.bet
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://superabc.com.br
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://dee88thai.com
+[DEBUG] [probe] URL=https://weshare.net
+[DEBUG] [probe] URL=https://cbl.nl
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://traverseearth.com

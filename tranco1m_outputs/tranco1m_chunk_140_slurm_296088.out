@@ -1,0 +1,98 @@
+Starting CSP filter pipeline for tranco1m_chunk_140.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_140.csv
+[filter] Removed existing output file: ./tranco1m_csps/tranco1m_chunk_140_urls_with_csp.csv
+[filter] Valid domains to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://amoxicillinzuj.com
+[DEBUG] [probe] URL=https://atlhomeupgrades.com
+[DEBUG] [probe] URL=https://canakkaleacenta.com
+[DEBUG] [probe] URL=https://creolequeen.com
+[DEBUG] [probe] URL=https://e9coupe.com
+[DEBUG] [probe] URL=https://elazigmahsul.com
+[DEBUG] [probe] URL=https://federicobabina.com
+[DEBUG] [probe] URL=https://lererhippeau.com
+[DEBUG] [probe] URL=https://lucasfonts.com
+[DEBUG] [probe] URL=https://mediakind.com
+[DEBUG] [probe] URL=https://muirglen.com
+[DEBUG] [probe] URL=https://palsawa.com
+[DEBUG] [probe] URL=https://pelicansport.com
+[DEBUG] [probe] URL=https://serioussam.com
+[DEBUG] [probe] URL=https://syspree.com
+[DEBUG] [probe] URL=https://thecharles.com
+[DEBUG] [probe] URL=https://thewarningband.com
+[DEBUG] [probe] URL=https://dieselretrofit.eu
+[DEBUG] [probe] URL=https://ichi.host
+[DEBUG] [probe] URL=https://ballymaloe.ie
+[DEBUG] [probe] URL=https://jlls.org
+[DEBUG] [probe] URL=https://lisboacard.org
+[DEBUG] [probe] URL=https://hydrochlorothiazide.party
+[DEBUG] [probe] URL=https://apexminerals.com.pk
+[DEBUG] [probe] URL=https://playroom.com.ru
+[DEBUG] [probe] URL=https://sgpc.gov.sg
+[DEBUG] [probe] URL=https://sandhyahariharan.co.uk
+[DEBUG] [probe] URL=https://jordan-5.us
+[DEBUG] [probe] URL=https://dewatergroep.be
+[DEBUG] [probe] URL=https://jokerhitam.cfd
+[DEBUG] [probe] URL=https://asianconnect88.com
+[DEBUG] [probe] URL=https://dbankonline.com
+[DEBUG] [probe] URL=https://dwellsy.com
+[DEBUG] [probe] URL=https://energycap.com
+[DEBUG] [probe] URL=https://grassrootsinpower.com
+[DEBUG] [probe] URL=https://hottesthaircuts.com
+[DEBUG] [probe] URL=https://longancraft.com
+[DEBUG] [probe] URL=https://mmc-carbide.com
+[DEBUG] [probe] URL=https://myhistro.com
+[DEBUG] [probe] URL=https://ocm.com
+[DEBUG] [probe] URL=https://picupmedia.com
+[DEBUG] [probe] URL=https://scoreandchange.com
+[DEBUG] [probe] URL=https://whalersvillage.com
+[DEBUG] [probe] URL=https://williamhillcasino.com
+[DEBUG] [probe] URL=https://vpix.net
+[DEBUG] [probe] URL=https://amplifier.org
+[DEBUG] [probe] URL=https://carmelitedaycaresa.org
+[DEBUG] [probe] URL=https://sweeteners.org
+[DEBUG] [probe] URL=https://tampaymca.org
+[DEBUG] [probe] URL=https://ywcachicago.org
+[DEBUG] [probe] URL=https://pdax.ph
+[DEBUG] [probe] URL=https://100gorodov.ru
+[DEBUG] [probe] URL=https://azbuka.ru
+[DEBUG] [probe] URL=https://beton-moscvich.ru
+[DEBUG] [probe] URL=https://couchpota.to
+[DEBUG] [probe] URL=https://fifteendesign.co.uk
+[DEBUG] [probe] URL=https://soundverse.ai
+[DEBUG] [probe] URL=https://bolero.be
+[DEBUG] [probe] URL=https://darkroom.co
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://syspree.com
+[DEBUG] [probe] URL=https://030702.com
+[DEBUG] [probe] URL=https://abatartan.com
+[DEBUG] [probe] URL=https://bootcamprankings.com
+[DEBUG] [probe] URL=https://cafe24shop.com
+[DEBUG] [probe] URL=https://comparex-group.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://dwellsy.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ichi.host
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://elazigmahsul.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://amoxicillinzuj.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://longancraft.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://amplifier.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://asianconnect88.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://creolequeen.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ballymaloe.ie
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://abatartan.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://tampaymca.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://lererhippeau.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://bolero.be
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://darkroom.co
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://pdax.ph
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://fifteendesign.co.uk
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ywcachicago.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://canakkaleacenta.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ocm.com
+[DEBUG] [probe] URL=https://cruisebase.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://dieselretrofit.eu
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://thecharles.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://couchpota.to
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://palsawa.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://lisboacard.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://mediakind.com

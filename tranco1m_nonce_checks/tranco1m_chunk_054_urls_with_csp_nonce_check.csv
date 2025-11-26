@@ -1,0 +1,9 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+http://puretrend.com/,200,e5269f7a8dbd45a3a20db6e2b80a15c5,1,True,e5269f7a8dbd45a3a20db6e2b80a15c5,
+https://www.gov.uk/government/organisations/national-infrastructure-and-service-transformation-authority,200,D9V2ZdRrGtKvuMkpF6Kmzg==,2,True,D9V2ZdRrGtKvuMkpF6Kmzg==,
+https://www.justkampers.com/,200,dTZyZ3Mweng2ZWh2ZTFhYWN5amFxN2JpZXdzemUxcTA=,30,True,dTZyZ3Mweng2ZWh2ZTFhYWN5amFxN2JpZXdzemUxcTA=,
+https://www.sandschina.com/,200,abc123xyz,0,False,,
+https://www.klimaatakkoord.nl/,200,ZjM3OTcwNDA4MGZiNGM5OTk3NWQ1ZWVjZWY2ZTk3MGQ=,2,True,ZjM3OTcwNDA4MGZiNGM5OTk3NWQ1ZWVjZWY2ZTk3MGQ=,
+https://www.dwh.co.uk/,200,3ded37a925ca4074a5fabe9ec3adfbc2,12,True,3ded37a925ca4074a5fabe9ec3adfbc2,
+https://scipost.org/,200,Ze37bBgEzoNxmUA4PF4aFg==,4,True,Ze37bBgEzoNxmUA4PF4aFg==,
+https://www.kokuyocamlin.com/camel/,200,e77d7de59aab3b8c71912e45790ad93d58770cc0,16,True,e77d7de59aab3b8c71912e45790ad93d58770cc0,

@@ -1,0 +1,71 @@
+Starting CSP filter pipeline for tranco1m_chunk_178.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_178.csv
+[filter] Removed existing output file: ./tranco1m_csps/tranco1m_chunk_178_urls_with_csp.csv
+[filter] Valid domains to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://spiral-site.com
+[DEBUG] [probe] URL=https://thescienceofpsychotherapy.com
+[DEBUG] [probe] URL=https://trippdiary.com
+[DEBUG] [probe] URL=https://urgentcarealaska.com
+[DEBUG] [probe] URL=https://verber.com
+[DEBUG] [probe] URL=https://vikrambedi.com
+[DEBUG] [probe] URL=https://websiteseotonic.com
+[DEBUG] [probe] URL=https://wytlabs.com
+[DEBUG] [probe] URL=https://afo.cz
+[DEBUG] [probe] URL=https://oakleys.com.de
+[DEBUG] [probe] URL=https://dam.de
+[DEBUG] [probe] URL=https://tuugo.de
+[DEBUG] [probe] URL=https://economics-sociology.eu
+[DEBUG] [probe] URL=https://encc.eu
+[DEBUG] [probe] URL=https://ncpublicschools.gov
+[DEBUG] [probe] URL=https://betamo.net
+[DEBUG] [probe] URL=https://siamhealth.net
+[DEBUG] [probe] URL=https://careerwise.nl
+[DEBUG] [probe] URL=https://improvencyclopedia.org
+[DEBUG] [probe] URL=https://lgbtcleveland.org
+[DEBUG] [probe] URL=https://1ststep.pk
+[DEBUG] [probe] URL=https://hilti.ru
+[DEBUG] [probe] URL=https://kursovyemetrologiya.ru
+[DEBUG] [probe] URL=https://piloris.ru
+[DEBUG] [probe] URL=https://rastish-ka.ru
+[DEBUG] [probe] URL=https://sellsee.ru
+[DEBUG] [probe] URL=https://skupka-ru.ru
+[DEBUG] [probe] URL=https://vivint.security
+[DEBUG] [probe] URL=https://escapelive.co.uk
+[DEBUG] [probe] URL=https://football-today.uk
+[DEBUG] [probe] URL=https://runningcalendar.com.au
+[DEBUG] [probe] URL=https://renew.auto
+[DEBUG] [probe] URL=https://llip.com.br
+[DEBUG] [probe] URL=https://paieterno.com.br
+[DEBUG] [probe] URL=https://aedu.cn
+[DEBUG] [probe] URL=https://nano.cn
+[DEBUG] [probe] URL=https://cloudwars.co
+[DEBUG] [probe] URL=https://alertmix.com
+[DEBUG] [probe] URL=https://benacerraf.com
+[DEBUG] [probe] URL=https://camp-california.com
+[DEBUG] [probe] URL=https://casillerodeldiablo.com
+[DEBUG] [probe] URL=https://centerbridge.com
+[DEBUG] [probe] URL=https://dailynewspot.com
+[DEBUG] [probe] URL=https://e-expressnigeria.com
+[DEBUG] [probe] URL=https://first-aid-product.com
+[DEBUG] [probe] URL=https://hazardouswasteexperts.com
+[DEBUG] [probe] URL=https://ishopforipsos.com
+[DEBUG] [probe] URL=https://kusch.com
+[DEBUG] [probe] URL=https://lacomputerssolutions.com
+[DEBUG] [probe] URL=https://lookingforbride.com
+[DEBUG] [probe] URL=https://massagechairstore.com
+[DEBUG] [probe] URL=https://otherworldfashion.com
+[DEBUG] [probe] URL=https://quakekare.com
+[DEBUG] [probe] URL=https://rise-studios.com
+[DEBUG] [probe] URL=https://sleephealthsolutionsohio.com
+[DEBUG] [probe] URL=https://theconfidasgroup.com
+[DEBUG] [probe] URL=https://theelectricbrewery.com
+[DEBUG] [probe] URL=https://tkg.com
+[DEBUG] [probe] URL=https://releasehiphop.de
+[DEBUG] [probe] URL=https://zeitakademie.de
+[DEBUG] [probe] URL=https://autocaravanastenerife.es
+[DEBUG] [probe] URL=https://digikey.es
+[DEBUG] [probe] URL=https://warrencountyky.gov
+[DEBUG] [probe] URL=https://kidssavelives.gr

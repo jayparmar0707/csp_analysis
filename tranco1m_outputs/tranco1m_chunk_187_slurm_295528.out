@@ -1,0 +1,91 @@
+Starting CSP filter pipeline for tranco1m_chunk_187.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_187.csv
+[resume] Found existing output - 0 URLs already done
+[resume] Remaining URLs to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://fortwayneclutch.com
+[DEBUG] [probe] URL=https://setsysteme.com
+[DEBUG] [probe] URL=https://newslichter.de
+[DEBUG] [probe] URL=https://schedules.ph
+[DEBUG] [probe] URL=https://corpblog.jp
+[DEBUG] [probe] URL=https://maaleht.ee
+[DEBUG] [probe] URL=https://canadianonlinepharmacyelite.com
+[DEBUG] [probe] URL=https://meine-erste-homepage.com
+[DEBUG] [probe] URL=https://aabne-samlinger.dk
+[DEBUG] [probe] URL=https://letstalkdealsusa.com
+[DEBUG] [probe] URL=https://pavementsurfacecoatings.com
+[DEBUG] [probe] URL=https://bad-sobernheim.de
+[DEBUG] [probe] URL=https://presserat.info
+[DEBUG] [probe] URL=https://anttone.com
+[DEBUG] [probe] URL=https://femtechit.com
+[DEBUG] [probe] URL=https://ampedbikes.com
+[DEBUG] [probe] URL=https://historyofcompass.com
+[DEBUG] [probe] URL=https://yourshinyclothes.com
+[DEBUG] [probe] URL=https://markkleeberg.de
+[DEBUG] [probe] URL=https://rushelectricbikes.co.uk
+[DEBUG] [probe] URL=https://artifact-jp.com
+[DEBUG] [probe] URL=https://taxi69.com
+[DEBUG] [probe] URL=https://king88.giving
+[DEBUG] [probe] URL=https://perdamsikerinci.org
+[DEBUG] [probe] URL=https://certimart.com
+[DEBUG] [probe] URL=https://nyalabetsite.com
+[DEBUG] [probe] URL=https://reinodanza.es
+[DEBUG] [probe] URL=https://bravesshirts.com
+[DEBUG] [probe] URL=https://anticipa.io
+[DEBUG] [probe] URL=https://dancefield.com.mx
+[DEBUG] [probe] URL=https://retrogarden.co.uk
+[DEBUG] [probe] URL=https://capitanmalaspina.com
+[DEBUG] [probe] URL=https://obqj2.com
+[DEBUG] [probe] URL=https://juta.cz
+[DEBUG] [probe] URL=https://baseball-softball.de
+[DEBUG] [probe] URL=https://philosophenlexikon.de
+[DEBUG] [probe] URL=https://igrackeshop.hr
+[DEBUG] [probe] URL=https://furano.jp
+[DEBUG] [probe] URL=https://zielbar.de
+[DEBUG] [probe] URL=https://dimou-mastoremata.gr
+[DEBUG] [probe] URL=https://grunwerg.co.uk
+[DEBUG] [probe] URL=https://mybikestand.co.uk
+[DEBUG] [probe] URL=https://cantothemes.com
+[DEBUG] [probe] URL=https://portalaurorabrasil.com
+[DEBUG] [probe] URL=https://bett-club.de
+[DEBUG] [probe] URL=https://mobile2go.com.my
+[DEBUG] [probe] URL=https://ebero-bikes.nl
+[DEBUG] [probe] URL=https://worldcia3ds.com
+[DEBUG] [probe] URL=https://stadt-delbrueck.de
+[DEBUG] [probe] URL=https://lararnasnyheter.se
+[DEBUG] [probe] URL=https://bangbrosonline.com
+[DEBUG] [probe] URL=https://cheshirewestmotorhomehire.com
+[DEBUG] [probe] URL=https://johnfoster.com
+[DEBUG] [probe] URL=https://meckatzer.de
+[DEBUG] [probe] URL=https://alleroed.dk
+[DEBUG] [probe] URL=https://kvira.ge
+[DEBUG] [probe] URL=https://perkinsfurniture.co.uk
+[DEBUG] [probe] URL=https://vui123xn.com
+[DEBUG] [probe] URL=https://antikefan.de
+[DEBUG] [probe] URL=https://sinatur.dk
+[DEBUG] [probe] URL=https://postarticles.org
+[DEBUG] [probe] URL=https://commercialchristmas.com.au
+[DEBUG] [probe] URL=https://authenticseacoaststore.com
+[DEBUG] [probe] URL=https://navaslab.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://juta.cz
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://authenticseacoaststore.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://yourshinyclothes.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://baseball-softball.de
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://dimou-mastoremata.gr
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://pavementsurfacecoatings.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://grunwerg.co.uk
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://portalaurorabrasil.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://commercialchristmas.com.au
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://canadianonlinepharmacyelite.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://newslichter.de
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://philosophenlexikon.de
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://worldcia3ds.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://presserat.info
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://johnfoster.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://navaslab.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://stadt-delbrueck.de
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://certimart.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://corpblog.jp
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://postarticles.org

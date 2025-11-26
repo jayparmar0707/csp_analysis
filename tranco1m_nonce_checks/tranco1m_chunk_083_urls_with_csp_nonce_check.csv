@@ -1,0 +1,7 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://forum.kicad.info/,200,2SjsgoTUS0nIzoRdV9VIANHzE,25,True,2SjsgoTUS0nIzoRdV9VIANHzE,
+https://waxholmsbolaget.se/,200,MzdhMWE3ZDItMjg3Ny00MmIxLWI2ZTEtNDJlMDBiYjVmZDAw,40,True,MzdhMWE3ZDItMjg3Ny00MmIxLWI2ZTEtNDJlMDBiYjVmZDAw,
+https://www.inforegister.ee/,200,wyTgOH9IC8CnGlihXttq1HLU,18,True,wyTgOH9IC8CnGlihXttq1HLU,
+https://jlai.lu/,200,9df054b7ff71ee5a9a67f57b722c9737,1,True,9df054b7ff71ee5a9a67f57b722c9737,
+https://www.landkreis-ludwigsburg.de/,200,,4,,jlPO2jvEEFg5apZYABU4MvxjlcY6x-u-PHjaGNDtlGNfoCPbV8vezA,
+https://www.axiscapital.com/,,,,,,"HTTPSConnectionPool(host='www.axiscapital.com', port=443): Read timed out. (read timeout=12)"

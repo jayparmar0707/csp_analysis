@@ -1,0 +1,7 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://hiutdenim.co.uk/,200,ac91436b648f02be1401eb94e32c93fb,18,True,ac91436b648f02be1401eb94e32c93fb,
+https://casinoclassic.casino/en/,200,dc8592e06c7d477ebbd21eceaa7b97c2,16,True,dc8592e06c7d477ebbd21eceaa7b97c2,
+https://www.99ranch.com:443/,200,,17,,SxeaP8t326Buaa4oxc7h+xhKS2d42MtdqjSHdQpEunO9+mb8XDXtILnWow4Arsid0PlSg71oC3tOQHCc9h/8CnBgdhiG3WWO3PkArwEtYHBgC3Inj23c5R6+SgJ/G6MehNGEoV+DZHew92P2Ea9i9CFpNG9FfYxuprAbQs9r188=,
+https://www.myheritage.fr/,200,b195df43bb4832e8c012bd00818ed79f,45,True,b195df43bb4832e8c012bd00818ed79f,
+https://www.newseasonsmarket.com:443/,200,,12,,rgwZVX/sCBFWOEMOOgZgUK6IXqWNs8FT8LWMGAUXY4o=,
+https://masto.es/,,,,,,"HTTPSConnectionPool(host='masto.es', port=443): Read timed out. (read timeout=12)"

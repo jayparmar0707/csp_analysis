@@ -1,0 +1,11 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.facebook.com/authenticmaya/,400,RkaqPqja,1,True,RkaqPqja,
+https://www.broadcom.com/products/software/payment-security,200,MjZlNDIwMTcwOA/N2M1ZGYxYjVkMzRiYTk=,5,True,MjZlNDIwMTcwOA/N2M1ZGYxYjVkMzRiYTk=,
+https://marketingplatform.google.com/about/analytics/,200,dw9VdCFYVPBiuoPntNN2UQ,10,True,dw9VdCFYVPBiuoPntNN2UQ,
+https://libertarianfellowship.org/,,,,,,"HTTPSConnectionPool(host='libertarianfellowship.org', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, ""[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'libertarianfellowship.org'. (_ssl.c:1016)"")))"
+https://sites.google.com/a/bostic.com/keithbostic/,200,JOcPyP3MvJocI3yA4a1J9A,14,True,JOcPyP3MvJocI3yA4a1J9A,
+https://thecanadian.social/,200,kopDdk+IwzY0EjnLLOQJlQ==,0,False,,
+https://aixsponza.com/,200,eaf59e24924e7909659b16833e2c5ea8,0,False,,
+https://furries.club/,200,wV6WuGz09nve4MvnIfihXg==,0,False,,
+https://iosdev.space/,200,8naWMpn5g5o8FccZ1XKCBA==,0,False,,
+https://www.sparda-bw.de/,200,d1943b640ed645d2aacacf7086e387c6,63,True,d1943b640ed645d2aacacf7086e387c6,

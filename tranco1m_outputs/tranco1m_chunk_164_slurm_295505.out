@@ -1,0 +1,95 @@
+Starting CSP filter pipeline for tranco1m_chunk_164.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_164.csv
+[resume] Found existing output - 0 URLs already done
+[resume] Remaining URLs to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://phoenixgraphix.com
+[DEBUG] [probe] URL=https://raja-fashions.com
+[DEBUG] [probe] URL=https://sageport.com
+[DEBUG] [probe] URL=https://silvercross.com
+[DEBUG] [probe] URL=https://tamaragruner.com
+[DEBUG] [probe] URL=https://te-kyu.com
+[DEBUG] [probe] URL=https://the570.com
+[DEBUG] [probe] URL=https://theyardmilkshakebar.com
+[DEBUG] [probe] URL=https://tohoku-bank.co.jp
+[DEBUG] [probe] URL=https://haircuttery.net
+[DEBUG] [probe] URL=https://radiantcontrolpanel.net
+[DEBUG] [probe] URL=https://kartoteka.news
+[DEBUG] [probe] URL=https://bet88.nexus
+[DEBUG] [probe] URL=https://koudum.nl
+[DEBUG] [probe] URL=https://p60.nl
+[DEBUG] [probe] URL=https://chaminade-stl.org
+[DEBUG] [probe] URL=https://thefoodgroupmn.org
+[DEBUG] [probe] URL=https://rasa.pro
+[DEBUG] [probe] URL=https://1774.ru
+[DEBUG] [probe] URL=https://housing.gov.sa
+[DEBUG] [probe] URL=https://strong.tv
+[DEBUG] [probe] URL=https://dergkino.gov.ua
+[DEBUG] [probe] URL=https://victimscommissioner.org.uk
+[DEBUG] [probe] URL=https://bellagiojewellers.co.za
+[DEBUG] [probe] URL=https://bs3best.at
+[DEBUG] [probe] URL=https://iatp.az
+[DEBUG] [probe] URL=https://hzs.be
+[DEBUG] [probe] URL=https://henty.cc
+[DEBUG] [probe] URL=https://995thewolf.com
+[DEBUG] [probe] URL=https://andreaneal.com
+[DEBUG] [probe] URL=https://artemisquartz.com
+[DEBUG] [probe] URL=https://bmbw.com
+[DEBUG] [probe] URL=https://creationstationus.com
+[DEBUG] [probe] URL=https://fitorbit.com
+[DEBUG] [probe] URL=https://foureyedpride.com
+[DEBUG] [probe] URL=https://greshamhouse.com
+[DEBUG] [probe] URL=https://homeinfomax.com
+[DEBUG] [probe] URL=https://iepinsulation.com
+[DEBUG] [probe] URL=https://international-wife.com
+[DEBUG] [probe] URL=https://jbfilms.com
+[DEBUG] [probe] URL=https://meet48.com
+[DEBUG] [probe] URL=https://municipalbonds.com
+[DEBUG] [probe] URL=https://premiumvcedump.com
+[DEBUG] [probe] URL=https://printedsolid.com
+[DEBUG] [probe] URL=https://sailing-whitsundays.com
+[DEBUG] [probe] URL=https://seatsack.com
+[DEBUG] [probe] URL=https://techcrams.com
+[DEBUG] [probe] URL=https://tokajtoday.com
+[DEBUG] [probe] URL=https://uavforecast.com
+[DEBUG] [probe] URL=https://voucherconnect.com
+[DEBUG] [probe] URL=https://thecamp.fr
+[DEBUG] [probe] URL=https://cherokeecountysc.gov
+[DEBUG] [probe] URL=https://linkcenter.hu
+[DEBUG] [probe] URL=https://tvbrackets.irish
+[DEBUG] [probe] URL=https://wota.co.jp
+[DEBUG] [probe] URL=https://removeme.live
+[DEBUG] [probe] URL=https://audioresearch.net
+[DEBUG] [probe] URL=https://c-span3.net
+[DEBUG] [probe] URL=https://celticradio.net
+[DEBUG] [probe] URL=https://power.net
+[DEBUG] [probe] URL=https://123tijdschrift.nl
+[DEBUG] [probe] URL=https://parc-phoenix.org
+[DEBUG] [probe] URL=https://putnam.org
+[DEBUG] [probe] URL=https://uw.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://victimscommissioner.org.uk
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://p60.nl
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://radiantcontrolpanel.net
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://995thewolf.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://removeme.live
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://creationstationus.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://bs3best.at
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://thecamp.fr
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://fitorbit.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://raja-fashions.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://international-wife.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://kartoteka.news
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://phoenixgraphix.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://foureyedpride.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://techcrams.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://bmbw.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://iatp.az
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://sageport.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://te-kyu.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://uavforecast.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://c-span3.net
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://homeinfomax.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://bet88.nexus
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://the570.com

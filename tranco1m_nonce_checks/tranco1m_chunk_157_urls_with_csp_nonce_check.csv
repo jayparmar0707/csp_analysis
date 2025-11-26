@@ -1,0 +1,9 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.facebook.com/ShutterIsland,400,Xp0oUbKs,1,True,Xp0oUbKs,
+https://civilloquy.com/,200,c7964d03f830b370c53241ee4f7eb130,1,True,c7964d03f830b370c53241ee4f7eb130,
+https://www.instagram.com/,200,4pHkL3KX,40,True,4pHkL3KX,
+https://jawns.club/,200,r0gA+kobRI9g7G7MSLqShg==,0,False,,
+https://bezerocarbon.com/,200,ZmM3MzVkNzgtNzYxYy00ZWI3LWE2MWQtZWU1NTBkNGRiOTg2,31,True,ZmM3MzVkNzgtNzYxYy00ZWI3LWE2MWQtZWU1NTBkNGRiOTg2,
+https://www.rotterdampas.nl/,200,7Ba4Ux3mNN/I0cgww+re8Q==,19,True,7Ba4Ux3mNN/I0cgww+re8Q==,
+https://spbftu.ru/,200,1BL5t2+/+1wXKtGUqlCPLQ==,0,False,,
+https://fitnessconnection.com/,200,NDk4MzgzODYyLDIwOTAxMTI0NDQ=,24,True,NDk4MzgzODYyLDIwOTAxMTI0NDQ=,

@@ -1,0 +1,7 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://thegreatergood.global/,200,3b940a4b-7918-47ac-b93b-ee09500e9213,10,True,3b940a4b-7918-47ac-b93b-ee09500e9213,
+https://www.bing.com:443/?cc=gb&toHttps=1&redig=34AD8558901D4D1786B97C4D355C3172,200,ocC1ykNNbFEY5rWVbQwhDgfjTRn6uOCQDTbmmGwuOBM=,48,True,ocC1ykNNbFEY5rWVbQwhDgfjTRn6uOCQDTbmmGwuOBM=,
+https://batutcenter.ge/,200,157314c6-6142-41e6-bddf-6cd9de734f5d,10,True,157314c6-6142-41e6-bddf-6cd9de734f5d,
+https://www.bekk.no:443/,200,265ad7cc01b1d52a0359c6efcbb443eb,8,True,265ad7cc01b1d52a0359c6efcbb443eb,
+https://www.espritscholen.nl/home,200,montix,0,False,,
+https://www.wingscu.com/,200,iiGWQgOofOWa2bxW7eLJEGx3lZXldliLfsakBcX1SS8=,5,True,iiGWQgOofOWa2bxW7eLJEGx3lZXldliLfsakBcX1SS8=,

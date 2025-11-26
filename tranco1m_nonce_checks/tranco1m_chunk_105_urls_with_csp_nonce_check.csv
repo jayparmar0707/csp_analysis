@@ -1,0 +1,10 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://app.ne16.com:443/Analytics/Home,200,09b5b1e9-4690-461e-9e02-225de571a070,0,False,,
+https://lemmy.radio/,200,bffbf29ca706b7ca1f10aa548b19604a,1,True,bffbf29ca706b7ca1f10aa548b19604a,
+https://tanita.com/,200,3e031bb64f1da4d1d1668dac275767d8,17,True,3e031bb64f1da4d1d1668dac275767d8,
+https://pro-sitemaps.com/,200,wqskh7cl-vECge6YP7RJr6RDczI,8,True,wqskh7cl-vECge6YP7RJr6RDczI,
+https://openbiblio.social/,200,G+nxvgMe54OMrAvp0AVwTw==,0,False,,
+https://retrolemmy.com/,200,382d80ad6584564d874177bfe8bb78e9,1,True,382d80ad6584564d874177bfe8bb78e9,
+https://www.winsim.de/,200,65d20fedf470eea2023855e063e291ef,8,True,940944d72336e5d8bcf09187d0618249,
+https://futurology.today/,200,4acbf1f65f40d6cb11951b8e329bd545,1,True,4acbf1f65f40d6cb11951b8e329bd545,
+https://piefed.zip/,,,,,,"HTTPSConnectionPool(host='piefed.zip', port=443): Read timed out. (read timeout=12)"

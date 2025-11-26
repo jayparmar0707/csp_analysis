@@ -1,0 +1,12 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://dnswhois.info/dnsip/,200,adqbiBjrLCQpEFRgSJbZRimdzrkKReak,4,True,adqbiBjrLCQpEFRgSJbZRimdzrkKReak,
+https://labyrinth.zone/,200,qjJNh6hQyLr8fSW,1,True,qjJNh6hQyLr8fSW,
+https://www.paradoxinteractive.com:443/games/magicka-2/about,200,,41,,VKioe03B3HW2LMChTodY3w==,
+https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ftaruna.alquran%2F&is_from_rle,200,LsBS0l5G,40,True,LsBS0l5G,
+https://snabelen.no/,200,Se/2aVdALHWHZ8MHi7gVfQ==,0,False,,
+https://windmillair.com/,200,da6b661568c1c297a0709ebf3028c0cf,20,True,da6b661568c1c297a0709ebf3028c0cf,
+https://unilabs.com/,200,gtagNoNcE2024,4,True,gtagNoNcE2024,
+https://www.decjuba.com.au/,200,676ec347df0ae3e5ffd12ec3aae2348b,8,True,676ec347df0ae3e5ffd12ec3aae2348b,
+https://www.pocketoption.app/,200,pocketoption1,3,True,pocketoption1,
+https://www.saveourcemeteries.org/,200,,19,,08c4b6bdf63a480d5c82b5cb6057ffef395f34086bf535634211d667e814712a,
+https://www.spcamc.org/,200,,25,,9194f595bfbcf3445cfff0cccfe92e3c7b267ec02e57672e480b79b5532ece49,

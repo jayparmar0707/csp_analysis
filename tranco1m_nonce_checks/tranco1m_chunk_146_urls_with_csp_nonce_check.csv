@@ -1,0 +1,8 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.optimizely.com/idio/,200,,14,,kGY8yVAZCO/Q8LhVJqEY0h9crdl4WERpIoJYHksYA+Y=,
+https://eso.ky/,200,xNAyjYJT7yL7tVpV,4,True,xNAyjYJT7yL7tVpV,
+https://grand-hilai.com/,,,,,,"HTTPSConnectionPool(host='grand-hilai.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1016)')))"
+https://mstdn.fr/,200,Ell8tse769Xv37QdshEIkg==,0,False,,
+https://www.americanexpress.com/,200,7e1b49345d798f709c88f6a8453d56cf,3,True,ca0a8314-c60d-4d8a-b43c-e715a49536bb,
+https://www.santander.com.uy/,200,TxckYdWD00Yd,1,True,TxckYdWD00Yd,
+https://kyu.de/,200,b8f540ac1b4bc32cb3603df43ef3f04d,1,True,b8f540ac1b4bc32cb3603df43ef3f04d,

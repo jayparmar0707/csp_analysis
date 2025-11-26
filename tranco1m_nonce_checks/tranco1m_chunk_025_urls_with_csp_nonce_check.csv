@@ -1,0 +1,4 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.strawberry.no/,200,Ly5K5nNNgxWKDuKOwGbYnQ==,4,True,Ly5K5nNNgxWKDuKOwGbYnQ==,
+https://chatdate.app/,200,/nHFf4dn/c2JT7gT5CQB4SWl1mI=,4,True,/nHFf4dn/c2JT7gT5CQB4SWl1mI=,
+https://www.kulturstiftung-des-bundes.de/de,200,Gzre1NUa0mYn51DTGzVL9WAIjDY5OePz8dglQR878LEQ9zgT9jVC2g,2,True,Gzre1NUa0mYn51DTGzVL9WAIjDY5OePz8dglQR878LEQ9zgT9jVC2g,

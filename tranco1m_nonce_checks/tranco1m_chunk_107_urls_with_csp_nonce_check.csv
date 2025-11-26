@@ -1,0 +1,7 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://www.facebook.com/sandler,400,7PBTiE9l,1,True,7PBTiE9l,
+https://www.facebook.com/geekys.co.uk/?locale=en_GB,400,M2esvxfy,1,True,M2esvxfy,
+https://login.microsoftonline.com:443/05d74354-e405-41ec-b538-a2fa7faacd6a/oauth2/authorize?client_id=00000003-0000-0ff1-ce00-000000000000&response_mode=form_post&response_type=code%20id_token&resource=00000003-0000-0ff1-ce00-000000000000&scope=openid&nonce=AE3A3302F7D5E6DEBADAE28DE7F409109195342C3EDF56A3-BD9152C8870227C955EF8C11DF5B341DF1C09EEB1C1476206A55C885526BF1ED&redirect_uri=https%3A%2F%2Fdorbitsrl.sharepoint.com%2F_forms%2Fdefault.aspx&state=OD0w&claims=%7B%22id_token%22%3A%7B%22xms_cc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083-87e0-41b5-bb78-0bc43c8a8e8a&client-request-id=3efcdca1-a05a-e000-96c1-8861f3ae2224,200,,5,,cqebieSCPvKellQxQDegEQ,
+https://www.directtoolsoutlet.com/,200,04d08603d79187fbe93239c1ac230fc2,33,True,04d08603d79187fbe93239c1ac230fc2,
+https://www.truliantfcu.org/,200,944cb159bd1f4d1e87c832cc2555636c,21,True,944cb159bd1f4d1e87c832cc2555636c,
+https://eviltoast.org/,200,e127080294c148529a61002da9f0e039,2,True,e127080294c148529a61002da9f0e039,

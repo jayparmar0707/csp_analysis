@@ -1,0 +1,6 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://bitbang.social/,200,zfGyvOc3vGeg1n2Edk60sQ==,0,False,,
+https://fieldeffect.com/,200,1l8tyR7Bp+S/ME1Wc6h71w==,25,True,1l8tyR7Bp+S/ME1Wc6h71w==,
+https://www.vivesceramica.com/,200,YVNaUDdILVIxTTVxWEc3Q2htUUsxQUFBQVE4,5,True,YVNaUDdILVIxTTVxWEc3Q2htUUsxQUFBQVE4,
+https://health2sync.com/,200,45550mSoKBg3XQZVn6Jz5gG48CgJKK,9,False,45550mSoKBg3XQZVn6Jz5gG48CgJKK_q4GDdKpbz6MN1Pw3HIG-vZ-f8ojlbbIWW,
+https://www.janglo.net/,200,SpxNzdhHD66eTpkQ,4,True,SpxNzdhHD66eTpkQ,

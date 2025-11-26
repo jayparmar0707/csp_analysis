@@ -1,0 +1,13 @@
+url,status,header_nonce,n_script_nonce_tags,matched_header_nonce_in_html,example_html_nonce,error
+https://bugzilla.mozilla.org/,200,tGllqIprdg8aKX8nlzixk83syzRCHQZOVApWFUelILI3g8Sm,12,True,tGllqIprdg8aKX8nlzixk83syzRCHQZOVApWFUelILI3g8Sm,
+https://babka.social/,200,+A0HF/PXWiZbucJ0RGxoMA==,0,False,,
+https://www.intercom.com/admins/sign_in,404,YzA2MjEzMzMtODQ0ZS00NDkwLTkzODUtMDVlOWZjMTlhM2Ew,60,True,YzA2MjEzMzMtODQ0ZS00NDkwLTkzODUtMDVlOWZjMTlhM2Ew,
+https://www.universia.net/pt/home,200,6c01922b112154125ed54b803cbb02d7,5,True,6c01922b112154125ed54b803cbb02d7,
+https://praktika.de/,200,37492b313ac18c080d1b257b62ba107b,0,False,,
+https://www.holidaysplease.co.uk/,200,,9,,iLF4pg,
+https://moi.gov.iq/verify/index.php?url=/,200,,0,,,
+https://banqueentreprise.bnpparibas/,200,ZTAxMjFiOGYtNDBlMy00OWU4LTk1YjktZjRhMzZjNDhiMWM5,25,True,ZTAxMjFiOGYtNDBlMy00OWU4LTk1YjktZjRhMzZjNDhiMWM5,
+https://www.paquesglobal.com:443/,200,836aad633280612a57f8b0aa8dbaba31,29,True,836aad633280612a57f8b0aa8dbaba31,
+https://npowerbusinesssolutions.com/,200,uFWac0toCfi0F66ZCJqtmw==,20,True,uFWac0toCfi0F66ZCJqtmw==,
+https://www.forex.fi/,200,ab7dd96f-c105-4f2a-a4c6-a7463a36f7c5,9,True,ab7dd96f-c105-4f2a-a4c6-a7463a36f7c5,
+https://mgcub.ac.in/,,,,,,"HTTPSConnectionPool(host='mgcub.ac.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x154c46a87e90>: Failed to resolve 'mgcub.ac.in' ([Errno -2] Name or service not known)""))"

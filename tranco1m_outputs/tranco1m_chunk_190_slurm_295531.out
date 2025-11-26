@@ -1,0 +1,109 @@
+Starting CSP filter pipeline for tranco1m_chunk_190.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_190.csv
+[resume] Found existing output - 0 URLs already done
+[resume] Remaining URLs to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://bahamaskennelclub.org
+[DEBUG] [probe] URL=https://viagrabuy365.com
+[DEBUG] [probe] URL=https://ridwansaputra.com
+[DEBUG] [probe] URL=https://sobakeable.com
+[DEBUG] [probe] URL=https://allpaanels.com.in
+[DEBUG] [probe] URL=https://xinyu-enameledwire.com
+[DEBUG] [probe] URL=https://woby.tw
+[DEBUG] [probe] URL=https://ww4zli2ms3.me
+[DEBUG] [probe] URL=https://hgw6.motorcycles
+[DEBUG] [probe] URL=https://aptd5.help
+[DEBUG] [probe] URL=https://kpzj5.hair
+[DEBUG] [probe] URL=https://jrrm9.help
+[DEBUG] [probe] URL=https://ymav8.pics
+[DEBUG] [probe] URL=https://jjys5.autos
+[DEBUG] [probe] URL=https://sjw3.homes
+[DEBUG] [probe] URL=https://sbdh7.autos
+[DEBUG] [probe] URL=https://jplsj3.wiki
+[DEBUG] [probe] URL=https://avzs9.makeup
+[DEBUG] [probe] URL=https://avssq4.wiki
+[DEBUG] [probe] URL=https://kply2.beauty
+[DEBUG] [probe] URL=https://hwzj6.motorcycles
+[DEBUG] [probe] URL=https://kpmfw9.homes
+[DEBUG] [probe] URL=https://jjrr9.fit
+[DEBUG] [probe] URL=https://17kppt4.lat
+[DEBUG] [probe] URL=https://hydh5.monster
+[DEBUG] [probe] URL=https://countyadvisoryboard.com
+[DEBUG] [probe] URL=https://blackbullchallenge.com
+[DEBUG] [probe] URL=https://immobilieregti.com
+[DEBUG] [probe] URL=https://luck82.cc
+[DEBUG] [probe] URL=https://aipack.com.au
+[DEBUG] [probe] URL=https://cvjlonz.cc
+[DEBUG] [probe] URL=https://theseafoodmenu.com
+[DEBUG] [probe] URL=https://bydh3.beauty
+[DEBUG] [probe] URL=https://cizrjpbi.com
+[DEBUG] [probe] URL=https://wildseed.co.uk
+[DEBUG] [probe] URL=https://csdh3.yachts
+[DEBUG] [probe] URL=https://pdsxfhsm.cn
+[DEBUG] [probe] URL=https://propastop.org
+[DEBUG] [probe] URL=https://valeriejayautama.com
+[DEBUG] [probe] URL=https://hlswish.com
+[DEBUG] [probe] URL=https://tyvcewdg.cc
+[DEBUG] [probe] URL=https://yoloinsights.com
+[DEBUG] [probe] URL=https://sgplayfun.com
+[DEBUG] [probe] URL=https://axioscloud.it
+[DEBUG] [probe] URL=https://siekat.ru
+[DEBUG] [probe] URL=https://swbtlyx.xyz
+[DEBUG] [probe] URL=https://vuzpxsn.cc
+[DEBUG] [probe] URL=https://krabiedu.net
+[DEBUG] [probe] URL=https://nguyenlongcoffee.com
+[DEBUG] [probe] URL=https://bfvexlw.cc
+[DEBUG] [probe] URL=https://wvvbsqd.com
+[DEBUG] [probe] URL=https://vvoddzyb.com
+[DEBUG] [probe] URL=https://maplesfood.com
+[DEBUG] [probe] URL=https://holyfame.ru
+[DEBUG] [probe] URL=https://softfootprints.com
+[DEBUG] [probe] URL=https://pxsol.com
+[DEBUG] [probe] URL=https://dvg-hundesport.de
+[DEBUG] [probe] URL=https://ico-bank.io
+[DEBUG] [probe] URL=https://cityofasylum.org
+[DEBUG] [probe] URL=https://flarotremzobrumex.com
+[DEBUG] [probe] URL=https://manningcommunitynews.com
+[DEBUG] [probe] URL=https://nonmnu.com
+[DEBUG] [probe] URL=https://transtour.ru
+[DEBUG] [probe] URL=https://nell.life
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://hwzj6.motorcycles
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://nguyenlongcoffee.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://xinyu-enameledwire.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://pdsxfhsm.cn
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://nonmnu.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://bydh3.beauty
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://luck82.cc
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://hlswish.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://blackbullchallenge.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://immobilieregti.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://sgplayfun.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://flarotremzobrumex.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://csdh3.yachts
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://hydh5.monster
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://avssq4.wiki
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://dvg-hundesport.de
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://softfootprints.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://kply2.beauty
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ico-bank.io
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://jplsj3.wiki
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://aptd5.help
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://cityofasylum.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://pxsol.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://propastop.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://vvoddzyb.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://axioscloud.it
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://vuzpxsn.cc
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://holyfame.ru
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://transtour.ru
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://17kppt4.lat
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://sjw3.homes
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://krabiedu.net
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://hgw6.motorcycles
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://jrrm9.help
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://woby.tw
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://valeriejayautama.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://kpmfw9.homes
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://maplesfood.com

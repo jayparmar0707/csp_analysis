@@ -1,0 +1,410 @@
+Starting CSP filter pipeline for tranco1m_chunk_049.csv
+[main] Starting crawl + stats
+[DEBUG] [filter] Loading URLs...
+[DEBUG] [filter] Loaded 5000 URLs from tranco1m_chunk_049.csv
+[filter] Removed existing output file: ./tranco1m_csps/tranco1m_chunk_049_urls_with_csp.csv
+[filter] Valid domains to crawl: 5000
+[DEBUG] [filter] Starting thread pool...
+[DEBUG] [probe] URL=https://guardiacostiera.gov.it
+[DEBUG] [probe] URL=https://moi.gov.ae
+[DEBUG] [probe] URL=https://bajaao.com
+[DEBUG] [probe] URL=https://nuvol.com
+[DEBUG] [probe] URL=https://oceancare.org
+[DEBUG] [probe] URL=https://masons.it
+[DEBUG] [probe] URL=https://polisia.kz
+[DEBUG] [probe] URL=https://spielbanken-bayern.de
+[DEBUG] [probe] URL=https://idealwine.com
+[DEBUG] [probe] URL=https://leftbraincraftbrain.com
+[DEBUG] [probe] URL=https://nclt.gov.in
+[DEBUG] [probe] URL=https://thepfsa.co.uk
+[DEBUG] [probe] URL=https://sirenuse.it
+[DEBUG] [probe] URL=https://dosepharmacy.com
+[DEBUG] [probe] URL=https://drivingtesttips.biz
+[DEBUG] [probe] URL=https://sacrt.com
+[DEBUG] [probe] URL=https://soliha.fr
+[DEBUG] [probe] URL=https://bee.pl
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://guardiacostiera.gov.it
+[DEBUG] [probe] URL=https://rafflesmedicalgroup.com
+[DEBUG] [probe] URL=https://editionslesliensquiliberent.fr
+[DEBUG] [probe] URL=https://universalmusic.it
+[DEBUG] [probe] URL=https://visitnorfolk.co.uk
+[DEBUG] [probe] URL=https://playstar.com
+[DEBUG] [probe] URL=https://fifa.gg
+[DEBUG] [probe] URL=https://kkl-luzern.ch
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://thepfsa.co.uk
+[DEBUG] [probe] URL=https://brightondome.org
+[DEBUG] [probe] URL=https://stickley.com
+[DEBUG] [probe] URL=https://girisimle.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://sirenuse.it
+[DEBUG] [probe] URL=https://observatorcultural.ro
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://drivingtesttips.biz
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://spielbanken-bayern.de
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://idealwine.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://leftbraincraftbrain.com
+[DEBUG] [probe] URL=https://raymondibrahim.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://sacrt.com
+[DEBUG] [probe] URL=https://tayroc.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://nuvol.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://nclt.gov.in
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://bee.pl
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://soliha.fr
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://masons.it
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://universalmusic.it
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://playstar.com
+[DEBUG] [probe] URL=https://paguemenos.com.br
+[DEBUG] [probe] URL=https://goodbeerhunting.com
+[DEBUG] [probe] URL=https://realinvestmentadvice.com
+[DEBUG] [probe] URL=https://patris.gr
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://kkl-luzern.ch
+[DEBUG] [probe] URL=https://f44.eu
+[DEBUG] [probe] URL=https://pocock.com
+[DEBUG] [probe] URL=https://sunmoonlake.gov.tw
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://fifa.gg
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://girisimle.com
+[DEBUG] [probe] URL=https://imperiumromanum.pl
+[DEBUG] [probe] URL=https://young.scot
+[DEBUG] [probe] URL=https://be2concept.be
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://observatorcultural.ro
+[DEBUG] [probe] URL=https://nwhealth.edu
+[DEBUG] [probe] URL=https://whiteribbon.org.au
+[DEBUG] [probe] URL=https://join-nurse.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://brightondome.org
+[DEBUG] [probe] URL=https://realmarykingsclose.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://stickley.com
+[DEBUG] [probe] URL=https://schellgames.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://raymondibrahim.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://patris.gr
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://paguemenos.com.br
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://tayroc.com
+[DEBUG] [probe] URL=https://shootingsportsman.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://imperiumromanum.pl
+[DEBUG] [probe] URL=https://apgroup.com
+[DEBUG] [probe] URL=https://humphreyfellowship.org
+[DEBUG] [probe] URL=https://ballparksofbaseball.com
+[DEBUG] [probe] URL=https://johngreenbooks.com
+[DEBUG] [probe] URL=https://mmogames.com
+[DEBUG] [probe] URL=https://insightsforprofessionals.com
+[DEBUG] [probe] URL=https://diabrowser.com
+[DEBUG] [probe] URL=https://etimo.it
+[DEBUG] [probe] URL=https://sonjalyubomirsky.com
+[DEBUG] [probe] URL=https://writersperhour.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://realinvestmentadvice.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://join-nurse.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://nwhealth.edu
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://whiteribbon.org.au
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://goodbeerhunting.com
+[DEBUG] [probe] URL=https://endviolenceagainstwomen.org.uk
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://sunmoonlake.gov.tw
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://young.scot
+[DEBUG] [probe] URL=https://museabrugge.be
+[DEBUG] [probe] URL=https://sdmnapoli.it
+[DEBUG] [probe] URL=https://pisa1940.com
+[DEBUG] [probe] URL=https://compcams.com
+[DEBUG] [probe] URL=https://beyondhollywood.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ballparksofbaseball.com
+[DEBUG] [probe] URL=https://burlingtoncoatfactory.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://endviolenceagainstwomen.org.uk
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://humphreyfellowship.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://apgroup.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://shootingsportsman.com
+[DEBUG] [probe] URL=https://collierscanada.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://schellgames.com
+[DEBUG] [probe] URL=https://cariscompany.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://diabrowser.com
+[DEBUG] [probe] URL=https://nbntv.co.kr
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://beyondhollywood.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://compcams.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://pisa1940.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://writersperhour.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://johngreenbooks.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://insightsforprofessionals.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://burlingtoncoatfactory.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://mmogames.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://nbntv.co.kr
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://sonjalyubomirsky.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://dosepharmacy.com
+[DEBUG] [probe] URL=https://asja.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://collierscanada.com
+[DEBUG] [probe] URL=https://namebay.com
+[DEBUG] [probe] URL=https://top-najlepsze-kasyna.com
+[DEBUG] [probe] URL=https://shabait.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://bajaao.com
+[DEBUG] [probe] URL=https://bucs.org.uk
+[DEBUG] [probe] URL=https://jumboplay.com
+[DEBUG] [probe] URL=https://lemon-casino-bet.com
+[DEBUG] [probe] URL=https://pornstarvision.com
+[DEBUG] [probe] URL=https://twitterinc.com
+[DEBUG] [probe] URL=https://cancer.be
+[DEBUG] [probe] URL=https://tendermint.com
+[DEBUG] [probe] URL=https://designcuts.com
+[DEBUG] [probe] URL=https://focusing.org
+[DEBUG] [probe] URL=https://jognn.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://cariscompany.com
+[DEBUG] [probe] URL=https://artangel.org.uk
+[DEBUG] [probe] URL=https://corneey.com
+[DEBUG] [probe] URL=https://wallester.com
+[DEBUG] [probe] URL=https://we-energies.com
+[DEBUG] [probe] URL=https://bookofconcord.org
+[DEBUG] [probe] URL=https://jelly-bookmarks.win
+[DEBUG] [probe] URL=https://bluegreenvacations.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://top-najlepsze-kasyna.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://cancer.be
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://namebay.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://jumboplay.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://lemon-casino-bet.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://bucs.org.uk
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://shabait.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://designcuts.com
+[DEBUG] [probe] URL=https://sweetwaterbrew.com
+[DEBUG] [probe] URL=https://hazet.de
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://tendermint.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://pornstarvision.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://focusing.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://jognn.org
+[DEBUG] [probe] URL=https://melilla.es
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://wallester.com
+[DEBUG] [probe] URL=https://air802.cl
+[DEBUG] [probe] URL=https://ecm-corvice.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://corneey.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://bluegreenvacations.com
+[DEBUG] [probe] URL=https://hannobunz.de
+[DEBUG] [probe] URL=https://aveneusa.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://artangel.org.uk
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://we-energies.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://asja.org
+[DEBUG] [probe] URL=https://cybintsolutions.com
+[DEBUG] [probe] URL=https://woodworkingtalk.com
+[DEBUG] [probe] URL=https://mail-order-bride.me
+[DEBUG] [probe] URL=https://shorelinemedia.net
+[DEBUG] [probe] URL=https://churchofstleothegreat.org
+[DEBUG] [probe] URL=https://poker.com
+[DEBUG] [probe] URL=https://pslgroupllc.com
+[DEBUG] [probe] URL=https://cmom.org
+[DEBUG] [probe] URL=https://modular.org
+[DEBUG] [probe] URL=https://anteupmagazine.com
+[DEBUG] [probe] URL=https://dailythanthi.com
+[DEBUG] [probe] URL=https://sandos.com
+[DEBUG] [probe] URL=https://gorodnews.ru
+[DEBUG] [probe] URL=https://idomin.com
+[DEBUG] [probe] URL=https://afterdowningstreet.org
+[DEBUG] [probe] URL=https://fhir.org
+[DEBUG] [probe] URL=https://rbht.nhs.uk
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://sweetwaterbrew.com
+[DEBUG] [probe] URL=https://acesup.com
+[DEBUG] [probe] URL=https://dailyhaha.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://jelly-bookmarks.win
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://hannobunz.de
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ecm-corvice.com
+[DEBUG] [probe] URL=https://localemagazine.com
+[DEBUG] [probe] URL=https://lesta.ru
+[DEBUG] [probe] URL=https://theultralinx.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://bookofconcord.org
+[DEBUG] [probe] URL=https://anthonygillant.com
+[DEBUG] [probe] URL=https://payspacemagazine.com
+[DEBUG] [probe] URL=https://segurauto.eu
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://woodworkingtalk.com
+[DEBUG] [probe] URL=https://blackdatingsites.net
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://aveneusa.com
+[DEBUG] [probe] URL=https://ai-therapist3.com
+[DEBUG] [probe] URL=https://mania.kr
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://churchofstleothegreat.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://shorelinemedia.net
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://dailythanthi.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://air802.cl
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://modular.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://afterdowningstreet.org
+[DEBUG] [probe] URL=https://xrediptv.com
+[DEBUG] [probe] URL=https://liander.nl
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://pslgroupllc.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://anteupmagazine.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://poker.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://mail-order-bride.me
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://sandos.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://dailyhaha.com
+[DEBUG] [probe] URL=https://rhouse.kz
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://rbht.nhs.uk
+[DEBUG] [probe] URL=https://345kei.net
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://cmom.org
+[DEBUG] [probe] URL=https://vcn.com
+[DEBUG] [probe] URL=https://meritking-girisler.info
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://acesup.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://fhir.org
+[DEBUG] [probe] URL=https://fs-unep-centre.org
+[DEBUG] [probe] URL=https://eurexchange.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://idomin.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://lesta.ru
+[DEBUG] [probe] URL=https://eldala.kz
+[DEBUG] [probe] URL=https://search-institute.org
+[DEBUG] [probe] URL=https://solcasino.io
+[DEBUG] [probe] URL=https://thetimes.co.za
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://blackdatingsites.net
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://theultralinx.com
+[DEBUG] [probe] URL=https://oceanvillageflorida.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://anthonygillant.com
+[DEBUG] [probe] URL=https://lawcareers.net
+[DEBUG] [probe] URL=https://proedus.ro
+[DEBUG] [probe] URL=https://citrus-cables.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://localemagazine.com
+[DEBUG] [probe] URL=https://trifacta.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://payspacemagazine.com
+[DEBUG] [probe] URL=https://sonyclassical.com
+[DEBUG] [probe] URL=https://sata.pt
+[DEBUG] [probe] URL=https://5miles.com
+[DEBUG] [probe] URL=https://aseglobal.com
+[DEBUG] [probe] URL=https://gotovim.ru
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://segurauto.eu
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://mania.kr
+[DEBUG] [probe] URL=https://metallurg.ru
+[DEBUG] [probe] URL=https://ispartaototamir.com
+[DEBUG] [probe] URL=https://taya365-download-app.com
+[DEBUG] [probe] URL=https://restapitutorial.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://rhouse.kz
+[DEBUG] [probe] URL=https://vyvodim-zapoy.ru
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://liander.nl
+[DEBUG] [probe] URL=https://ubaidahsan.com
+[DEBUG] [probe] URL=https://brizo.com
+[DEBUG] [probe] URL=https://sumdog.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://trifacta.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://eldala.kz
+[DEBUG] [probe] URL=https://csreurope.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://vcn.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://citrus-cables.com
+[DEBUG] [probe] URL=https://financialstabilityboard.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://xrediptv.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://solcasino.io
+[DEBUG] [probe] URL=https://vidagrafia.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://eurexchange.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://5miles.com
+[DEBUG] [probe] URL=https://csba.org
+[DEBUG] [probe] URL=https://lp.edu.ua
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://brizo.com
+[DEBUG] [probe] URL=https://kro33.cc
+[DEBUG] [probe] URL=https://glassdoor.co.nz
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://search-institute.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://restapitutorial.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://lawcareers.net
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://oceanvillageflorida.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ispartaototamir.com
+[DEBUG] [probe] URL=https://jupiterresearch.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://taya365-download-app.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://sata.pt
+[DEBUG] [probe] URL=https://umng.edu.co
+[DEBUG] [probe] URL=https://clinic360management.com
+[DEBUG] [probe] URL=https://old-lekar.com
+[DEBUG] [probe] URL=https://first-mm.eu
+[DEBUG] [probe] URL=https://jhpiego.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://metallurg.ru
+[DEBUG] [probe] URL=https://huuugegames.com
+[DEBUG] [probe] URL=https://k2snow.com
+[DEBUG] [probe] URL=https://zohosites.in
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ubaidahsan.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://aseglobal.com
+[DEBUG] [probe] URL=https://ometv.red
+[DEBUG] [probe] URL=https://np.edu.sg
+[DEBUG] [probe] URL=https://datasphere.ru
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://sonyclassical.com
+[DEBUG] [probe] URL=https://pik.ru
+[DEBUG] [probe] URL=https://calorizator.ru
+[DEBUG] [probe] URL=https://trackthattravel.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://csreurope.org
+[DEBUG] [probe] URL=https://ittcannon.com
+[DEBUG] [probe] URL=https://askpython.com
+[DEBUG] [probe] URL=https://pageresource.com
+[DEBUG] [probe] URL=https://parentprojectmd.org
+[DEBUG] [probe] URL=https://ambientcg.com
+[DEBUG] [probe] URL=https://randox.com
+[DEBUG] [probe] URL=https://biz.ly
+[DEBUG] [probe] URL=https://fanajobs.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://glassdoor.co.nz
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://financialstabilityboard.org
+[DEBUG] [probe] URL=https://bc3research.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://first-mm.eu
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://umng.edu.co
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://sumdog.com
+[DEBUG] [probe] URL=https://billybear4kids.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://askpython.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://csba.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ometv.red
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://lp.edu.ua
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://visitnorfolk.co.uk
+[DEBUG] [probe] Success status=200 url=https://be2concept.be/
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://jupiterresearch.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://calorizator.ru
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://pocock.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://clinic360management.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://pik.ru
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://kro33.cc
+[DEBUG] [probe] Success status=200 url=https://etimo.it/
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://fanajobs.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://jhpiego.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://trackthattravel.com
+[DEBUG] [probe] URL=https://ctbpsp.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ittcannon.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://pageresource.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://k2snow.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://np.edu.sg
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://museabrugge.be
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ambientcg.com
+[DEBUG] [probe] URL=https://qulishi.com
+[DEBUG] [probe] URL=https://infojustice.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://randox.com
+[DEBUG] [probe] URL=https://melbet-play.ru
+[DEBUG] [probe] URL=https://citadel.org
+[DEBUG] [probe] URL=https://opendaylight.org
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://huuugegames.com
+[DEBUG] [probe] URL=https://akastars.com
+[DEBUG] [probe] URL=https://ipixels.com
+[DEBUG] [probe] URL=https://art-kominki.pl
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://parentprojectmd.org
+[DEBUG] [probe] Success status=200 url=https://editionslesliensquiliberent.fr/
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://realmarykingsclose.com
+[DEBUG] [probe] URL=https://diyelectriccar.com
+[DEBUG] [probe] URL=https://chicksx.com
+[DEBUG] [probe] URL=https://now.cn
+[DEBUG] [probe] URL=https://panoee.net
+[DEBUG] [probe] URL=https://nomadli.st
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://biz.ly
+[DEBUG] [probe] URL=https://mathsoft.com
+[DEBUG] [probe] URL=https://cittaviva.net
+[DEBUG] [probe] URL=https://pingan.com.cn
+[DEBUG] [probe] URL=https://82lotterygame.online
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://art-kominki.pl
+[DEBUG] [probe] URL=https://jobsinkaraikudi.com
+[DEBUG] [probe] URL=https://civilworld.co
+[DEBUG] [probe] URL=https://e-gost.org.ua
+[DEBUG] [probe] URL=https://premiergitea.online
+[DEBUG] [probe] URL=https://huatong-valve.com
+[DEBUG] [probe] URL=https://unillel-paraversum.de
+[DEBUG] [probe] Success status=200 url=https://vidagrafia.com/
+[DEBUG] [probe] URL=https://nacos.io
+[DEBUG] [probe] URL=https://sochicgermany.com
+[DEBUG] [probe] URL=https://aja.su
+[DEBUG] [probe] URL=https://pubyun.com
+[DEBUG] [probe] URL=https://cncn.org.cn
+[DEBUG] [probe] URL=https://zhonganjianli.com
+[DEBUG] [probe] URL=https://fastwork.id
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://opendaylight.org
+[DEBUG] [probe] URL=https://iride.net.nz
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ipixels.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://zohosites.in
+[DEBUG] [probe] URL=https://hqporner.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://qulishi.com
+[DEBUG] [probe] URL=https://25ans.jp
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://citadel.org
+[DEBUG] [probe] URL=https://allaboutlean.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://diyelectriccar.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://mathsoft.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://panoee.net
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://82lotterygame.online
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://melbet-play.ru
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://pingan.com.cn
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://e-gost.org.ua
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://ctbpsp.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://unillel-paraversum.de
+[DEBUG] [probe] URL=https://tantrumrideco.com
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://nacos.io
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://cittaviva.net
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://chicksx.com
+[DEBUG] [probe] SSL failure on https://f44.eu, retrying with verify=False
+[DEBUG] [probe] HTTPS failed, using HTTP fallback for https://sochicgermany.com
+[DEBUG] [probe] URL=https://webun.jp
